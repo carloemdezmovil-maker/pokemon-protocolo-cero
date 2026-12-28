@@ -1,0 +1,16 @@
+[
+  {
+    "label": "LBDS: conectar al depurador",
+    "adapter": "rdbg",
+    "request": "launch",
+    "command": "$ZED_WORKTREE_ROOT/.zed/attach.sh",
+    "cwd": "$ZED_WORKTREE_ROOT/LA BASE DE SKY"
+  },
+  {
+    "label": "LBDS: iniciar juego con depurador",
+    "adapter": "rdbg",
+    "request": "launch",
+    "command": "$ZED_WORKTREE_ROOT/.zed/launch.sh",
+    "cwd": "$ZED_WORKTREE_ROOT/LA BASE DE SKY"
+  }
+]

@@ -1,0 +1,2954 @@
+{
+  "Data/Scripts/001_Settings/002_Settings.rb": {
+    "mtime": 1792011996.008876,
+    "seen": 1792697127.7933154,
+    "ast_hash": "aefff92d6759e4ed929c099ac966b274",
+    "semantic_hash": "aefff92d6759e4ed929c099ac966b274"
+  },
+  "Data/Scripts/001_Settings/003_BattleSettings.rb": {
+    "mtime": 1792134472.7517788,
+    "seen": 1792697127.793321,
+    "ast_hash": "d9159b9613aef3050f742574f0fcdde5",
+    "semantic_hash": "d9159b9613aef3050f742574f0fcdde5"
+  },
+  "Data/Scripts/001_Settings/004_Settings_Extra_Base.rb": {
+    "mtime": 1792535304.6901793,
+    "seen": 1792697127.793323,
+    "ast_hash": "f111b5f85e1e1de8358e29a390d84182",
+    "semantic_hash": "f111b5f85e1e1de8358e29a390d84182"
+  },
+  "Data/Scripts/003_Technical/002_MKXP_Compatibility.rb": {
+    "mtime": 1792011574.464389,
+    "seen": 1792697127.7933242,
+    "ast_hash": "8d8bb42d167e63977d9c5bbe5405e0b5",
+    "semantic_hash": "8d8bb42d167e63977d9c5bbe5405e0b5"
+  },
+  "Data/Scripts/003_Technical/003_RubyUtilities.rb": {
+    "mtime": 1788299949.886308,
+    "seen": 1792697127.7933254,
+    "ast_hash": "5c04807e254dfc769029c0a3036ab4ff",
+    "semantic_hash": "5c04807e254dfc769029c0a3036ab4ff"
+  },
+  "Data/Scripts/003_Technical/004_Intl_Messages.rb": {
+    "mtime": 1791568852.6679509,
+    "seen": 1792697127.793326,
+    "ast_hash": "7e470cb2dcefc3fefe2210d70eb26117",
+    "semantic_hash": "7e470cb2dcefc3fefe2210d70eb26117"
+  },
+  "Data/Scripts/003_Technical/005_Input.rb": {
+    "mtime": 1788299949.886375,
+    "seen": 1792697127.7933269,
+    "ast_hash": "66fa21c86323e53f00497ec5b1441a5e",
+    "semantic_hash": "66fa21c86323e53f00497ec5b1441a5e"
+  },
+  "Data/Scripts/003_Technical/006_PluginManager.rb": {
+    "mtime": 1791674229.2091439,
+    "seen": 1792697127.7933276,
+    "ast_hash": "cbe7488b0aa6056ef12efe1134ae7c66",
+    "semantic_hash": "cbe7488b0aa6056ef12efe1134ae7c66"
+  },
+  "Data/Scripts/003_Technical/007_RPG_Sprite.rb": {
+    "mtime": 1788299949.8864295,
+    "seen": 1792697127.7933283,
+    "ast_hash": "f748959a100cfb12f3ab0992f3565472",
+    "semantic_hash": "f748959a100cfb12f3ab0992f3565472"
+  },
+  "Data/Scripts/004_Debugging/002_PBDebug.rb": {
+    "mtime": 1791242964.6686063,
+    "seen": 1792697127.7933292,
+    "ast_hash": "ca6258c91d1d215137ed9de941d09660",
+    "semantic_hash": "ca6258c91d1d215137ed9de941d09660"
+  },
+  "Data/Scripts/004_Debugging/003_DebugConsole.rb": {
+    "mtime": 1788518748.201794,
+    "seen": 1792697127.79333,
+    "ast_hash": "198ac2b1d25b392c150ade1fbd9bcf5e",
+    "semantic_hash": "198ac2b1d25b392c150ade1fbd9bcf5e"
+  },
+  "Data/Scripts/004_Debugging/004_Errors.rb": {
+    "mtime": 1788518748.201814,
+    "seen": 1792697127.793331,
+    "ast_hash": "2da6371411763e387956eb58d8fa8b37",
+    "semantic_hash": "2da6371411763e387956eb58d8fa8b37"
+  },
+  "Data/Scripts/004_Debugging/005_Validation.rb": {
+    "mtime": 1788299949.8865097,
+    "seen": 1792697127.7933316,
+    "ast_hash": "39efa2d79fac36408083c2699c67b5c8",
+    "semantic_hash": "39efa2d79fac36408083c2699c67b5c8"
+  },
+  "Data/Scripts/004_Debugging/006_Deprecation.rb": {
+    "mtime": 1788299949.8865218,
+    "seen": 1792697127.7933323,
+    "ast_hash": "69d38825b1b668577064ee6bfcb309df",
+    "semantic_hash": "69d38825b1b668577064ee6bfcb309df"
+  },
+  "Data/Scripts/005_Files/002_FileTests.rb": {
+    "mtime": 1788299949.8865218,
+    "seen": 1792697127.7933328,
+    "ast_hash": "f752790e4639b333b3dfb3f32fc2ebf6",
+    "semantic_hash": "f752790e4639b333b3dfb3f32fc2ebf6"
+  },
+  "Data/Scripts/005_Files/003_FileMixins.rb": {
+    "mtime": 1788299949.8865721,
+    "seen": 1792697127.7933335,
+    "ast_hash": "77dc51442ae6aae694ec4ac7b84d0f25",
+    "semantic_hash": "77dc51442ae6aae694ec4ac7b84d0f25"
+  },
+  "Data/Scripts/005_Files/004_HTTP_Utilities.rb": {
+    "mtime": 1788299949.8865852,
+    "seen": 1792697127.7933342,
+    "ast_hash": "1693e49053a00478c2d077cd3344fd33",
+    "semantic_hash": "1693e49053a00478c2d077cd3344fd33"
+  },
+  "Data/Scripts/007_Save data/002_SaveData.rb": {
+    "mtime": 1788299949.8865852,
+    "seen": 1792697127.7933347,
+    "ast_hash": "d50d7ccef920e837601725bcf8771d0a",
+    "semantic_hash": "d50d7ccef920e837601725bcf8771d0a"
+  },
+  "Data/Scripts/007_Save data/003_SaveData_Value.rb": {
+    "mtime": 1788299949.886616,
+    "seen": 1792697127.7933352,
+    "ast_hash": "b9c5357bfc68b362e772043908db4d63",
+    "semantic_hash": "b9c5357bfc68b362e772043908db4d63"
+  },
+  "Data/Scripts/007_Save data/004_SaveData_Conversion.rb": {
+    "mtime": 1788299949.8866358,
+    "seen": 1792697127.7933362,
+    "ast_hash": "70d491207db7bf1a3fa2d17d2714c604",
+    "semantic_hash": "70d491207db7bf1a3fa2d17d2714c604"
+  },
+  "Data/Scripts/007_Save data/005_Game_SaveValues.rb": {
+    "mtime": 1788518748.2018535,
+    "seen": 1792697127.7933369,
+    "ast_hash": "6ff983f037ccb608f2d0d5bb19b1a351",
+    "semantic_hash": "6ff983f037ccb608f2d0d5bb19b1a351"
+  },
+  "Data/Scripts/007_Save data/006_Game_SaveConversions.rb": {
+    "mtime": 1791569276.6448824,
+    "seen": 1792697127.7933373,
+    "ast_hash": "17c9180653b1b02b173b314a171fb953",
+    "semantic_hash": "17c9180653b1b02b173b314a171fb953"
+  },
+  "Data/Scripts/007_Save data/007_SaveFileCalls.rb": {
+    "mtime": 1788299949.88667,
+    "seen": 1792697127.7933383,
+    "ast_hash": "f538d78f68fdc07e84914539cfc906f0",
+    "semantic_hash": "f538d78f68fdc07e84914539cfc906f0"
+  },
+  "Data/Scripts/009_Game processing/002_StartGame.rb": {
+    "mtime": 1788299949.88667,
+    "seen": 1792697127.7933393,
+    "ast_hash": "d424b3432ea77bfe8320e62f2802c531",
+    "semantic_hash": "d424b3432ea77bfe8320e62f2802c531"
+  },
+  "Data/Scripts/009_Game processing/003_Scene_Map.rb": {
+    "mtime": 1791243467.865177,
+    "seen": 1792697127.79334,
+    "ast_hash": "e2069d9c5e20960f954ad93d9eed10ef",
+    "semantic_hash": "e2069d9c5e20960f954ad93d9eed10ef"
+  },
+  "Data/Scripts/009_Game processing/004_Interpreter.rb": {
+    "mtime": 1788518748.2019036,
+    "seen": 1792697127.793341,
+    "ast_hash": "33320f8567b705726edaf3c89971c87a",
+    "semantic_hash": "33320f8567b705726edaf3c89971c87a"
+  },
+  "Data/Scripts/009_Game processing/005_Interpreter_Commands.rb": {
+    "mtime": 1788299949.88679,
+    "seen": 1792697127.7933416,
+    "ast_hash": "47b0664684140ec5f06db8d26f678579",
+    "semantic_hash": "47b0664684140ec5f06db8d26f678579"
+  },
+  "Data/Scripts/009_Game processing/006_Event_Handlers.rb": {
+    "mtime": 1791243467.865177,
+    "seen": 1792697127.7933424,
+    "ast_hash": "b73733bbf60574935c767b29bf7472f9",
+    "semantic_hash": "b73733bbf60574935c767b29bf7472f9"
+  },
+  "Data/Scripts/009_Game processing/007_Event_HandlerCollections.rb": {
+    "mtime": 1788518748.201927,
+    "seen": 1792697127.793343,
+    "ast_hash": "886fd428c230d1d69785addbdab5f8fe",
+    "semantic_hash": "886fd428c230d1d69785addbdab5f8fe"
+  },
+  "Data/Scripts/011_Game classes/002_Game_Screen.rb": {
+    "mtime": 1788299949.8868845,
+    "seen": 1792697127.7933438,
+    "ast_hash": "d6cf4b72d40573f0cde31d6603179d56",
+    "semantic_hash": "d6cf4b72d40573f0cde31d6603179d56"
+  },
+  "Data/Scripts/011_Game classes/003_Game_System.rb": {
+    "mtime": 1791649640.1874456,
+    "seen": 1792697127.7933443,
+    "ast_hash": "9efdb7d87fdece6d63a1e2062790e44a",
+    "semantic_hash": "9efdb7d87fdece6d63a1e2062790e44a"
+  },
+  "Data/Scripts/011_Game classes/004_Game_Picture.rb": {
+    "mtime": 1788520032.8895593,
+    "seen": 1792697127.793345,
+    "ast_hash": "a8349eaaa7c44d0b253422830791d1e8",
+    "semantic_hash": "a8349eaaa7c44d0b253422830791d1e8"
+  },
+  "Data/Scripts/011_Game classes/005_Game_Map.rb": {
+    "mtime": 1788518748.2019994,
+    "seen": 1792697127.7933457,
+    "ast_hash": "d3b84faafb64cba25d2387e936f547be",
+    "semantic_hash": "d3b84faafb64cba25d2387e936f547be"
+  },
+  "Data/Scripts/011_Game classes/006_Game_MapFactory.rb": {
+    "mtime": 1788299949.8869967,
+    "seen": 1792697127.7933464,
+    "ast_hash": "1958782bf5bb96349a39f438734e52e5",
+    "semantic_hash": "1958782bf5bb96349a39f438734e52e5"
+  },
+  "Data/Scripts/011_Game classes/007_Game_Character.rb": {
+    "mtime": 1791569911.2429118,
+    "seen": 1792697127.7933471,
+    "ast_hash": "1fa0115f502a7f617c57d1fdcee59f4b",
+    "semantic_hash": "1fa0115f502a7f617c57d1fdcee59f4b"
+  },
+  "Data/Scripts/011_Game classes/008_Game_Event.rb": {
+    "mtime": 1788518748.2020483,
+    "seen": 1792697127.7933476,
+    "ast_hash": "6be2092796b2f02433c369974d7af07c",
+    "semantic_hash": "6be2092796b2f02433c369974d7af07c"
+  },
+  "Data/Scripts/011_Game classes/009_Game_Player.rb": {
+    "mtime": 1788518748.2020884,
+    "seen": 1792697127.793348,
+    "ast_hash": "fa2c2c4b0310c753bf0e01c3a4d7c07d",
+    "semantic_hash": "fa2c2c4b0310c753bf0e01c3a4d7c07d"
+  },
+  "Data/Scripts/011_Game classes/010_Game_CommonEvent.rb": {
+    "mtime": 1788299949.8871224,
+    "seen": 1792697127.793349,
+    "ast_hash": "b6634384db42c14b4bd273057ecf469f",
+    "semantic_hash": "b6634384db42c14b4bd273057ecf469f"
+  },
+  "Data/Scripts/011_Game classes/011_Game_Follower.rb": {
+    "mtime": 1788299949.8871346,
+    "seen": 1792697127.7933497,
+    "ast_hash": "9e27214cc65a546d8859cf02d114d9f6",
+    "semantic_hash": "9e27214cc65a546d8859cf02d114d9f6"
+  },
+  "Data/Scripts/011_Game classes/012_Game_FollowerFactory.rb": {
+    "mtime": 1788299949.8871531,
+    "seen": 1792697127.7933505,
+    "ast_hash": "8820f89a0139db3e4909cfbb5510bb02",
+    "semantic_hash": "8820f89a0139db3e4909cfbb5510bb02"
+  },
+  "Data/Scripts/011_Game classes/013_Game_Stats.rb": {
+    "mtime": 1788299949.8871737,
+    "seen": 1792697127.793351,
+    "ast_hash": "e212049742f01a8f8b4a9cde21ad2cc0",
+    "semantic_hash": "e212049742f01a8f8b4a9cde21ad2cc0"
+  },
+  "Data/Scripts/012_Switches and Variables/002_Game_Temp.rb": {
+    "mtime": 1788518748.2021515,
+    "seen": 1792697127.7933517,
+    "ast_hash": "46eea00d40c3a0de9f16b44a416fa66b",
+    "semantic_hash": "46eea00d40c3a0de9f16b44a416fa66b"
+  },
+  "Data/Scripts/012_Switches and Variables/003_Game_Switches.rb": {
+    "mtime": 1788299949.8872185,
+    "seen": 1792697127.7933524,
+    "ast_hash": "df068c672f61e05531dbb4b7cddb0f54",
+    "semantic_hash": "df068c672f61e05531dbb4b7cddb0f54"
+  },
+  "Data/Scripts/012_Switches and Variables/004_Game_Variables.rb": {
+    "mtime": 1788299949.8872185,
+    "seen": 1792697127.7933543,
+    "ast_hash": "398d903f06f00de4b284ab4fbe9be630",
+    "semantic_hash": "398d903f06f00de4b284ab4fbe9be630"
+  },
+  "Data/Scripts/012_Switches and Variables/005_Game_SelfSwitches.rb": {
+    "mtime": 1788299949.8872185,
+    "seen": 1792697127.7933547,
+    "ast_hash": "b809810a111e644d89527528f62b0e53",
+    "semantic_hash": "b809810a111e644d89527528f62b0e53"
+  },
+  "Data/Scripts/014_Sprites/002_Sprite_Picture.rb": {
+    "mtime": 1788520032.8896081,
+    "seen": 1792697127.7933555,
+    "ast_hash": "12373719b2869145288c9afc4640752a",
+    "semantic_hash": "12373719b2869145288c9afc4640752a"
+  },
+  "Data/Scripts/014_Sprites/003_Sprite_Timer.rb": {
+    "mtime": 1788299949.8872714,
+    "seen": 1792697127.7933562,
+    "ast_hash": "566196cf186d06ee6dbd542829c64099",
+    "semantic_hash": "566196cf186d06ee6dbd542829c64099"
+  },
+  "Data/Scripts/014_Sprites/004_Sprite_Character.rb": {
+    "mtime": 1791242865.549494,
+    "seen": 1792697127.793357,
+    "ast_hash": "41476d7b0f80ca34ae995084a6f1c15b",
+    "semantic_hash": "41476d7b0f80ca34ae995084a6f1c15b"
+  },
+  "Data/Scripts/014_Sprites/005_Sprite_Reflection.rb": {
+    "mtime": 1791242865.549494,
+    "seen": 1792697127.7933574,
+    "ast_hash": "27f090f42ef2459d0841e2a1a4214a06",
+    "semantic_hash": "27f090f42ef2459d0841e2a1a4214a06"
+  },
+  "Data/Scripts/014_Sprites/006_Sprite_SurfBase.rb": {
+    "mtime": 1791242865.549494,
+    "seen": 1792697127.793358,
+    "ast_hash": "8f70089f8fa277a0be45778a7b2a3a94",
+    "semantic_hash": "8f70089f8fa277a0be45778a7b2a3a94"
+  },
+  "Data/Scripts/014_Sprites/007_Spriteset_Global.rb": {
+    "mtime": 1788962903.8286424,
+    "seen": 1792697127.7933588,
+    "ast_hash": "308b9e707f02c970975db02a1d421bca",
+    "semantic_hash": "308b9e707f02c970975db02a1d421bca"
+  },
+  "Data/Scripts/014_Sprites/008_Spriteset_Map.rb": {
+    "mtime": 1788962903.8296423,
+    "seen": 1792697127.7933598,
+    "ast_hash": "6a2b7b302cc56e42254ddfe4e35011c3",
+    "semantic_hash": "6a2b7b302cc56e42254ddfe4e35011c3"
+  },
+  "Data/Scripts/014_Sprites/009_Sprite_AnimationSprite.rb": {
+    "mtime": 1788299949.8873353,
+    "seen": 1792697127.7933607,
+    "ast_hash": "c74760ef4f6eb3dc8fcb2bee9957a9b7",
+    "semantic_hash": "c74760ef4f6eb3dc8fcb2bee9957a9b7"
+  },
+  "Data/Scripts/014_Sprites/010_Sprite_DynamicShadows.rb": {
+    "mtime": 1791242865.549494,
+    "seen": 1792697127.7933612,
+    "ast_hash": "c3d0abd761bc7dbf976432479cd409fa",
+    "semantic_hash": "c3d0abd761bc7dbf976432479cd409fa"
+  },
+  "Data/Scripts/014_Sprites/011_PictureEx.rb": {
+    "mtime": 1788299949.887408,
+    "seen": 1792697127.7933617,
+    "ast_hash": "ac1f90b5f59baddadc97cfe788b3ffde",
+    "semantic_hash": "ac1f90b5f59baddadc97cfe788b3ffde"
+  },
+  "Data/Scripts/014_Sprites/012_ScreenPosHelper.rb": {
+    "mtime": 1788299949.887434,
+    "seen": 1792697127.7933621,
+    "ast_hash": "c076396cd310513c1721856ccee7b6c8",
+    "semantic_hash": "c076396cd310513c1721856ccee7b6c8"
+  },
+  "Data/Scripts/016_Map renderer/002_TilemapRenderer.rb": {
+    "mtime": 1791557994.9815004,
+    "seen": 1792697127.7933629,
+    "ast_hash": "8edaac5f1e8f09c18ce153e790360a2f",
+    "semantic_hash": "8edaac5f1e8f09c18ce153e790360a2f"
+  },
+  "Data/Scripts/016_Map renderer/003_TilesetWrapper.rb": {
+    "mtime": 1788299949.8874836,
+    "seen": 1792697127.793364,
+    "ast_hash": "57628a5da2c6d03921788b1e0e8ba194",
+    "semantic_hash": "57628a5da2c6d03921788b1e0e8ba194"
+  },
+  "Data/Scripts/016_Map renderer/004_AutotileExpander.rb": {
+    "mtime": 1788299949.8875015,
+    "seen": 1792697127.7933648,
+    "ast_hash": "f565677797c0aac8d3e3ed4097e634d5",
+    "semantic_hash": "f565677797c0aac8d3e3ed4097e634d5"
+  },
+  "Data/Scripts/016_Map renderer/005_TileDrawingHelper.rb": {
+    "mtime": 1788299949.887515,
+    "seen": 1792697127.7933655,
+    "ast_hash": "757af23cd81f3c5055ff2896731051c9",
+    "semantic_hash": "757af23cd81f3c5055ff2896731051c9"
+  },
+  "Data/Scripts/018_Objects and windows/002_RPG_Cache.rb": {
+    "mtime": 1788299949.887515,
+    "seen": 1792697127.793366,
+    "ast_hash": "b8b5293dced6a45b5954b2a8c142228f",
+    "semantic_hash": "b8b5293dced6a45b5954b2a8c142228f"
+  },
+  "Data/Scripts/018_Objects and windows/003_MessageConfig.rb": {
+    "mtime": 1788962903.8312612,
+    "seen": 1792697127.7933667,
+    "ast_hash": "847fd833b67261fdc7bb62ce04a6b360",
+    "semantic_hash": "847fd833b67261fdc7bb62ce04a6b360"
+  },
+  "Data/Scripts/018_Objects and windows/004_Window.rb": {
+    "mtime": 1788299949.8875937,
+    "seen": 1792697127.7933676,
+    "ast_hash": "8887da81184eb509e1a6fdccd7a1235f",
+    "semantic_hash": "8887da81184eb509e1a6fdccd7a1235f"
+  },
+  "Data/Scripts/018_Objects and windows/005_SpriteWindow.rb": {
+    "mtime": 1788299949.8876357,
+    "seen": 1792697127.7933683,
+    "ast_hash": "0197f34db1a3f0f211dfa3a3619eddc2",
+    "semantic_hash": "0197f34db1a3f0f211dfa3a3619eddc2"
+  },
+  "Data/Scripts/018_Objects and windows/006_SpriteWindow_text.rb": {
+    "mtime": 1788299949.8876472,
+    "seen": 1792697127.793369,
+    "ast_hash": "41ec0894fce56be2b657fa2afa91850b",
+    "semantic_hash": "41ec0894fce56be2b657fa2afa91850b"
+  },
+  "Data/Scripts/018_Objects and windows/007_SpriteWindow_pictures.rb": {
+    "mtime": 1788299949.8876886,
+    "seen": 1792697127.7933695,
+    "ast_hash": "065727b886f053814f37834b12a50b5c",
+    "semantic_hash": "065727b886f053814f37834b12a50b5c"
+  },
+  "Data/Scripts/018_Objects and windows/008_BitmapSprite.rb": {
+    "mtime": 1788962903.8313427,
+    "seen": 1792697127.7933705,
+    "ast_hash": "44fdea78c43160f9a9292d6637d652ca",
+    "semantic_hash": "44fdea78c43160f9a9292d6637d652ca"
+  },
+  "Data/Scripts/018_Objects and windows/009_AnimatedBitmap.rb": {
+    "mtime": 1788299949.8877296,
+    "seen": 1792697127.7933712,
+    "ast_hash": "03c6c60d2b1f772ea4e954c35fb0e3b2",
+    "semantic_hash": "03c6c60d2b1f772ea4e954c35fb0e3b2"
+  },
+  "Data/Scripts/018_Objects and windows/010_Planes.rb": {
+    "mtime": 1788962903.8314152,
+    "seen": 1792697127.793372,
+    "ast_hash": "cb6fe8a4884dfec448d2bcde40fc0144",
+    "semantic_hash": "cb6fe8a4884dfec448d2bcde40fc0144"
+  },
+  "Data/Scripts/018_Objects and windows/011_DrawText.rb": {
+    "mtime": 1788299949.887761,
+    "seen": 1792697127.7933724,
+    "ast_hash": "d3458371ac2d374d911997401784d37b",
+    "semantic_hash": "d3458371ac2d374d911997401784d37b"
+  },
+  "Data/Scripts/018_Objects and windows/012_Messages.rb": {
+    "mtime": 1788518748.2024536,
+    "seen": 1792697127.793373,
+    "ast_hash": "faf2e3c878e879acd14416353e0b0a88",
+    "semantic_hash": "faf2e3c878e879acd14416353e0b0a88"
+  },
+  "Data/Scripts/018_Objects and windows/013_TextEntry.rb": {
+    "mtime": 1788299949.8878372,
+    "seen": 1792697127.793374,
+    "ast_hash": "7463238a5c477e8e423088308dad607c",
+    "semantic_hash": "7463238a5c477e8e423088308dad607c"
+  },
+  "Data/Scripts/018_Objects and windows/014_NameBox.rb": {
+    "mtime": 1788299949.8878703,
+    "seen": 1792697127.7933748,
+    "ast_hash": "56aac7cb0b8d24fc5d70f9f0170fb49c",
+    "semantic_hash": "56aac7cb0b8d24fc5d70f9f0170fb49c"
+  },
+  "Data/Scripts/020_Audio/002_Audio.rb": {
+    "mtime": 1788518748.2024536,
+    "seen": 1792697127.7933755,
+    "ast_hash": "06eaab696e6796e8d56be0716c433a43",
+    "semantic_hash": "06eaab696e6796e8d56be0716c433a43"
+  },
+  "Data/Scripts/020_Audio/003_Audio_Play.rb": {
+    "mtime": 1788299949.887921,
+    "seen": 1792697127.793376,
+    "ast_hash": "44fbac46c34c163ef7415dc8ac3cc1c4",
+    "semantic_hash": "44fbac46c34c163ef7415dc8ac3cc1c4"
+  },
+  "Data/Scripts/022_Scenes/002_Transitions.rb": {
+    "mtime": 1788299949.887921,
+    "seen": 1792697127.7933767,
+    "ast_hash": "d1d02ecb3007c862bf0ae0f1da8778f8",
+    "semantic_hash": "d1d02ecb3007c862bf0ae0f1da8778f8"
+  },
+  "Data/Scripts/022_Scenes/003_EventScene.rb": {
+    "mtime": 1788299949.888005,
+    "seen": 1792697127.7933776,
+    "ast_hash": "83b95d04624ceb931db493610afa231b",
+    "semantic_hash": "83b95d04624ceb931db493610afa231b"
+  },
+  "Data/Scripts/024_Data/002_GameData.rb": {
+    "mtime": 1788299949.888005,
+    "seen": 1792697127.7933784,
+    "ast_hash": "befabaf143177443d70fba4e67c5aeab",
+    "semantic_hash": "befabaf143177443d70fba4e67c5aeab"
+  },
+  "Data/Scripts/025_Hardcoded data/002_GrowthRate.rb": {
+    "mtime": 1788299949.888005,
+    "seen": 1792697127.7933793,
+    "ast_hash": "908ccd848d64da4cf393aaed4d636f44",
+    "semantic_hash": "908ccd848d64da4cf393aaed4d636f44"
+  },
+  "Data/Scripts/025_Hardcoded data/003_GenderRatio.rb": {
+    "mtime": 1791571460.8506591,
+    "seen": 1792697127.79338,
+    "ast_hash": "1f3ed7c02c185eb7d7bbd6faaa5839e6",
+    "semantic_hash": "1f3ed7c02c185eb7d7bbd6faaa5839e6"
+  },
+  "Data/Scripts/025_Hardcoded data/004_EggGroup.rb": {
+    "mtime": 1788299949.8880758,
+    "seen": 1792697127.7933805,
+    "ast_hash": "7ea9e048aea2b1e9789fd8edd8866d46",
+    "semantic_hash": "7ea9e048aea2b1e9789fd8edd8866d46"
+  },
+  "Data/Scripts/025_Hardcoded data/005_BodyShape.rb": {
+    "mtime": 1788299949.8880985,
+    "seen": 1792697127.7933815,
+    "ast_hash": "9341cf082ce043d6ca0ce5e6cd36e393",
+    "semantic_hash": "9341cf082ce043d6ca0ce5e6cd36e393"
+  },
+  "Data/Scripts/025_Hardcoded data/006_BodyColor.rb": {
+    "mtime": 1788299949.8881123,
+    "seen": 1792697127.7933822,
+    "ast_hash": "e597c42333367d663e4d08675f56d2ac",
+    "semantic_hash": "e597c42333367d663e4d08675f56d2ac"
+  },
+  "Data/Scripts/025_Hardcoded data/007_Habitat.rb": {
+    "mtime": 1788299949.8881245,
+    "seen": 1792697127.793383,
+    "ast_hash": "ad684ed4f35a45bc70cfaa42a7a932e5",
+    "semantic_hash": "ad684ed4f35a45bc70cfaa42a7a932e5"
+  },
+  "Data/Scripts/025_Hardcoded data/008_Evolution.rb": {
+    "mtime": 1788518748.2025368,
+    "seen": 1792697127.7933834,
+    "ast_hash": "b8cef60ee731e8f8c6de494f4727852f",
+    "semantic_hash": "b8cef60ee731e8f8c6de494f4727852f"
+  },
+  "Data/Scripts/025_Hardcoded data/009_Stat.rb": {
+    "mtime": 1788299949.8881602,
+    "seen": 1792697127.793384,
+    "ast_hash": "6553f20bf891037407abc08a03bae92d",
+    "semantic_hash": "6553f20bf891037407abc08a03bae92d"
+  },
+  "Data/Scripts/025_Hardcoded data/010_Nature.rb": {
+    "mtime": 1788299949.888176,
+    "seen": 1792697127.7933855,
+    "ast_hash": "0f15ce5b0fbdfd23cc30b0efff17f264",
+    "semantic_hash": "0f15ce5b0fbdfd23cc30b0efff17f264"
+  },
+  "Data/Scripts/025_Hardcoded data/011_Status.rb": {
+    "mtime": 1788299949.8881912,
+    "seen": 1792697127.7933862,
+    "ast_hash": "8d161448e15470b8b4b8df919c297add",
+    "semantic_hash": "8d161448e15470b8b4b8df919c297add"
+  },
+  "Data/Scripts/025_Hardcoded data/012_TerrainTag.rb": {
+    "mtime": 1788299949.8882034,
+    "seen": 1792697127.793387,
+    "ast_hash": "ca5739c92bb0924d8afacbd44aa106a5",
+    "semantic_hash": "ca5739c92bb0924d8afacbd44aa106a5"
+  },
+  "Data/Scripts/025_Hardcoded data/013_Weather.rb": {
+    "mtime": 1788299949.8882215,
+    "seen": 1792697127.793388,
+    "ast_hash": "a19b3b021e663cec33968358e2b5e229",
+    "semantic_hash": "a19b3b021e663cec33968358e2b5e229"
+  },
+  "Data/Scripts/025_Hardcoded data/014_EncounterType.rb": {
+    "mtime": 1788299949.8882215,
+    "seen": 1792697127.7933884,
+    "ast_hash": "faeae749c96bbce568a40ecd6bf9d3a7",
+    "semantic_hash": "faeae749c96bbce568a40ecd6bf9d3a7"
+  },
+  "Data/Scripts/025_Hardcoded data/015_Environment.rb": {
+    "mtime": 1788299949.8882492,
+    "seen": 1792697127.793389,
+    "ast_hash": "4135c2a641d09087aac873f53dba1644",
+    "semantic_hash": "4135c2a641d09087aac873f53dba1644"
+  },
+  "Data/Scripts/025_Hardcoded data/016_BattleWeather.rb": {
+    "mtime": 1788299949.8882632,
+    "seen": 1792697127.7933898,
+    "ast_hash": "bcbd123449a9290766e276c8e646609b",
+    "semantic_hash": "bcbd123449a9290766e276c8e646609b"
+  },
+  "Data/Scripts/025_Hardcoded data/017_BattleTerrain.rb": {
+    "mtime": 1788299949.8882754,
+    "seen": 1792697127.7933903,
+    "ast_hash": "bd3f16093563d1bfa1cf556fdb4281b9",
+    "semantic_hash": "bd3f16093563d1bfa1cf556fdb4281b9"
+  },
+  "Data/Scripts/025_Hardcoded data/018_Target.rb": {
+    "mtime": 1788299949.888287,
+    "seen": 1792697127.7933908,
+    "ast_hash": "d62ad3b8b05c7f2a502581ecdd5bc1bf",
+    "semantic_hash": "d62ad3b8b05c7f2a502581ecdd5bc1bf"
+  },
+  "Data/Scripts/026_PBS data/002_MiscPBSData.rb": {
+    "mtime": 1788299949.888287,
+    "seen": 1792697127.7933917,
+    "ast_hash": "1920728ecd0c104e056b9bab2946021d",
+    "semantic_hash": "1920728ecd0c104e056b9bab2946021d"
+  },
+  "Data/Scripts/026_PBS data/003_TownMap.rb": {
+    "mtime": 1788299949.8883224,
+    "seen": 1792697127.7933924,
+    "ast_hash": "d11792216c9469e8718009b41545690d",
+    "semantic_hash": "d11792216c9469e8718009b41545690d"
+  },
+  "Data/Scripts/026_PBS data/004_Type.rb": {
+    "mtime": 1788299949.8883367,
+    "seen": 1792697127.793393,
+    "ast_hash": "cf0aa4e51522e85dcfdc51c6b842573e",
+    "semantic_hash": "cf0aa4e51522e85dcfdc51c6b842573e"
+  },
+  "Data/Scripts/026_PBS data/005_Ability.rb": {
+    "mtime": 1788299949.888355,
+    "seen": 1792697127.7933936,
+    "ast_hash": "efb8ff2ebb48369758c89b5ee14a3446",
+    "semantic_hash": "efb8ff2ebb48369758c89b5ee14a3446"
+  },
+  "Data/Scripts/026_PBS data/006_Move.rb": {
+    "mtime": 1788518748.2025871,
+    "seen": 1792697127.793394,
+    "ast_hash": "06c3576037406f34b8297c97df524382",
+    "semantic_hash": "06c3576037406f34b8297c97df524382"
+  },
+  "Data/Scripts/026_PBS data/007_Item.rb": {
+    "mtime": 1788518748.2026248,
+    "seen": 1792697127.7933948,
+    "ast_hash": "6be3670fb1f6d654da9c56c7b5f5e85e",
+    "semantic_hash": "6be3670fb1f6d654da9c56c7b5f5e85e"
+  },
+  "Data/Scripts/026_PBS data/008_BerryPlant.rb": {
+    "mtime": 1788299949.888428,
+    "seen": 1792697127.7933955,
+    "ast_hash": "bee24c61a23daf3d7344a00585cb98ca",
+    "semantic_hash": "bee24c61a23daf3d7344a00585cb98ca"
+  },
+  "Data/Scripts/026_PBS data/009_Species.rb": {
+    "mtime": 1791119157.2114077,
+    "seen": 1792697127.7933962,
+    "ast_hash": "a92e0c08190c66573ab81cb223695536",
+    "semantic_hash": "a92e0c08190c66573ab81cb223695536"
+  },
+  "Data/Scripts/026_PBS data/010_Species_files.rb": {
+    "mtime": 1788518748.2027051,
+    "seen": 1792697127.793397,
+    "ast_hash": "1f26662aca0d9eead583b4c7aa1ef0fc",
+    "semantic_hash": "1f26662aca0d9eead583b4c7aa1ef0fc"
+  },
+  "Data/Scripts/026_PBS data/011_SpeciesMetrics.rb": {
+    "mtime": 1788299949.8884735,
+    "seen": 1792697127.7933974,
+    "ast_hash": "4ce93757238c75e400202c78cc610031",
+    "semantic_hash": "4ce93757238c75e400202c78cc610031"
+  },
+  "Data/Scripts/026_PBS data/012_ShadowPokemon.rb": {
+    "mtime": 1788299949.8885057,
+    "seen": 1792697127.7933984,
+    "ast_hash": "edc4067534cea3764457afeb83d91dd6",
+    "semantic_hash": "edc4067534cea3764457afeb83d91dd6"
+  },
+  "Data/Scripts/026_PBS data/013_Ribbon.rb": {
+    "mtime": 1788299949.88852,
+    "seen": 1792697127.7933989,
+    "ast_hash": "90490e4c34328a86eb8a21b9f93b79b4",
+    "semantic_hash": "90490e4c34328a86eb8a21b9f93b79b4"
+  },
+  "Data/Scripts/026_PBS data/014_Encounter.rb": {
+    "mtime": 1788299949.88852,
+    "seen": 1792697127.7933993,
+    "ast_hash": "6eb7e435e5e302d97c5bb21acff66509",
+    "semantic_hash": "6eb7e435e5e302d97c5bb21acff66509"
+  },
+  "Data/Scripts/026_PBS data/015_TrainerType.rb": {
+    "mtime": 1788299949.888545,
+    "seen": 1792697127.7934,
+    "ast_hash": "bb3d451086e7f740a648c9b5063ffd9d",
+    "semantic_hash": "bb3d451086e7f740a648c9b5063ffd9d"
+  },
+  "Data/Scripts/026_PBS data/016_Trainer.rb": {
+    "mtime": 1788299949.8885636,
+    "seen": 1792697127.7934008,
+    "ast_hash": "9aff1be459f23ff4aba9b9d47ef52b4b",
+    "semantic_hash": "9aff1be459f23ff4aba9b9d47ef52b4b"
+  },
+  "Data/Scripts/026_PBS data/017_Metadata.rb": {
+    "mtime": 1788299949.8885865,
+    "seen": 1792697127.7934012,
+    "ast_hash": "8569cc5c1bb69356b8845fe1cab17500",
+    "semantic_hash": "8569cc5c1bb69356b8845fe1cab17500"
+  },
+  "Data/Scripts/026_PBS data/018_PlayerMetadata.rb": {
+    "mtime": 1788299949.8886092,
+    "seen": 1792697127.7934022,
+    "ast_hash": "74e78e3dd39e2c26a7323c3cfdbe1de2",
+    "semantic_hash": "74e78e3dd39e2c26a7323c3cfdbe1de2"
+  },
+  "Data/Scripts/026_PBS data/019_MapMetadata.rb": {
+    "mtime": 1788299949.8886092,
+    "seen": 1792697127.7934027,
+    "ast_hash": "00ec0252a80b031905b13452eea48350",
+    "semantic_hash": "00ec0252a80b031905b13452eea48350"
+  },
+  "Data/Scripts/026_PBS data/020_DungeonTileset.rb": {
+    "mtime": 1788299949.8886447,
+    "seen": 1792697127.7934031,
+    "ast_hash": "6f566df37b25d4739e16e91c47ea529f",
+    "semantic_hash": "6f566df37b25d4739e16e91c47ea529f"
+  },
+  "Data/Scripts/026_PBS data/020_PBS_GlossaryNames.rb": {
+    "mtime": 1792004838.5297272,
+    "seen": 1792697127.7934039,
+    "ast_hash": "b3d7c89807c2f74908708baadadb4cd9",
+    "semantic_hash": "b3d7c89807c2f74908708baadadb4cd9"
+  },
+  "Data/Scripts/026_PBS data/021_DungeonParameters.rb": {
+    "mtime": 1788299949.8886619,
+    "seen": 1792697127.7934046,
+    "ast_hash": "1671147a073101032a2c80b97d9690af",
+    "semantic_hash": "1671147a073101032a2c80b97d9690af"
+  },
+  "Data/Scripts/026_PBS data/022_PhoneMessage.rb": {
+    "mtime": 1788299949.8886793,
+    "seen": 1792697127.7934053,
+    "ast_hash": "6ce6fd281ac77b911881c5654d42cc34",
+    "semantic_hash": "6ce6fd281ac77b911881c5654d42cc34"
+  },
+  "Data/Scripts/028_Battle/002_Battle.rb": {
+    "mtime": 1791574249.6683815,
+    "seen": 1792697127.793406,
+    "ast_hash": "38c35d030021952651813754d8a7ce29",
+    "semantic_hash": "38c35d030021952651813754d8a7ce29"
+  },
+  "Data/Scripts/028_Battle/003_Battle_StartAndEnd.rb": {
+    "mtime": 1791675043.3142653,
+    "seen": 1792697127.7934065,
+    "ast_hash": "7b2923d9286661d719d94aee6e277f8c",
+    "semantic_hash": "7b2923d9286661d719d94aee6e277f8c"
+  },
+  "Data/Scripts/028_Battle/004_Battle_ExpAndMoveLearning.rb": {
+    "mtime": 1791675626.681862,
+    "seen": 1792697127.7934074,
+    "ast_hash": "c9fd3de150267b4c3c2fb2591e90e0cb",
+    "semantic_hash": "c9fd3de150267b4c3c2fb2591e90e0cb"
+  },
+  "Data/Scripts/028_Battle/005_Battle_ActionAttacksPriority.rb": {
+    "mtime": 1788299949.8888137,
+    "seen": 1792697127.7934082,
+    "ast_hash": "5139e156bf5a7698c79e3e34b7ef1e7e",
+    "semantic_hash": "5139e156bf5a7698c79e3e34b7ef1e7e"
+  },
+  "Data/Scripts/028_Battle/006_Battle_ActionSwitching.rb": {
+    "mtime": 1791318415.681313,
+    "seen": 1792697127.793409,
+    "ast_hash": "28faf40b3188139553d73c765e0f8176",
+    "semantic_hash": "28faf40b3188139553d73c765e0f8176"
+  },
+  "Data/Scripts/028_Battle/007_Battle_ActionUseItem.rb": {
+    "mtime": 1788299949.888873,
+    "seen": 1792697127.7934096,
+    "ast_hash": "cf5a9cd98e2209b8b1eb43c3a332a223",
+    "semantic_hash": "cf5a9cd98e2209b8b1eb43c3a332a223"
+  },
+  "Data/Scripts/028_Battle/008_Battle_ActionRunning.rb": {
+    "mtime": 1788299949.8888886,
+    "seen": 1792697127.7934103,
+    "ast_hash": "097a7f53a2597bf1584005ec20ddfd2a",
+    "semantic_hash": "097a7f53a2597bf1584005ec20ddfd2a"
+  },
+  "Data/Scripts/028_Battle/009_Battle_ActionOther.rb": {
+    "mtime": 1791812848.634011,
+    "seen": 1792697127.793411,
+    "ast_hash": "150e7c06c40f70d27bc3f9967bed7617",
+    "semantic_hash": "150e7c06c40f70d27bc3f9967bed7617"
+  },
+  "Data/Scripts/028_Battle/010_Battle_CommandPhase.rb": {
+    "mtime": 1788299949.8889205,
+    "seen": 1792697127.7934115,
+    "ast_hash": "f735a164d42202067115a3be7410d2b2",
+    "semantic_hash": "f735a164d42202067115a3be7410d2b2"
+  },
+  "Data/Scripts/028_Battle/011_Battle_AttackPhase.rb": {
+    "mtime": 1788299949.888941,
+    "seen": 1792697127.7934124,
+    "ast_hash": "c993332d2fe8dc0b3a1dd954dd94d592",
+    "semantic_hash": "c993332d2fe8dc0b3a1dd954dd94d592"
+  },
+  "Data/Scripts/028_Battle/012_Battle_EndOfRoundPhase.rb": {
+    "mtime": 1791572952.845228,
+    "seen": 1792697127.793413,
+    "ast_hash": "96346e43017a5034621ad7cf638afea5",
+    "semantic_hash": "96346e43017a5034621ad7cf638afea5"
+  },
+  "Data/Scripts/029_Battler/002_Battle_Battler.rb": {
+    "mtime": 1792535310.6781838,
+    "seen": 1792697127.7934136,
+    "ast_hash": "194f1c37b707909f40076dfdb2b81b17",
+    "semantic_hash": "194f1c37b707909f40076dfdb2b81b17"
+  },
+  "Data/Scripts/029_Battler/003_Battler_Initialize.rb": {
+    "mtime": 1788556959.1614444,
+    "seen": 1792697127.7934146,
+    "ast_hash": "a92fb8d6e0b18b5d22761f09d463e853",
+    "semantic_hash": "a92fb8d6e0b18b5d22761f09d463e853"
+  },
+  "Data/Scripts/029_Battler/004_Battler_ChangeSelf.rb": {
+    "mtime": 1791572948.7665977,
+    "seen": 1792697127.793415,
+    "ast_hash": "73d4f18f060481cedd9621af24d257a8",
+    "semantic_hash": "73d4f18f060481cedd9621af24d257a8"
+  },
+  "Data/Scripts/029_Battler/005_Battler_Statuses.rb": {
+    "mtime": 1788518748.2031474,
+    "seen": 1792697127.7934158,
+    "ast_hash": "bddba4ab12889a77ab6aaf2fb818ea45",
+    "semantic_hash": "bddba4ab12889a77ab6aaf2fb818ea45"
+  },
+  "Data/Scripts/029_Battler/006_Battler_StatStages.rb": {
+    "mtime": 1788518748.203319,
+    "seen": 1792697127.7934165,
+    "ast_hash": "c9b09d8867b47b7b496bf9a016616af9",
+    "semantic_hash": "c9b09d8867b47b7b496bf9a016616af9"
+  },
+  "Data/Scripts/029_Battler/007_Battler_AbilityAndItem.rb": {
+    "mtime": 1791574246.1527898,
+    "seen": 1792697127.793417,
+    "ast_hash": "d7dba5d1b3c504685a4acd928bd65e8c",
+    "semantic_hash": "d7dba5d1b3c504685a4acd928bd65e8c"
+  },
+  "Data/Scripts/029_Battler/008_Battler_UseMove.rb": {
+    "mtime": 1791574234.476964,
+    "seen": 1792697127.7934177,
+    "ast_hash": "2bff7564d8961f46fb6c44eee2c52f7d",
+    "semantic_hash": "2bff7564d8961f46fb6c44eee2c52f7d"
+  },
+  "Data/Scripts/029_Battler/009_Battler_UseMoveTargeting.rb": {
+    "mtime": 1788518748.2034688,
+    "seen": 1792697127.7934184,
+    "ast_hash": "5e004850f61b972958d2c1b00624469d",
+    "semantic_hash": "5e004850f61b972958d2c1b00624469d"
+  },
+  "Data/Scripts/029_Battler/010_Battler_UseMoveSuccessChecks.rb": {
+    "mtime": 1791575465.5263984,
+    "seen": 1792697127.7934191,
+    "ast_hash": "9a75dc3cbb91efdd3ec6c080892293b1",
+    "semantic_hash": "9a75dc3cbb91efdd3ec6c080892293b1"
+  },
+  "Data/Scripts/029_Battler/011_Battler_UseMoveTriggerEffects.rb": {
+    "mtime": 1788518748.2035472,
+    "seen": 1792697127.79342,
+    "ast_hash": "fa3b16d5675514e52fe130c62507e39c",
+    "semantic_hash": "fa3b16d5675514e52fe130c62507e39c"
+  },
+  "Data/Scripts/030_Move/002_Battle_Move.rb": {
+    "mtime": 1791316117.8688052,
+    "seen": 1792697127.7934206,
+    "ast_hash": "d6cc4b58db8b74c7a06b3c82ea14143d",
+    "semantic_hash": "d6cc4b58db8b74c7a06b3c82ea14143d"
+  },
+  "Data/Scripts/030_Move/003_Move_Usage.rb": {
+    "mtime": 1788518748.2036147,
+    "seen": 1792697127.7934213,
+    "ast_hash": "042d1cfacd273f2c5e7b06da66944525",
+    "semantic_hash": "042d1cfacd273f2c5e7b06da66944525"
+  },
+  "Data/Scripts/030_Move/004_Move_UsageCalculations.rb": {
+    "mtime": 1791575446.6224208,
+    "seen": 1792697127.7934217,
+    "ast_hash": "36ab3a506d810d2f70909ac1a4a0828a",
+    "semantic_hash": "36ab3a506d810d2f70909ac1a4a0828a"
+  },
+  "Data/Scripts/030_Move/005_Move_BaseEffects.rb": {
+    "mtime": 1791584882.2925658,
+    "seen": 1792697127.7934227,
+    "ast_hash": "32423ba46c44aed561d871e5c7512080",
+    "semantic_hash": "32423ba46c44aed561d871e5c7512080"
+  },
+  "Data/Scripts/030_Move/006_MoveEffects_Misc.rb": {
+    "mtime": 1792134571.1889138,
+    "seen": 1792697127.7934234,
+    "ast_hash": "9ec7dc496f819698b8e0198695f5787d",
+    "semantic_hash": "9ec7dc496f819698b8e0198695f5787d"
+  },
+  "Data/Scripts/030_Move/007_MoveEffects_BattlerStats.rb": {
+    "mtime": 1792134571.1889138,
+    "seen": 1792697127.793424,
+    "ast_hash": "435142873f82b339e6df5d6f6d885911",
+    "semantic_hash": "435142873f82b339e6df5d6f6d885911"
+  },
+  "Data/Scripts/030_Move/008_MoveEffects_BattlerOther.rb": {
+    "mtime": 1788518748.203936,
+    "seen": 1792697127.7934246,
+    "ast_hash": "c86e12c2c8e1438c07401ae944ebf784",
+    "semantic_hash": "c86e12c2c8e1438c07401ae944ebf784"
+  },
+  "Data/Scripts/030_Move/009_MoveEffects_MoveAttributes.rb": {
+    "mtime": 1788518748.2040124,
+    "seen": 1792697127.793425,
+    "ast_hash": "7e0447942b4a8fa23bf0892c8774d874",
+    "semantic_hash": "7e0447942b4a8fa23bf0892c8774d874"
+  },
+  "Data/Scripts/030_Move/010_MoveEffects_MultiHit.rb": {
+    "mtime": 1788299949.8897128,
+    "seen": 1792697127.7934256,
+    "ast_hash": "ec99fbeaff10710d18be3aa6fd62e133",
+    "semantic_hash": "ec99fbeaff10710d18be3aa6fd62e133"
+  },
+  "Data/Scripts/030_Move/011_MoveEffects_Healing.rb": {
+    "mtime": 1791572950.9004014,
+    "seen": 1792697127.7934265,
+    "ast_hash": "73f69469aed197e62865176efe0618f4",
+    "semantic_hash": "73f69469aed197e62865176efe0618f4"
+  },
+  "Data/Scripts/030_Move/012_MoveEffects_Items.rb": {
+    "mtime": 1792535310.6781838,
+    "seen": 1792697127.793427,
+    "ast_hash": "d08c677baa570edc1d4efd247adffb49",
+    "semantic_hash": "d08c677baa570edc1d4efd247adffb49"
+  },
+  "Data/Scripts/030_Move/013_MoveEffects_ChangeMoveEffect.rb": {
+    "mtime": 1788518748.2041316,
+    "seen": 1792697127.7934277,
+    "ast_hash": "46261ed46b14be92eb303447c30b0c77",
+    "semantic_hash": "46261ed46b14be92eb303447c30b0c77"
+  },
+  "Data/Scripts/030_Move/014_MoveEffects_SwitchingActing.rb": {
+    "mtime": 1788971756.0593312,
+    "seen": 1792697127.7934282,
+    "ast_hash": "1a5a017dd9d7ce3de32629cf0b9f22aa",
+    "semantic_hash": "1a5a017dd9d7ce3de32629cf0b9f22aa"
+  },
+  "Data/Scripts/031_Scene/002_Battle_Scene.rb": {
+    "mtime": 1788299949.889811,
+    "seen": 1792697127.793429,
+    "ast_hash": "5807bf1f322c9be51db9acd3b927cb21",
+    "semantic_hash": "5807bf1f322c9be51db9acd3b927cb21"
+  },
+  "Data/Scripts/031_Scene/003_Scene_Initialize.rb": {
+    "mtime": 1788299949.8898811,
+    "seen": 1792697127.7934299,
+    "ast_hash": "cf4e9e0c0ccf979c1bf9b919d213ae07",
+    "semantic_hash": "cf4e9e0c0ccf979c1bf9b919d213ae07"
+  },
+  "Data/Scripts/031_Scene/004_Scene_ChooseCommands.rb": {
+    "mtime": 1792011885.191748,
+    "seen": 1792697127.7934306,
+    "ast_hash": "42bcc1dfec768034343e2493cc7dc5be",
+    "semantic_hash": "42bcc1dfec768034343e2493cc7dc5be"
+  },
+  "Data/Scripts/031_Scene/005_Scene_PlayAnimations.rb": {
+    "mtime": 1791314809.5681524,
+    "seen": 1792697127.793431,
+    "ast_hash": "9cccdf7205204c35fd8945346ea71a74",
+    "semantic_hash": "9cccdf7205204c35fd8945346ea71a74"
+  },
+  "Data/Scripts/031_Scene/006_Battle_Scene_Menus.rb": {
+    "mtime": 1788299949.8899748,
+    "seen": 1792697127.7934318,
+    "ast_hash": "137c6860a5db1abecba28fa2e1b6c02a",
+    "semantic_hash": "137c6860a5db1abecba28fa2e1b6c02a"
+  },
+  "Data/Scripts/031_Scene/007_Battle_Scene_Objects.rb": {
+    "mtime": 1788518748.2043161,
+    "seen": 1792697127.7934322,
+    "ast_hash": "3f8ff98acbcf569b279dc1c624f910d2",
+    "semantic_hash": "3f8ff98acbcf569b279dc1c624f910d2"
+  },
+  "Data/Scripts/031_Scene/008_Battle_Scene_BaseAnimation.rb": {
+    "mtime": 1788299949.8901165,
+    "seen": 1792697127.793433,
+    "ast_hash": "8aa6ee9fe7d6032b8199fde739557fbf",
+    "semantic_hash": "8aa6ee9fe7d6032b8199fde739557fbf"
+  },
+  "Data/Scripts/031_Scene/009_Battle_Scene_Animations.rb": {
+    "mtime": 1788518748.2043643,
+    "seen": 1792697127.7934337,
+    "ast_hash": "56a90fc95af65b06fc18e8a553442376",
+    "semantic_hash": "56a90fc95af65b06fc18e8a553442376"
+  },
+  "Data/Scripts/031_Scene/010_Battle_DebugScene.rb": {
+    "mtime": 1788518748.2044206,
+    "seen": 1792697127.7934344,
+    "ast_hash": "82458977b72d85c050e6c0b47c6313b8",
+    "semantic_hash": "82458977b72d85c050e6c0b47c6313b8"
+  },
+  "Data/Scripts/031_Scene/011_Battle_Scene_Arceus_Transform.rb": {
+    "mtime": 1788299949.8902013,
+    "seen": 1792697127.7934349,
+    "ast_hash": "a6b9fe4dcac16e5fe8648801f01aa44f",
+    "semantic_hash": "a6b9fe4dcac16e5fe8648801f01aa44f"
+  },
+  "Data/Scripts/031_Scene/012_Fondos Terrenos.rb": {
+    "mtime": 1792134586.1999335,
+    "seen": 1792697127.7934353,
+    "ast_hash": "277960abaff198ad0ad1a6e96b4b7fd5",
+    "semantic_hash": "277960abaff198ad0ad1a6e96b4b7fd5"
+  },
+  "Data/Scripts/031_Scene/013_ContinuousWeatherAnimations.rb": {
+    "mtime": 1788518748.2044847,
+    "seen": 1792697127.793436,
+    "ast_hash": "382a1b84a8870af1a8542a1d16dd5516",
+    "semantic_hash": "382a1b84a8870af1a8542a1d16dd5516"
+  },
+  "Data/Scripts/032_AI/002_Battle_AI.rb": {
+    "mtime": 1791227751.3947568,
+    "seen": 1792697127.7934368,
+    "ast_hash": "2fa86b4e8de95b769dcd65b074c5d26d",
+    "semantic_hash": "2fa86b4e8de95b769dcd65b074c5d26d"
+  },
+  "Data/Scripts/032_AI/003_AI_Switch.rb": {
+    "mtime": 1792657057.229284,
+    "seen": 1792697127.7934377,
+    "ast_hash": "79ebe9b92a7448a0988f6b13f3065978",
+    "semantic_hash": "79ebe9b92a7448a0988f6b13f3065978"
+  },
+  "Data/Scripts/032_AI/004_AI_UseItem.rb": {
+    "mtime": 1791243690.7854292,
+    "seen": 1792697127.7934382,
+    "ast_hash": "0bb39bb285fcaba0f5f8e565754abe33",
+    "semantic_hash": "0bb39bb285fcaba0f5f8e565754abe33"
+  },
+  "Data/Scripts/032_AI/005_AI_MegaEvolve.rb": {
+    "mtime": 1791227751.39927,
+    "seen": 1792697127.793439,
+    "ast_hash": "304156d717540049ea9a186c4cdbce46",
+    "semantic_hash": "304156d717540049ea9a186c4cdbce46"
+  },
+  "Data/Scripts/032_AI/006_AI_ChooseMove.rb": {
+    "mtime": 1791227751.400513,
+    "seen": 1792697127.7934394,
+    "ast_hash": "f66ad5dd5563ce0218209e07da80b8ba",
+    "semantic_hash": "f66ad5dd5563ce0218209e07da80b8ba"
+  },
+  "Data/Scripts/032_AI/007_AI_ChooseMove_GenericEffects.rb": {
+    "mtime": 1791299567.7234228,
+    "seen": 1792697127.79344,
+    "ast_hash": "1991ae8149d93e8e1a60e9f899b4d17f",
+    "semantic_hash": "1991ae8149d93e8e1a60e9f899b4d17f"
+  },
+  "Data/Scripts/032_AI/008_AI_ChooseMove_OtherScores.rb": {
+    "mtime": 1791582760.4571419,
+    "seen": 1792697127.7934408,
+    "ast_hash": "a2fce1fb14a03dabaf58ba6070a58d39",
+    "semantic_hash": "a2fce1fb14a03dabaf58ba6070a58d39"
+  },
+  "Data/Scripts/032_AI/009_AI_Utilities.rb": {
+    "mtime": 1791584997.2371838,
+    "seen": 1792697127.7934415,
+    "ast_hash": "8171004cd20f1ee1f6cfc128e3775117",
+    "semantic_hash": "8171004cd20f1ee1f6cfc128e3775117"
+  },
+  "Data/Scripts/032_AI/010_AITrainer.rb": {
+    "mtime": 1791226916.051097,
+    "seen": 1792697127.793443,
+    "ast_hash": "1c1a86ae39bc7908e498679a3d84fdb6",
+    "semantic_hash": "1c1a86ae39bc7908e498679a3d84fdb6"
+  },
+  "Data/Scripts/032_AI/011_AIBattler.rb": {
+    "mtime": 1791584990.955966,
+    "seen": 1792697127.793444,
+    "ast_hash": "2e782f32d9008af6d7da166e6bfa29fb",
+    "semantic_hash": "2e782f32d9008af6d7da166e6bfa29fb"
+  },
+  "Data/Scripts/032_AI/012_AIMove.rb": {
+    "mtime": 1791316166.4981635,
+    "seen": 1792697127.7934444,
+    "ast_hash": "1d854259d903bae2e5269e6485894f6f",
+    "semantic_hash": "1d854259d903bae2e5269e6485894f6f"
+  },
+  "Data/Scripts/032_AI/013_AI_ReserveDamage.rb": {
+    "mtime": 1792530152.7283657,
+    "seen": 1792697127.793445,
+    "ast_hash": "ede90177ce1705d0cab2389a2b59d1a8",
+    "semantic_hash": "ede90177ce1705d0cab2389a2b59d1a8"
+  },
+  "Data/Scripts/032_AI/014_AI_SwitchMemory.rb": {
+    "mtime": 1791323579.6701214,
+    "seen": 1792697127.7934456,
+    "ast_hash": "2dbe3ab8241424283d54cb21a7ff7fc4",
+    "semantic_hash": "2dbe3ab8241424283d54cb21a7ff7fc4"
+  },
+  "Data/Scripts/032_AI/099_AI_Improvements.rb": {
+    "mtime": 1791584985.2758098,
+    "seen": 1792697127.7934463,
+    "ast_hash": "898993cd1df51ff9016dedefd879bbd5",
+    "semantic_hash": "898993cd1df51ff9016dedefd879bbd5"
+  },
+  "Data/Scripts/033_AI MoveEffects/002_AI_MoveEffects_Misc.rb": {
+    "mtime": 1791310083.4614992,
+    "seen": 1792697127.7934473,
+    "ast_hash": "d3b283be9fe28e17d48858c4a2b2491b",
+    "semantic_hash": "d3b283be9fe28e17d48858c4a2b2491b"
+  },
+  "Data/Scripts/033_AI MoveEffects/003_AI_MoveEffects_BattlerStats.rb": {
+    "mtime": 1791315179.8134396,
+    "seen": 1792697127.7934477,
+    "ast_hash": "e44d6532f29c010799bc9fa1f907fc59",
+    "semantic_hash": "e44d6532f29c010799bc9fa1f907fc59"
+  },
+  "Data/Scripts/033_AI MoveEffects/004_AI_MoveEffects_BattlerOther.rb": {
+    "mtime": 1791302736.2518864,
+    "seen": 1792697127.7934484,
+    "ast_hash": "ea8af405771c521db0b7f148c590de67",
+    "semantic_hash": "ea8af405771c521db0b7f148c590de67"
+  },
+  "Data/Scripts/033_AI MoveEffects/005_AI_MoveEffects_MoveAttributes.rb": {
+    "mtime": 1791584981.6092248,
+    "seen": 1792697127.793449,
+    "ast_hash": "d4869fec7798ef4bbe1c9049238395c2",
+    "semantic_hash": "d4869fec7798ef4bbe1c9049238395c2"
+  },
+  "Data/Scripts/033_AI MoveEffects/006_AI_MoveEffects_MultiHit.rb": {
+    "mtime": 1791575656.1170049,
+    "seen": 1792697127.7934496,
+    "ast_hash": "141b6ad6e0ffaf47b4a58f7ca55cedf4",
+    "semantic_hash": "141b6ad6e0ffaf47b4a58f7ca55cedf4"
+  },
+  "Data/Scripts/033_AI MoveEffects/007_AI_MoveEffects_Healing.rb": {
+    "mtime": 1791572887.3923643,
+    "seen": 1792697127.7934504,
+    "ast_hash": "37444fe6b316e831178cf32b1a639dc5",
+    "semantic_hash": "37444fe6b316e831178cf32b1a639dc5"
+  },
+  "Data/Scripts/033_AI MoveEffects/008_AI_MoveEffects_Items.rb": {
+    "mtime": 1788299949.8908598,
+    "seen": 1792697127.7934508,
+    "ast_hash": "9e352987a6f1695c89fadc0d91a4408b",
+    "semantic_hash": "9e352987a6f1695c89fadc0d91a4408b"
+  },
+  "Data/Scripts/033_AI MoveEffects/009_AI_MoveEffects_ChangeMoveEffect.rb": {
+    "mtime": 1788299949.8908794,
+    "seen": 1792697127.7934513,
+    "ast_hash": "1d354721a992763b66290bce173b797a",
+    "semantic_hash": "1d354721a992763b66290bce173b797a"
+  },
+  "Data/Scripts/033_AI MoveEffects/010_AI_MoveEffects_SwitchingActing.rb": {
+    "mtime": 1791584496.986338,
+    "seen": 1792697127.793452,
+    "ast_hash": "9f15db6106aa909bd8fd683c4baa17e6",
+    "semantic_hash": "9f15db6106aa909bd8fd683c4baa17e6"
+  },
+  "Data/Scripts/034_Other battle code/002_PBEffects.rb": {
+    "mtime": 1788299949.890919,
+    "seen": 1792697127.7934525,
+    "ast_hash": "d8a63b184e0ee7016b3ce7a8932ba131",
+    "semantic_hash": "d8a63b184e0ee7016b3ce7a8932ba131"
+  },
+  "Data/Scripts/034_Other battle code/003_Battle_ActiveField.rb": {
+    "mtime": 1788299949.8909864,
+    "seen": 1792697127.793453,
+    "ast_hash": "e156666acdbae3fda094ef1aed65a539",
+    "semantic_hash": "e156666acdbae3fda094ef1aed65a539"
+  },
+  "Data/Scripts/034_Other battle code/004_Battle_DamageState.rb": {
+    "mtime": 1788299949.8909864,
+    "seen": 1792697127.793454,
+    "ast_hash": "7fa73775e549645533870a03509ce5cb",
+    "semantic_hash": "7fa73775e549645533870a03509ce5cb"
+  },
+  "Data/Scripts/034_Other battle code/005_Battle_Peers.rb": {
+    "mtime": 1788299949.8910089,
+    "seen": 1792697127.7934544,
+    "ast_hash": "131cd3809054fdecce1503803fab0366",
+    "semantic_hash": "131cd3809054fdecce1503803fab0366"
+  },
+  "Data/Scripts/034_Other battle code/006_Battle_CatchAndStoreMixin.rb": {
+    "mtime": 1788299949.8910203,
+    "seen": 1792697127.7934551,
+    "ast_hash": "2963cc5facc1c837989d35aef4abb36d",
+    "semantic_hash": "2963cc5facc1c837989d35aef4abb36d"
+  },
+  "Data/Scripts/034_Other battle code/007_Battle_Clauses.rb": {
+    "mtime": 1788299949.8910458,
+    "seen": 1792697127.7934556,
+    "ast_hash": "f20a1c05138f191be2fae636f22e0f3a",
+    "semantic_hash": "f20a1c05138f191be2fae636f22e0f3a"
+  },
+  "Data/Scripts/034_Other battle code/008_BattleAnimationPlayer.rb": {
+    "mtime": 1788299949.8910458,
+    "seen": 1792697127.7934563,
+    "ast_hash": "4e65f7a168949be9277f2ff1116249dc",
+    "semantic_hash": "4e65f7a168949be9277f2ff1116249dc"
+  },
+  "Data/Scripts/034_Other battle code/009_Battle_AbilityEffects.rb": {
+    "mtime": 1792535310.6781838,
+    "seen": 1792697127.7934568,
+    "ast_hash": "3af0f291de3fa1fff1d659935f1153ac",
+    "semantic_hash": "3af0f291de3fa1fff1d659935f1153ac"
+  },
+  "Data/Scripts/034_Other battle code/010_Battle_ItemEffects.rb": {
+    "mtime": 1791575426.644533,
+    "seen": 1792697127.7934575,
+    "ast_hash": "c45d4efa0376d4ed7702d4ad0dff3f03",
+    "semantic_hash": "c45d4efa0376d4ed7702d4ad0dff3f03"
+  },
+  "Data/Scripts/034_Other battle code/011_Battle_PokeBallEffects.rb": {
+    "mtime": 1788299949.8913271,
+    "seen": 1792697127.7934582,
+    "ast_hash": "43b868becc434f1e2eb4300124633948",
+    "semantic_hash": "43b868becc434f1e2eb4300124633948"
+  },
+  "Data/Scripts/034_Other battle code/012_MinimalGrinding.rb": {
+    "mtime": 1791647535.8104012,
+    "seen": 1792697127.7934587,
+    "ast_hash": "5229789a7d8dfff6dc79aa54013d93e3",
+    "semantic_hash": "5229789a7d8dfff6dc79aa54013d93e3"
+  },
+  "Data/Scripts/035_Other battle types/002_SafariBattle.rb": {
+    "mtime": 1788299949.8913271,
+    "seen": 1792697127.7934592,
+    "ast_hash": "cb84d916e2eb906cee6dd1665bb5e49c",
+    "semantic_hash": "cb84d916e2eb906cee6dd1665bb5e49c"
+  },
+  "Data/Scripts/035_Other battle types/003_BugContestBattle.rb": {
+    "mtime": 1788299949.8913798,
+    "seen": 1792697127.7934597,
+    "ast_hash": "850952b4aceb3b347384a70d0bfe84d5",
+    "semantic_hash": "850952b4aceb3b347384a70d0bfe84d5"
+  },
+  "Data/Scripts/035_Other battle types/004_BattlePalaceBattle.rb": {
+    "mtime": 1788299949.8913925,
+    "seen": 1792697127.7934604,
+    "ast_hash": "0d260841616a7bc28f2de9dae5a5107d",
+    "semantic_hash": "0d260841616a7bc28f2de9dae5a5107d"
+  },
+  "Data/Scripts/035_Other battle types/005_BattleArenaBattle.rb": {
+    "mtime": 1788299949.8914104,
+    "seen": 1792697127.793461,
+    "ast_hash": "7c1dbd9021f6980fa38e24e22637de0f",
+    "semantic_hash": "7c1dbd9021f6980fa38e24e22637de0f"
+  },
+  "Data/Scripts/035_Other battle types/006_RecordedBattle.rb": {
+    "mtime": 1788299949.8914304,
+    "seen": 1792697127.7934616,
+    "ast_hash": "8b4e77ffaa75ab7048ac00e6de2f53e0",
+    "semantic_hash": "8b4e77ffaa75ab7048ac00e6de2f53e0"
+  },
+  "Data/Scripts/037_Overworld/002_Overworld.rb": {
+    "mtime": 1788520032.8898053,
+    "seen": 1792697127.793462,
+    "ast_hash": "825ebf283e4394d1f67be38e497ce73d",
+    "semantic_hash": "825ebf283e4394d1f67be38e497ce73d"
+  },
+  "Data/Scripts/037_Overworld/003_Overworld_Metadata.rb": {
+    "mtime": 1788299949.891495,
+    "seen": 1792697127.7934628,
+    "ast_hash": "04709c7498007023437794f27d8239e6",
+    "semantic_hash": "04709c7498007023437794f27d8239e6"
+  },
+  "Data/Scripts/037_Overworld/004_Overworld_Time.rb": {
+    "mtime": 1788299949.89151,
+    "seen": 1792697127.7934632,
+    "ast_hash": "b7b1b1608f5e22556d4127e57ea403c2",
+    "semantic_hash": "b7b1b1608f5e22556d4127e57ea403c2"
+  },
+  "Data/Scripts/037_Overworld/005_Overworld_FieldMoves.rb": {
+    "mtime": 1788299949.89153,
+    "seen": 1792697127.793464,
+    "ast_hash": "58d4569d3b6561bb4694f7a6e6d8ca15",
+    "semantic_hash": "58d4569d3b6561bb4694f7a6e6d8ca15"
+  },
+  "Data/Scripts/037_Overworld/006_Overworld_Fishing.rb": {
+    "mtime": 1788299949.8915637,
+    "seen": 1792697127.7934647,
+    "ast_hash": "25528359548e100f7d21e44ed3636660",
+    "semantic_hash": "25528359548e100f7d21e44ed3636660"
+  },
+  "Data/Scripts/037_Overworld/007_Overworld_BerryPlants.rb": {
+    "mtime": 1788520032.8898666,
+    "seen": 1792697127.7934651,
+    "ast_hash": "9f55f4f2b2193ecaa4be2b340abd28ce",
+    "semantic_hash": "9f55f4f2b2193ecaa4be2b340abd28ce"
+  },
+  "Data/Scripts/037_Overworld/008_Overworld_DayCare.rb": {
+    "mtime": 1788518748.2056262,
+    "seen": 1792697127.7934659,
+    "ast_hash": "234247624ee69b84d24a7bdea89d6197",
+    "semantic_hash": "234247624ee69b84d24a7bdea89d6197"
+  },
+  "Data/Scripts/037_Overworld/009_Overworld_RandomDungeons.rb": {
+    "mtime": 1788299949.8916438,
+    "seen": 1792697127.7934663,
+    "ast_hash": "3e57b88bc9891b164f0a8fd5864092b6",
+    "semantic_hash": "3e57b88bc9891b164f0a8fd5864092b6"
+  },
+  "Data/Scripts/037_Overworld/010_Events Utilities.rb": {
+    "mtime": 1788520032.8898933,
+    "seen": 1792697127.7934668,
+    "ast_hash": "32af90705c35685430dde00ce8953939",
+    "semantic_hash": "32af90705c35685430dde00ce8953939"
+  },
+  "Data/Scripts/037_Overworld/011_Fancy Camera.rb": {
+    "mtime": 1788520032.8899403,
+    "seen": 1792697127.7934678,
+    "ast_hash": "ff53f12f55aa6fa02d6f6808b5fa79c9",
+    "semantic_hash": "ff53f12f55aa6fa02d6f6808b5fa79c9"
+  },
+  "Data/Scripts/038_Overworld visuals/002_Overworld_Weather.rb": {
+    "mtime": 1788962903.8315494,
+    "seen": 1792697127.7934682,
+    "ast_hash": "0569395e2f263a0cd446b8fad036e03b",
+    "semantic_hash": "0569395e2f263a0cd446b8fad036e03b"
+  },
+  "Data/Scripts/038_Overworld visuals/003_Overworld_Overlays.rb": {
+    "mtime": 1788520032.8902068,
+    "seen": 1792697127.7934687,
+    "ast_hash": "b6fa54f749180755339daf4f5be7a077",
+    "semantic_hash": "b6fa54f749180755339daf4f5be7a077"
+  },
+  "Data/Scripts/038_Overworld visuals/004_Overworld_MapTransitionAnims.rb": {
+    "mtime": 1788299949.8917992,
+    "seen": 1792697127.7934692,
+    "ast_hash": "04d64165221e9dc582428246c0243219",
+    "semantic_hash": "04d64165221e9dc582428246c0243219"
+  },
+  "Data/Scripts/038_Overworld visuals/005_Exit Arrows.rb": {
+    "mtime": 1788520032.8902678,
+    "seen": 1792697127.79347,
+    "ast_hash": "5a62edafd8ebadd1fd553ca51e03e414",
+    "semantic_hash": "5a62edafd8ebadd1fd553ca51e03e414"
+  },
+  "Data/Scripts/038_Overworld visuals/006_Overworld Shadows EX.rb": {
+    "mtime": 1791242865.550494,
+    "seen": 1792697127.7934704,
+    "ast_hash": "1e54c30056bdc1acb8b32840d5eed360",
+    "semantic_hash": "1e54c30056bdc1acb8b32840d5eed360"
+  },
+  "Data/Scripts/038_Overworld visuals/007_Barras entrenadores.rb": {
+    "mtime": 1791386909.9056542,
+    "seen": 1792697127.7934713,
+    "ast_hash": "2188f477449802b1852d77cdcf40a020",
+    "semantic_hash": "2188f477449802b1852d77cdcf40a020"
+  },
+  "Data/Scripts/039_Battle triggering/002_Overworld_BattleStarting.rb": {
+    "mtime": 1788518748.2058673,
+    "seen": 1792697127.7934718,
+    "ast_hash": "dc91f4aaa42a7576213e10ef24536943",
+    "semantic_hash": "dc91f4aaa42a7576213e10ef24536943"
+  },
+  "Data/Scripts/039_Battle triggering/003_Overworld_BattleIntroAnim.rb": {
+    "mtime": 1788299949.8919232,
+    "seen": 1792697127.7934723,
+    "ast_hash": "bb0fe984990618c86bb0da39005cba7c",
+    "semantic_hash": "bb0fe984990618c86bb0da39005cba7c"
+  },
+  "Data/Scripts/039_Battle triggering/004_Overworld_WildEncounters.rb": {
+    "mtime": 1788518748.2058911,
+    "seen": 1792697127.7934728,
+    "ast_hash": "d49b724e04b3c142884be9322c471593",
+    "semantic_hash": "d49b724e04b3c142884be9322c471593"
+  },
+  "Data/Scripts/039_Battle triggering/005_Overworld_EncounterModifiers.rb": {
+    "mtime": 1788299949.8919806,
+    "seen": 1792697127.7934735,
+    "ast_hash": "7a204f86296a69cfe788a6d3c0d5d60f",
+    "semantic_hash": "7a204f86296a69cfe788a6d3c0d5d60f"
+  },
+  "Data/Scripts/039_Battle triggering/006_Overworld_RoamingPokemon.rb": {
+    "mtime": 1788299949.8920138,
+    "seen": 1792697127.793474,
+    "ast_hash": "be0017ee64190ac5d9af7c71f5ab4b30",
+    "semantic_hash": "be0017ee64190ac5d9af7c71f5ab4b30"
+  },
+  "Data/Scripts/041_Items/002_Item_Utilities.rb": {
+    "mtime": 1788299949.8920138,
+    "seen": 1792697127.7934747,
+    "ast_hash": "b303ecb5c46fa2e9bed3b6781fa8a357",
+    "semantic_hash": "b303ecb5c46fa2e9bed3b6781fa8a357"
+  },
+  "Data/Scripts/041_Items/003_Item_Effects.rb": {
+    "mtime": 1788518748.205996,
+    "seen": 1792697127.7934754,
+    "ast_hash": "e958f2c8f76aae730951c32f63c2ab1f",
+    "semantic_hash": "e958f2c8f76aae730951c32f63c2ab1f"
+  },
+  "Data/Scripts/041_Items/004_Item_BattleEffects.rb": {
+    "mtime": 1788299949.892134,
+    "seen": 1792697127.7934759,
+    "ast_hash": "d854ad88eab96e688b9cb8643050efe5",
+    "semantic_hash": "d854ad88eab96e688b9cb8643050efe5"
+  },
+  "Data/Scripts/041_Items/005_Item_Phone.rb": {
+    "mtime": 1788299949.892134,
+    "seen": 1792697127.7934763,
+    "ast_hash": "05b45c05a02da921c27bcf8a230fce70",
+    "semantic_hash": "05b45c05a02da921c27bcf8a230fce70"
+  },
+  "Data/Scripts/041_Items/006_Item_PokeRadar.rb": {
+    "mtime": 1788299949.892198,
+    "seen": 1792697127.793477,
+    "ast_hash": "8efc69fa47e6a0411863ef83933f2123",
+    "semantic_hash": "8efc69fa47e6a0411863ef83933f2123"
+  },
+  "Data/Scripts/041_Items/007_Item_Mail.rb": {
+    "mtime": 1788299949.8922188,
+    "seen": 1792697127.7934775,
+    "ast_hash": "6826e432e73ea0a7ff2834e47737aa20",
+    "semantic_hash": "6826e432e73ea0a7ff2834e47737aa20"
+  },
+  "Data/Scripts/041_Items/008_Item_Sprites.rb": {
+    "mtime": 1788299949.8922338,
+    "seen": 1792697127.7934783,
+    "ast_hash": "b3495c0a429c6245a5c286de5f53ec30",
+    "semantic_hash": "b3495c0a429c6245a5c286de5f53ec30"
+  },
+  "Data/Scripts/041_Items/009_PokemonBag.rb": {
+    "mtime": 1788518748.2060304,
+    "seen": 1792697127.793479,
+    "ast_hash": "9e6a967c6b6a46898957615d36caf265",
+    "semantic_hash": "9e6a967c6b6a46898957615d36caf265"
+  },
+  "Data/Scripts/041_Items/010_Pokevial.rb": {
+    "mtime": 1791587484.0851865,
+    "seen": 1792697127.7934794,
+    "ast_hash": "0c31e241dd02b17ab2a80b3891a0f752",
+    "semantic_hash": "0c31e241dd02b17ab2a80b3891a0f752"
+  },
+  "Data/Scripts/043_Pokemon/002_Pokemon.rb": {
+    "mtime": 1788970436.7891212,
+    "seen": 1792697127.7934802,
+    "ast_hash": "57f7eb01907d0452ffd49648cddadc40",
+    "semantic_hash": "57f7eb01907d0452ffd49648cddadc40"
+  },
+  "Data/Scripts/043_Pokemon/003_Pokemon_MegaEvolution.rb": {
+    "mtime": 1788970442.4481113,
+    "seen": 1792697127.7934806,
+    "ast_hash": "fad6eefcad37eb29ca22f9c4211ae17e",
+    "semantic_hash": "fad6eefcad37eb29ca22f9c4211ae17e"
+  },
+  "Data/Scripts/043_Pokemon/004_Pokemon_ShadowPokemon.rb": {
+    "mtime": 1788299949.8923607,
+    "seen": 1792697127.793481,
+    "ast_hash": "dced644f2555a4d558b35be6caec0254",
+    "semantic_hash": "dced644f2555a4d558b35be6caec0254"
+  },
+  "Data/Scripts/043_Pokemon/005_Pokemon_Move.rb": {
+    "mtime": 1788299949.8923607,
+    "seen": 1792697127.793482,
+    "ast_hash": "a0bb458c3dce8f38b0c11cf63e4b52dd",
+    "semantic_hash": "a0bb458c3dce8f38b0c11cf63e4b52dd"
+  },
+  "Data/Scripts/043_Pokemon/006_Pokemon_Owner.rb": {
+    "mtime": 1788299949.892392,
+    "seen": 1792697127.7934825,
+    "ast_hash": "f16f7a9df035368c9c6198e98c6e693a",
+    "semantic_hash": "f16f7a9df035368c9c6198e98c6e693a"
+  },
+  "Data/Scripts/044_Pokemon-related/002_FormHandlers.rb": {
+    "mtime": 1788518748.2062678,
+    "seen": 1792697127.793483,
+    "ast_hash": "914a616055407a52fb49993f84a7d9d5",
+    "semantic_hash": "914a616055407a52fb49993f84a7d9d5"
+  },
+  "Data/Scripts/044_Pokemon-related/003_ShadowPokemon_Other.rb": {
+    "mtime": 1788299949.892444,
+    "seen": 1792697127.7934835,
+    "ast_hash": "2a33d4c91d83d18873a12db8b86f62ac",
+    "semantic_hash": "2a33d4c91d83d18873a12db8b86f62ac"
+  },
+  "Data/Scripts/044_Pokemon-related/004_Pokemon_Sprites.rb": {
+    "mtime": 1791242865.550494,
+    "seen": 1792697127.7934842,
+    "ast_hash": "2422034d54bdc80dc05e02ef60849516",
+    "semantic_hash": "2422034d54bdc80dc05e02ef60849516"
+  },
+  "Data/Scripts/044_Pokemon-related/005_PokemonStorage.rb": {
+    "mtime": 1788518748.206363,
+    "seen": 1792697127.7934847,
+    "ast_hash": "9d75dfc0dd9a2f6e606dccbcf0f31fb8",
+    "semantic_hash": "9d75dfc0dd9a2f6e606dccbcf0f31fb8"
+  },
+  "Data/Scripts/044_Pokemon-related/006_FormChanger.rb": {
+    "mtime": 1788518748.2064214,
+    "seen": 1792697127.7934854,
+    "ast_hash": "b5c3ef8ebfd018dbfb2b4f8e1433f30c",
+    "semantic_hash": "b5c3ef8ebfd018dbfb2b4f8e1433f30c"
+  },
+  "Data/Scripts/044_Pokemon-related/007_Peinados_Furfrou.rb": {
+    "mtime": 1788299949.8925123,
+    "seen": 1792697127.7934859,
+    "ast_hash": "fb50e0c34f686604bffd369e911f3b9d",
+    "semantic_hash": "fb50e0c34f686604bffd369e911f3b9d"
+  },
+  "Data/Scripts/044_Pokemon-related/008_Trade_From_PC.rb": {
+    "mtime": 1788518748.2064652,
+    "seen": 1792697127.7934864,
+    "ast_hash": "80c2f8254e24678a586ec69a729d2123",
+    "semantic_hash": "80c2f8254e24678a586ec69a729d2123"
+  },
+  "Data/Scripts/046_Trainers and player/002_Trainer_Class.rb": {
+    "mtime": 1788299949.8925464,
+    "seen": 1792697127.793487,
+    "ast_hash": "ef5bca3adda106904bfba4ecf47c9d85",
+    "semantic_hash": "ef5bca3adda106904bfba4ecf47c9d85"
+  },
+  "Data/Scripts/046_Trainers and player/003_Trainer_LoadAndNew.rb": {
+    "mtime": 1788299949.8926,
+    "seen": 1792697127.7934875,
+    "ast_hash": "993bff1e1a8b7bd2f24c940cdda915e5",
+    "semantic_hash": "993bff1e1a8b7bd2f24c940cdda915e5"
+  },
+  "Data/Scripts/046_Trainers and player/004_Trainer_Sprites.rb": {
+    "mtime": 1788299949.8926156,
+    "seen": 1792697127.7934885,
+    "ast_hash": "ece4039669577eee482d7cbb288f524e",
+    "semantic_hash": "ece4039669577eee482d7cbb288f524e"
+  },
+  "Data/Scripts/046_Trainers and player/005_Player.rb": {
+    "mtime": 1788518748.2065315,
+    "seen": 1792697127.793489,
+    "ast_hash": "751c097329a68ab34084715dec825ddd",
+    "semantic_hash": "751c097329a68ab34084715dec825ddd"
+  },
+  "Data/Scripts/046_Trainers and player/006_Player_Pokedex.rb": {
+    "mtime": 1788518748.206576,
+    "seen": 1792697127.7934897,
+    "ast_hash": "6959df7eaa1e1395234585e4a23a51ed",
+    "semantic_hash": "6959df7eaa1e1395234585e4a23a51ed"
+  },
+  "Data/Scripts/047_UI Elements/001_UIControls.rb": {
+    "mtime": 1788299949.892629,
+    "seen": 1792697127.7934902,
+    "ast_hash": "6ed4379c6fe88193f08e9ddf2c73fbf3",
+    "semantic_hash": "6ed4379c6fe88193f08e9ddf2c73fbf3"
+  },
+  "Data/Scripts/047_UI Elements/002_ControlsContainer.rb": {
+    "mtime": 1788299949.892692,
+    "seen": 1792697127.7934906,
+    "ast_hash": "24b87db04ffd64e19c0ffe68e4b6bff6",
+    "semantic_hash": "24b87db04ffd64e19c0ffe68e4b6bff6"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/001_BaseControl.rb": {
+    "mtime": 1788299949.89271,
+    "seen": 1792697127.7934911,
+    "ast_hash": "35c986e68548a02b400ea21fb4be1cb6",
+    "semantic_hash": "35c986e68548a02b400ea21fb4be1cb6"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/002_Label.rb": {
+    "mtime": 1788299949.8927307,
+    "seen": 1792697127.7934916,
+    "ast_hash": "14572ee8707d8852d3ae16c33f1bcc95",
+    "semantic_hash": "14572ee8707d8852d3ae16c33f1bcc95"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/003_Checkbox.rb": {
+    "mtime": 1788299949.8927488,
+    "seen": 1792697127.7934923,
+    "ast_hash": "4ee8762dcbc9de92d347bd6834e8b12d",
+    "semantic_hash": "4ee8762dcbc9de92d347bd6834e8b12d"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/004_TextBox.rb": {
+    "mtime": 1788299949.8927488,
+    "seen": 1792697127.793493,
+    "ast_hash": "e8ae54d3e8f215890012d3269d2e9e98",
+    "semantic_hash": "e8ae54d3e8f215890012d3269d2e9e98"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/005_NumberSlider.rb": {
+    "mtime": 1788299949.8927817,
+    "seen": 1792697127.7934935,
+    "ast_hash": "d5a2354d7ea26ba6d479c09b07eb5798",
+    "semantic_hash": "d5a2354d7ea26ba6d479c09b07eb5798"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/006_NumberTextBox.rb": {
+    "mtime": 1788299949.8927817,
+    "seen": 1792697127.7934942,
+    "ast_hash": "9be9560389d6329153a687ba18690ad1",
+    "semantic_hash": "9be9560389d6329153a687ba18690ad1"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/007_Button.rb": {
+    "mtime": 1788299949.8928099,
+    "seen": 1792697127.7934947,
+    "ast_hash": "7f8ff5dbff573581c7e62d78f5848693",
+    "semantic_hash": "7f8ff5dbff573581c7e62d78f5848693"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/008_BitmapButton.rb": {
+    "mtime": 1788299949.8928175,
+    "seen": 1792697127.7934952,
+    "ast_hash": "03fee79a912106223d752820e4f796ef",
+    "semantic_hash": "03fee79a912106223d752820e4f796ef"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/009_List.rb": {
+    "mtime": 1788299949.8928275,
+    "seen": 1792697127.7934961,
+    "ast_hash": "c8d96433ed9004dbb0eaf8dac4ad42f9",
+    "semantic_hash": "c8d96433ed9004dbb0eaf8dac4ad42f9"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/010_DropDownList.rb": {
+    "mtime": 1788299949.8928478,
+    "seen": 1792697127.7934966,
+    "ast_hash": "d49bee30aad78308e21219b863be8d38",
+    "semantic_hash": "d49bee30aad78308e21219b863be8d38"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/011_TextBoxDropDownList.rb": {
+    "mtime": 1788299949.8928478,
+    "seen": 1792697127.7934973,
+    "ast_hash": "84c94310a2bce167f82ab674a90bbcc4",
+    "semantic_hash": "84c94310a2bce167f82ab674a90bbcc4"
+  },
+  "Data/Scripts/047_UI Elements/ControlElements/012_Scrollbar.rb": {
+    "mtime": 1788299949.8928835,
+    "seen": 1792697127.7934978,
+    "ast_hash": "1cf2154eb1f711a2332a10af9edbb1ab",
+    "semantic_hash": "1cf2154eb1f711a2332a10af9edbb1ab"
+  },
+  "Data/Scripts/048_UI/000_UI_base.rb": {
+    "mtime": 1788299949.8928835,
+    "seen": 1792697127.7934983,
+    "ast_hash": "770d9127772e18aed5b100d4ae234777",
+    "semantic_hash": "770d9127772e18aed5b100d4ae234777"
+  },
+  "Data/Scripts/048_UI/002_Pokegear Themes/002_Pokegear_Config.rb": {
+    "mtime": 1788299949.892936,
+    "seen": 1792697127.793499,
+    "ast_hash": "e7d5c87beb2e9c814c9766dfbafea60c",
+    "semantic_hash": "e7d5c87beb2e9c814c9766dfbafea60c"
+  },
+  "Data/Scripts/048_UI/002_Pokegear Themes/003_Pokegear_Main.rb": {
+    "mtime": 1788962903.831629,
+    "seen": 1792697127.7934995,
+    "ast_hash": "ad0222b5d256c161be1e60a1eabd25bc",
+    "semantic_hash": "ad0222b5d256c161be1e60a1eabd25bc"
+  },
+  "Data/Scripts/048_UI/002_Pokegear Themes/004_Pokegear_Themes.rb": {
+    "mtime": 1788962903.8316731,
+    "seen": 1792697127.7935002,
+    "ast_hash": "48b54e25bf0b2ab917290d75b2caf1f4",
+    "semantic_hash": "48b54e25bf0b2ab917290d75b2caf1f4"
+  },
+  "Data/Scripts/048_UI/002_Pokegear Themes/005_FL's Pokegear Watch addon.rb": {
+    "mtime": 1788299949.8929968,
+    "seen": 1792697127.7935007,
+    "ast_hash": "c0dcd89a4135d93a07b84142da479281",
+    "semantic_hash": "c0dcd89a4135d93a07b84142da479281"
+  },
+  "Data/Scripts/048_UI/002_Pokegear Themes/006_Pokegear_Phone.rb": {
+    "mtime": 1788962903.8316731,
+    "seen": 1792697127.7935011,
+    "ast_hash": "c726bed363cec231d2a7e5c94b0b36eb",
+    "semantic_hash": "c726bed363cec231d2a7e5c94b0b36eb"
+  },
+  "Data/Scripts/048_UI/002_Pokegear Themes/007_Pokegear_RegionMap.rb": {
+    "mtime": 1788962903.8317533,
+    "seen": 1792697127.7935016,
+    "ast_hash": "1e43fa011a9abd89eb442ccb072116c3",
+    "semantic_hash": "1e43fa011a9abd89eb442ccb072116c3"
+  },
+  "Data/Scripts/048_UI/002_Pokegear Themes/008_Pokegear_ThemeButton.rb": {
+    "mtime": 1788299949.893025,
+    "seen": 1792697127.793502,
+    "ast_hash": "c22344c7c363bab2c354fd7dad816f1d",
+    "semantic_hash": "c22344c7c363bab2c354fd7dad816f1d"
+  },
+  "Data/Scripts/048_UI/002_Pokegear Themes/009_Pokegear_ThemeOptions.rb": {
+    "mtime": 1788299949.8930516,
+    "seen": 1792697127.7935028,
+    "ast_hash": "126b1faa478fdc80744658f2a198eb76",
+    "semantic_hash": "126b1faa478fdc80744658f2a198eb76"
+  },
+  "Data/Scripts/048_UI/002_UI_PauseMenu.rb": {
+    "mtime": 1788299949.8930516,
+    "seen": 1792697127.7935035,
+    "ast_hash": "7c8380a573441259ee123529a6e451b9",
+    "semantic_hash": "7c8380a573441259ee123529a6e451b9"
+  },
+  "Data/Scripts/048_UI/003_Box Auto-Sort/002_Settings.rb": {
+    "mtime": 1788299949.893087,
+    "seen": 1792697127.793504,
+    "ast_hash": "4c04dbaf12f4fda1f5725136895691fa",
+    "semantic_hash": "4c04dbaf12f4fda1f5725136895691fa"
+  },
+  "Data/Scripts/048_UI/003_Box Auto-Sort/003_SortAlgorithms.rb": {
+    "mtime": 1788299949.8931031,
+    "seen": 1792697127.7935047,
+    "ast_hash": "50953a1ac414ee948d83365a15a1f5e9",
+    "semantic_hash": "50953a1ac414ee948d83365a15a1f5e9"
+  },
+  "Data/Scripts/048_UI/003_Box Auto-Sort/004_BoxIntegration.rb": {
+    "mtime": 1788299949.8931031,
+    "seen": 1792697127.7935054,
+    "ast_hash": "362dc69b5de68c37704cb5ed6338a59b",
+    "semantic_hash": "362dc69b5de68c37704cb5ed6338a59b"
+  },
+  "Data/Scripts/048_UI/003_Box Auto-Sort/005_Event_Handler.rb": {
+    "mtime": 1788299949.893147,
+    "seen": 1792697127.7935061,
+    "ast_hash": "ed570bf4d3c3c08879a330d3c7e01483",
+    "semantic_hash": "ed570bf4d3c3c08879a330d3c7e01483"
+  },
+  "Data/Scripts/048_UI/003_UI_Pokedex_Menu.rb": {
+    "mtime": 1788962903.831813,
+    "seen": 1792697127.7935066,
+    "ast_hash": "c6cef590607f19ef56c2ed9117e19875",
+    "semantic_hash": "c6cef590607f19ef56c2ed9117e19875"
+  },
+  "Data/Scripts/048_UI/004_UI_Pokedex_Main.rb": {
+    "mtime": 1788962903.8319259,
+    "seen": 1792697127.793507,
+    "ast_hash": "6e65aa5af5f7dab135030e1e2ace2e3d",
+    "semantic_hash": "6e65aa5af5f7dab135030e1e2ace2e3d"
+  },
+  "Data/Scripts/048_UI/005_UI_Pokedex_Entry.rb": {
+    "mtime": 1788962903.8319964,
+    "seen": 1792697127.7935076,
+    "ast_hash": "0c65e71683421af3c348ee08ef3954ac",
+    "semantic_hash": "0c65e71683421af3c348ee08ef3954ac"
+  },
+  "Data/Scripts/048_UI/006_PokedexQuickAccess.rb": {
+    "mtime": 1792254934.7517047,
+    "seen": 1792697127.7935083,
+    "ast_hash": "1075a417c0792ec95d76ed7b58a4c4e4",
+    "semantic_hash": "1075a417c0792ec95d76ed7b58a4c4e4"
+  },
+  "Data/Scripts/048_UI/007_UI_Party.rb": {
+    "mtime": 1788299949.8932974,
+    "seen": 1792697127.7935088,
+    "ast_hash": "a0915312947d1fd69295ece0fd509362",
+    "semantic_hash": "a0915312947d1fd69295ece0fd509362"
+  },
+  "Data/Scripts/048_UI/008_UI_Summary.rb": {
+    "mtime": 1788962903.8321016,
+    "seen": 1792697127.7935095,
+    "ast_hash": "7719f896533412b8dcf344aad87d9f22",
+    "semantic_hash": "7719f896533412b8dcf344aad87d9f22"
+  },
+  "Data/Scripts/048_UI/009_Better_Summary.rb": {
+    "mtime": 1788962903.8321753,
+    "seen": 1792697127.79351,
+    "ast_hash": "b5687bd49e7a26bb162a25f31188a8af",
+    "semantic_hash": "b5687bd49e7a26bb162a25f31188a8af"
+  },
+  "Data/Scripts/048_UI/010_UI_Bag.rb": {
+    "mtime": 1788962903.832394,
+    "seen": 1792697127.7935104,
+    "ast_hash": "6ad583c0b6b8625614d16a9a038b8e79",
+    "semantic_hash": "6ad583c0b6b8625614d16a9a038b8e79"
+  },
+  "Data/Scripts/048_UI/011_Bag_with_Party.rb": {
+    "mtime": 1788962903.8325417,
+    "seen": 1792697127.793511,
+    "ast_hash": "e6dd5deb3cc41004774011f247755331",
+    "semantic_hash": "e6dd5deb3cc41004774011f247755331"
+  },
+  "Data/Scripts/048_UI/012_UI_Pokegear.rb": {
+    "mtime": 1788962903.8325942,
+    "seen": 1792697127.7935114,
+    "ast_hash": "376df8459fff4cd500924ae013f640ef",
+    "semantic_hash": "376df8459fff4cd500924ae013f640ef"
+  },
+  "Data/Scripts/048_UI/013_UI_RegionMap.rb": {
+    "mtime": 1788299949.8936133,
+    "seen": 1792697127.7935119,
+    "ast_hash": "877cf3248958123812955f2d3fbeb647",
+    "semantic_hash": "877cf3248958123812955f2d3fbeb647"
+  },
+  "Data/Scripts/048_UI/014_UI_Phone.rb": {
+    "mtime": 1788962903.8326616,
+    "seen": 1792697127.7935128,
+    "ast_hash": "553111c902eea24a6473562bdffa242b",
+    "semantic_hash": "553111c902eea24a6473562bdffa242b"
+  },
+  "Data/Scripts/048_UI/015_UI_Jukebox.rb": {
+    "mtime": 1788962903.8326616,
+    "seen": 1792697127.7935133,
+    "ast_hash": "bfb82cf9a09634a6c906f22bfd890f16",
+    "semantic_hash": "bfb82cf9a09634a6c906f22bfd890f16"
+  },
+  "Data/Scripts/048_UI/016_UI_TrainerCard.rb": {
+    "mtime": 1788299949.8936813,
+    "seen": 1792697127.7935138,
+    "ast_hash": "8a0e58eee3a971340528f97d590b710d",
+    "semantic_hash": "8a0e58eee3a971340528f97d590b710d"
+  },
+  "Data/Scripts/048_UI/017_UI_Load.rb": {
+    "mtime": 1788518748.207005,
+    "seen": 1792697127.7935145,
+    "ast_hash": "34c42641390740343e83221fbee5174b",
+    "semantic_hash": "34c42641390740343e83221fbee5174b"
+  },
+  "Data/Scripts/048_UI/018_UI_Save.rb": {
+    "mtime": 1788299949.893706,
+    "seen": 1792697127.793515,
+    "ast_hash": "4826af5e51329eb63bad94332845c0c5",
+    "semantic_hash": "4826af5e51329eb63bad94332845c0c5"
+  },
+  "Data/Scripts/048_UI/019_UI_Options.rb": {
+    "mtime": 1788518748.2070487,
+    "seen": 1792697127.7935157,
+    "ast_hash": "31c7d59b9e797b550b49c73e233a7a69",
+    "semantic_hash": "31c7d59b9e797b550b49c73e233a7a69"
+  },
+  "Data/Scripts/048_UI/020_UI_Options_v22.rb": {
+    "mtime": 1792362502.416402,
+    "seen": 1792697127.7935164,
+    "ast_hash": "01a532aaf867896aa6959f323255163a",
+    "semantic_hash": "01a532aaf867896aa6959f323255163a"
+  },
+  "Data/Scripts/048_UI/021_UI_ReadyMenu.rb": {
+    "mtime": 1788299949.8938541,
+    "seen": 1792697127.7935169,
+    "ast_hash": "3e6fe87a0ace8b02183e88bc4469367f",
+    "semantic_hash": "3e6fe87a0ace8b02183e88bc4469367f"
+  },
+  "Data/Scripts/048_UI/022_UI_PokemonStorage.rb": {
+    "mtime": 1791242865.550494,
+    "seen": 1792697127.7935176,
+    "ast_hash": "ae2a9b7c4951d98add9a1bbf5f4e6c80",
+    "semantic_hash": "ae2a9b7c4951d98add9a1bbf5f4e6c80"
+  },
+  "Data/Scripts/048_UI/023_UI_ItemStorage.rb": {
+    "mtime": 1788962903.8328867,
+    "seen": 1792697127.7935183,
+    "ast_hash": "7824ee67ebbae20c3b6223a474c85557",
+    "semantic_hash": "7824ee67ebbae20c3b6223a474c85557"
+  },
+  "Data/Scripts/048_UI/024_UI_PC.rb": {
+    "mtime": 1788299949.8939595,
+    "seen": 1792697127.7935188,
+    "ast_hash": "6234ef62de102e03cd2f0f44a6eb7553",
+    "semantic_hash": "6234ef62de102e03cd2f0f44a6eb7553"
+  },
+  "Data/Scripts/048_UI/025_UI_PokeMart.rb": {
+    "mtime": 1788962903.8329499,
+    "seen": 1792697127.7935193,
+    "ast_hash": "91fc2c26df9ccae639c6c3b18d6e664e",
+    "semantic_hash": "91fc2c26df9ccae639c6c3b18d6e664e"
+  },
+  "Data/Scripts/048_UI/026_UI_BattlePointShop.rb": {
+    "mtime": 1788962903.8330326,
+    "seen": 1792697127.7935202,
+    "ast_hash": "04752dcfe457770e47f39d674881461f",
+    "semantic_hash": "04752dcfe457770e47f39d674881461f"
+  },
+  "Data/Scripts/048_UI/027_UI_MoveRelearner.rb": {
+    "mtime": 1788962903.8330786,
+    "seen": 1792697127.7935207,
+    "ast_hash": "3565ba2f696e639bbf865f79a778ab3d",
+    "semantic_hash": "3565ba2f696e639bbf865f79a778ab3d"
+  },
+  "Data/Scripts/048_UI/028_Better_Move_Relearner.rb": {
+    "mtime": 1788299949.894077,
+    "seen": 1792697127.7935214,
+    "ast_hash": "93a474bfada4d46f0c1d2e99456f26b2",
+    "semantic_hash": "93a474bfada4d46f0c1d2e99456f26b2"
+  },
+  "Data/Scripts/048_UI/029_Egg_Move_Tutor.rb": {
+    "mtime": 1788299949.894113,
+    "seen": 1792697127.793522,
+    "ast_hash": "e09973dcdef02e3e61c9658f48c1f89c",
+    "semantic_hash": "e09973dcdef02e3e61c9658f48c1f89c"
+  },
+  "Data/Scripts/048_UI/030_UI_PurifyChamber.rb": {
+    "mtime": 1788299949.8941472,
+    "seen": 1792697127.7935224,
+    "ast_hash": "8c9b7bd0b930f3025f2cf9cc3d44e98f",
+    "semantic_hash": "8c9b7bd0b930f3025f2cf9cc3d44e98f"
+  },
+  "Data/Scripts/048_UI/031_UI_MysteryGift.rb": {
+    "mtime": 1791635244.3144274,
+    "seen": 1792697127.7935233,
+    "ast_hash": "128babc4176b4fbc632db105f447fc76",
+    "semantic_hash": "128babc4176b4fbc632db105f447fc76"
+  },
+  "Data/Scripts/048_UI/032_UI_TextEntry.rb": {
+    "mtime": 1788962903.8331552,
+    "seen": 1792697127.793524,
+    "ast_hash": "1c9259dc15dcaf9d8e65aceda01ce756",
+    "semantic_hash": "1c9259dc15dcaf9d8e65aceda01ce756"
+  },
+  "Data/Scripts/048_UI/033_UI_Encounter List.rb": {
+    "mtime": 1788962903.8332148,
+    "seen": 1792697127.7935245,
+    "ast_hash": "d79cc57e74db6bd22ae19ad7a19002a4",
+    "semantic_hash": "d79cc57e74db6bd22ae19ad7a19002a4"
+  },
+  "Data/Scripts/048_UI/034_UI_Mostrar_Especie.rb": {
+    "mtime": 1788518748.2074614,
+    "seen": 1792697127.7935252,
+    "ast_hash": "1f6fe58e7fb8a9f30e96cca753721535",
+    "semantic_hash": "1f6fe58e7fb8a9f30e96cca753721535"
+  },
+  "Data/Scripts/048_UI/035_UI_Incubadora.rb": {
+    "mtime": 1788299949.8943312,
+    "seen": 1792697127.7935257,
+    "ast_hash": "66c3e3243f6aca7795bb525a10925cbd",
+    "semantic_hash": "66c3e3243f6aca7795bb525a10925cbd"
+  },
+  "Data/Scripts/048_UI/036_UI_Item_Find.rb": {
+    "mtime": 1788299949.8943703,
+    "seen": 1792697127.7935264,
+    "ast_hash": "c788d84c736dcdaa380df34a476b16ad",
+    "semantic_hash": "c788d84c736dcdaa380df34a476b16ad"
+  },
+  "Data/Scripts/048_UI/037_Damage_Number.rb": {
+    "mtime": 1788518748.2075217,
+    "seen": 1792697127.7935274,
+    "ast_hash": "7288e202e735abd0de7a2a9a61858efa",
+    "semantic_hash": "7288e202e735abd0de7a2a9a61858efa"
+  },
+  "Data/Scripts/048_UI/038_ExpShare.rb": {
+    "mtime": 1791676433.390636,
+    "seen": 1792697127.793528,
+    "ast_hash": "7187a17bece6502803ae8497157b99a2",
+    "semantic_hash": "7187a17bece6502803ae8497157b99a2"
+  },
+  "Data/Scripts/049_Non-interactive UI/002_UI_SplashesAndTitleScreen.rb": {
+    "mtime": 1788299949.894418,
+    "seen": 1792697127.7935288,
+    "ast_hash": "34baf0da5440deec1075b53433c9af10",
+    "semantic_hash": "34baf0da5440deec1075b53433c9af10"
+  },
+  "Data/Scripts/049_Non-interactive UI/003_UI_Controls.rb": {
+    "mtime": 1788299949.894465,
+    "seen": 1792697127.7935293,
+    "ast_hash": "80f938ddf18eff16815a432de26bf6e8",
+    "semantic_hash": "80f938ddf18eff16815a432de26bf6e8"
+  },
+  "Data/Scripts/049_Non-interactive UI/004_UI_EggHatching.rb": {
+    "mtime": 1788299949.894465,
+    "seen": 1792697127.7935302,
+    "ast_hash": "9e8c9b7fc0b1aa471c89a3227b1c68ff",
+    "semantic_hash": "9e8c9b7fc0b1aa471c89a3227b1c68ff"
+  },
+  "Data/Scripts/049_Non-interactive UI/005_UI_Evolution.rb": {
+    "mtime": 1791635716.5831022,
+    "seen": 1792697127.7935307,
+    "ast_hash": "e5f17974b19e1f1a4c4a0c8d5d326ca2",
+    "semantic_hash": "e5f17974b19e1f1a4c4a0c8d5d326ca2"
+  },
+  "Data/Scripts/049_Non-interactive UI/006_UI_Trading.rb": {
+    "mtime": 1788299949.8945305,
+    "seen": 1792697127.7935314,
+    "ast_hash": "c8bb1270c50c45f2fd136af272d94202",
+    "semantic_hash": "c8bb1270c50c45f2fd136af272d94202"
+  },
+  "Data/Scripts/049_Non-interactive UI/007_UI_HallOfFame.rb": {
+    "mtime": 1788299949.8945575,
+    "seen": 1792697127.7935321,
+    "ast_hash": "197f5bcb5c833f5b61f04ccb170709be",
+    "semantic_hash": "197f5bcb5c833f5b61f04ccb170709be"
+  },
+  "Data/Scripts/049_Non-interactive UI/008_UI_Credits.rb": {
+    "mtime": 1788299949.8945913,
+    "seen": 1792697127.7935326,
+    "ast_hash": "d921166a709541f5f53bd8dee5f37e68",
+    "semantic_hash": "d921166a709541f5f53bd8dee5f37e68"
+  },
+  "Data/Scripts/049_Non-interactive UI/009_Species Introduction.rb": {
+    "mtime": 1788518748.207671,
+    "seen": 1792697127.7935333,
+    "ast_hash": "9312daf6ace63e06bb76987b9e8da335",
+    "semantic_hash": "9312daf6ace63e06bb76987b9e8da335"
+  },
+  "Data/Scripts/051_Minigames/002_Minigame_Duel.rb": {
+    "mtime": 1788299949.8946142,
+    "seen": 1792697127.793534,
+    "ast_hash": "062ba4b7bc2a63f7f959b492944b40a6",
+    "semantic_hash": "062ba4b7bc2a63f7f959b492944b40a6"
+  },
+  "Data/Scripts/051_Minigames/003_Minigame_TripleTriad.rb": {
+    "mtime": 1788299949.8946629,
+    "seen": 1792697127.7935348,
+    "ast_hash": "1e0f68728315301b3aa827f908b8fbfa",
+    "semantic_hash": "1e0f68728315301b3aa827f908b8fbfa"
+  },
+  "Data/Scripts/051_Minigames/004_Minigame_SlotMachine.rb": {
+    "mtime": 1788299949.8947084,
+    "seen": 1792697127.7935352,
+    "ast_hash": "90f3d8b04ab243617729d47ea803aa08",
+    "semantic_hash": "90f3d8b04ab243617729d47ea803aa08"
+  },
+  "Data/Scripts/051_Minigames/005_Minigame_VoltorbFlip.rb": {
+    "mtime": 1791636326.7134311,
+    "seen": 1792697127.793536,
+    "ast_hash": "215caf6ca69facc55cde2d92b5cae1ed",
+    "semantic_hash": "215caf6ca69facc55cde2d92b5cae1ed"
+  },
+  "Data/Scripts/051_Minigames/006_Minigame_Lottery.rb": {
+    "mtime": 1788299949.8947806,
+    "seen": 1792697127.7935364,
+    "ast_hash": "28882145dd84d580260139070240b741",
+    "semantic_hash": "28882145dd84d580260139070240b741"
+  },
+  "Data/Scripts/051_Minigames/007_Minigame_Mining.rb": {
+    "mtime": 1788299949.8947806,
+    "seen": 1792697127.7935374,
+    "ast_hash": "c992d9aff7f19db0684a2b5af7f58c33",
+    "semantic_hash": "c992d9aff7f19db0684a2b5af7f58c33"
+  },
+  "Data/Scripts/051_Minigames/008_Minigame_TilePuzzles.rb": {
+    "mtime": 1788299949.8948326,
+    "seen": 1792697127.7935379,
+    "ast_hash": "9c8e128336daa5c37eadebacb94493e2",
+    "semantic_hash": "9c8e128336daa5c37eadebacb94493e2"
+  },
+  "Data/Scripts/053_Alternate battle modes/002_SafariZone.rb": {
+    "mtime": 1788299949.8948326,
+    "seen": 1792697127.7935386,
+    "ast_hash": "fab181414bb993d7bd19d168546b77e4",
+    "semantic_hash": "fab181414bb993d7bd19d168546b77e4"
+  },
+  "Data/Scripts/053_Alternate battle modes/003_BugContest.rb": {
+    "mtime": 1788299949.8948865,
+    "seen": 1792697127.793539,
+    "ast_hash": "8de9dc04148fa477135816595a3f27d0",
+    "semantic_hash": "8de9dc04148fa477135816595a3f27d0"
+  },
+  "Data/Scripts/054_Battle Frontier/002_Challenge_BattleChallenge.rb": {
+    "mtime": 1788299949.8948865,
+    "seen": 1792697127.7935398,
+    "ast_hash": "18f8d3664a9e87adea8913f1bd7385ef",
+    "semantic_hash": "18f8d3664a9e87adea8913f1bd7385ef"
+  },
+  "Data/Scripts/054_Battle Frontier/003_Challenge_Data.rb": {
+    "mtime": 1788299949.8949397,
+    "seen": 1792697127.7935402,
+    "ast_hash": "788a1d1d3f3d400b3ceed892c9644bb1",
+    "semantic_hash": "788a1d1d3f3d400b3ceed892c9644bb1"
+  },
+  "Data/Scripts/054_Battle Frontier/004_Challenge_ChooseFoes.rb": {
+    "mtime": 1788299949.8949587,
+    "seen": 1792697127.7935412,
+    "ast_hash": "8a9a56cec52197a905ce2f0b88fda7a0",
+    "semantic_hash": "8a9a56cec52197a905ce2f0b88fda7a0"
+  },
+  "Data/Scripts/054_Battle Frontier/005_Challenge_Battles.rb": {
+    "mtime": 1788299949.8949792,
+    "seen": 1792697127.7935417,
+    "ast_hash": "c0e9e69303a67ecb472a221551e3d26d",
+    "semantic_hash": "c0e9e69303a67ecb472a221551e3d26d"
+  },
+  "Data/Scripts/054_Battle Frontier/006_UI_BattleSwap.rb": {
+    "mtime": 1788299949.8949952,
+    "seen": 1792697127.7935424,
+    "ast_hash": "ea87b50337f68af5cf8f4f3bef6600f8",
+    "semantic_hash": "ea87b50337f68af5cf8f4f3bef6600f8"
+  },
+  "Data/Scripts/055_Battle Frontier rules/002_Challenge_ChallengeRules.rb": {
+    "mtime": 1788299949.8949952,
+    "seen": 1792697127.7935429,
+    "ast_hash": "d694c2bcb2f163403638e6491bcd1640",
+    "semantic_hash": "d694c2bcb2f163403638e6491bcd1640"
+  },
+  "Data/Scripts/055_Battle Frontier rules/003_Challenge_Rulesets.rb": {
+    "mtime": 1788299949.8950408,
+    "seen": 1792697127.7935436,
+    "ast_hash": "73e593f27ca2f87df18499b470be7f0b",
+    "semantic_hash": "73e593f27ca2f87df18499b470be7f0b"
+  },
+  "Data/Scripts/055_Battle Frontier rules/004_Challenge_EntryRestrictions.rb": {
+    "mtime": 1788299949.8950582,
+    "seen": 1792697127.7935445,
+    "ast_hash": "42c91c37fbb8640df834dc9874679fa8",
+    "semantic_hash": "42c91c37fbb8640df834dc9874679fa8"
+  },
+  "Data/Scripts/055_Battle Frontier rules/005_Challenge_LevelAdjustment.rb": {
+    "mtime": 1788299949.895079,
+    "seen": 1792697127.793545,
+    "ast_hash": "62d66e6ef2251f15ee1024e0ffece313",
+    "semantic_hash": "62d66e6ef2251f15ee1024e0ffece313"
+  },
+  "Data/Scripts/055_Battle Frontier rules/006_Challenge_BattleRules.rb": {
+    "mtime": 1788299949.8950953,
+    "seen": 1792697127.7935457,
+    "ast_hash": "b1365a3efd9a126281d92cfb7cda112a",
+    "semantic_hash": "b1365a3efd9a126281d92cfb7cda112a"
+  },
+  "Data/Scripts/056_Battle Frontier generator/002_ChallengeGenerator_Data.rb": {
+    "mtime": 1788299949.8950953,
+    "seen": 1792697127.7935464,
+    "ast_hash": "0a6e4d5d2cdd91014ad9a7c034376d7d",
+    "semantic_hash": "0a6e4d5d2cdd91014ad9a7c034376d7d"
+  },
+  "Data/Scripts/056_Battle Frontier generator/003_ChallengeGenerator_Pokemon.rb": {
+    "mtime": 1788299949.8951375,
+    "seen": 1792697127.793547,
+    "ast_hash": "df68cc199b1af6d0af9edf32d3913d11",
+    "semantic_hash": "df68cc199b1af6d0af9edf32d3913d11"
+  },
+  "Data/Scripts/056_Battle Frontier generator/004_ChallengeGenerator_Trainers.rb": {
+    "mtime": 1788299949.895162,
+    "seen": 1792697127.7935493,
+    "ast_hash": "0170f40b7b42a7f8dc1f9cfbfc919b3e",
+    "semantic_hash": "0170f40b7b42a7f8dc1f9cfbfc919b3e"
+  },
+  "Data/Scripts/056_Battle Frontier generator/005_ChallengeGenerator_BattleSim.rb": {
+    "mtime": 1788518748.2077866,
+    "seen": 1792697127.79355,
+    "ast_hash": "201f318937d8c06a6be31ea80bd20faf",
+    "semantic_hash": "201f318937d8c06a6be31ea80bd20faf"
+  },
+  "Data/Scripts/058_Utilities/002_Libraries/001_set.rb": {
+    "mtime": 1788299949.895219,
+    "seen": 1792697127.7935505,
+    "ast_hash": "74fc3b772c23d376792e916a8623722f",
+    "semantic_hash": "74fc3b772c23d376792e916a8623722f"
+  },
+  "Data/Scripts/058_Utilities/002_Libraries/002_tsort.rb": {
+    "mtime": 1788299949.895258,
+    "seen": 1792697127.7935512,
+    "ast_hash": "3b5d73a806b44153f0f2ae6a76806323",
+    "semantic_hash": "3b5d73a806b44153f0f2ae6a76806323"
+  },
+  "Data/Scripts/058_Utilities/002_Utilities.rb": {
+    "mtime": 1788518748.2078495,
+    "seen": 1792697127.793552,
+    "ast_hash": "49731a33156613b52e464c987eef43ab",
+    "semantic_hash": "49731a33156613b52e464c987eef43ab"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/002_Compiler.rb": {
+    "mtime": 1788299949.8953228,
+    "seen": 1792697127.7935524,
+    "ast_hash": "7b29fa1b72cb00af33a42304fdfeb449",
+    "semantic_hash": "7b29fa1b72cb00af33a42304fdfeb449"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/002_Concerns/002_Animatable.rb": {
+    "mtime": 1788299949.8953466,
+    "seen": 1792697127.793553,
+    "ast_hash": "cda3a623bee0787f16b0998c8900199e",
+    "semantic_hash": "cda3a623bee0787f16b0998c8900199e"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/002_Concerns/003_BlockConstructor.rb": {
+    "mtime": 1788518748.2079165,
+    "seen": 1792697127.7935536,
+    "ast_hash": "ee6f8cf787f5ca7d29af1165011f7d8a",
+    "semantic_hash": "ee6f8cf787f5ca7d29af1165011f7d8a"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/002_Concerns/004_Floatable.rb": {
+    "mtime": 1788299949.8953803,
+    "seen": 1792697127.7935545,
+    "ast_hash": "0746306c3d62ff67c0bf9924739b284f",
+    "semantic_hash": "0746306c3d62ff67c0bf9924739b284f"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/002_Concerns/005_QuickAnimatable.rb": {
+    "mtime": 1788299949.8953917,
+    "seen": 1792697127.7935553,
+    "ast_hash": "869f11925e2b857d0ed0e4a8f30d27c4",
+    "semantic_hash": "869f11925e2b857d0ed0e4a8f30d27c4"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/002_AnimatedPlane.rb": {
+    "mtime": 1788299949.8953917,
+    "seen": 1792697127.793556,
+    "ast_hash": "41defa587feae9b515264db38f7dc099",
+    "semantic_hash": "41defa587feae9b515264db38f7dc099"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/003_Array.rb": {
+    "mtime": 1788299949.8954237,
+    "seen": 1792697127.7935565,
+    "ast_hash": "4e4b01dab923b65f3ed087ab07fa3c78",
+    "semantic_hash": "4e4b01dab923b65f3ed087ab07fa3c78"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/004_AttributeContainer.rb": {
+    "mtime": 1788299949.8954237,
+    "seen": 1792697127.7935572,
+    "ast_hash": "cc5f819532f250f4524b292c194ba3c4",
+    "semantic_hash": "cc5f819532f250f4524b292c194ba3c4"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/005_CallbackWrapper.rb": {
+    "mtime": 1788299949.8954463,
+    "seen": 1792697127.7935581,
+    "ast_hash": "a0c12e92b0b041a58dc88a0a2460ee0b",
+    "semantic_hash": "a0c12e92b0b041a58dc88a0a2460ee0b"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/006_Color.rb": {
+    "mtime": 1788299949.8954573,
+    "seen": 1792697127.7935588,
+    "ast_hash": "941298898446f9bb5fb5a8ff9ad42ca6",
+    "semantic_hash": "941298898446f9bb5fb5a8ff9ad42ca6"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/007_Console.rb": {
+    "mtime": 1788299949.895469,
+    "seen": 1792697127.7935593,
+    "ast_hash": "06db3389d51ad2ecf2c41a254a9077b5",
+    "semantic_hash": "06db3389d51ad2ecf2c41a254a9077b5"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/008_Dir.rb": {
+    "mtime": 1788299949.8954787,
+    "seen": 1792697127.79356,
+    "ast_hash": "21b70c616b7fb8a0199b6e109894078f",
+    "semantic_hash": "21b70c616b7fb8a0199b6e109894078f"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/009_Env.rb": {
+    "mtime": 1788299949.895495,
+    "seen": 1792697127.7935607,
+    "ast_hash": "73ec66e48f5ca63564c3fa85beafd1e2",
+    "semantic_hash": "73ec66e48f5ca63564c3fa85beafd1e2"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/010_File.rb": {
+    "mtime": 1788299949.895495,
+    "seen": 1792697127.7935617,
+    "ast_hash": "cddd4413a5def9ae90513ec52c3cd222",
+    "semantic_hash": "cddd4413a5def9ae90513ec52c3cd222"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/011_FloatValues.rb": {
+    "mtime": 1788299949.89552,
+    "seen": 1792697127.7935624,
+    "ast_hash": "c656870aaa18079a2a500d5b8abbf751",
+    "semantic_hash": "c656870aaa18079a2a500d5b8abbf751"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/012_Graphics.rb": {
+    "mtime": 1788299949.8955348,
+    "seen": 1792697127.7935631,
+    "ast_hash": "8fa3bb3c2dc312636ec703a2c308ccc5",
+    "semantic_hash": "8fa3bb3c2dc312636ec703a2c308ccc5"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/013_Hash.rb": {
+    "mtime": 1788299949.8955348,
+    "seen": 1792697127.7935638,
+    "ast_hash": "81c05f7a22b5215869511374b08e214d",
+    "semantic_hash": "81c05f7a22b5215869511374b08e214d"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/014_NilClass.rb": {
+    "mtime": 1788299949.8955631,
+    "seen": 1792697127.7935646,
+    "ast_hash": "8e20f0d5eb281e7d938c72321b6cad4b",
+    "semantic_hash": "8e20f0d5eb281e7d938c72321b6cad4b"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/015_Numeric.rb": {
+    "mtime": 1788299949.895591,
+    "seen": 1792697127.7935653,
+    "ast_hash": "2b115762425e66825f28cd315cc88ebd",
+    "semantic_hash": "2b115762425e66825f28cd315cc88ebd"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/016_PluginManager.rb": {
+    "mtime": 1788299949.895603,
+    "seen": 1792697127.793566,
+    "ast_hash": "801ea176976ef7f981efea051750db65",
+    "semantic_hash": "801ea176976ef7f981efea051750db65"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/017_Rect.rb": {
+    "mtime": 1788299949.895614,
+    "seen": 1792697127.7935665,
+    "ast_hash": "572103a1a2a83eea3ad46f9e91b29263",
+    "semantic_hash": "572103a1a2a83eea3ad46f9e91b29263"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/018_Sprite.rb": {
+    "mtime": 1788299949.8956218,
+    "seen": 1792697127.7935672,
+    "ast_hash": "e18ed56f9cbc8a5e96eb9d21a115e13a",
+    "semantic_hash": "e18ed56f9cbc8a5e96eb9d21a115e13a"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/019_String.rb": {
+    "mtime": 1788299949.895629,
+    "seen": 1792697127.7935677,
+    "ast_hash": "ca10915741d51590dc2e51aaa845aec8",
+    "semantic_hash": "ca10915741d51590dc2e51aaa845aec8"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/020_Symbol.rb": {
+    "mtime": 1788299949.8956423,
+    "seen": 1792697127.7935688,
+    "ast_hash": "32e63f8105324e99786602a37cbab16d",
+    "semantic_hash": "32e63f8105324e99786602a37cbab16d"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/021_Tone.rb": {
+    "mtime": 1788299949.8956501,
+    "seen": 1792697127.7935693,
+    "ast_hash": "62a6756825b7b21594eccc928c1bdd3b",
+    "semantic_hash": "62a6756825b7b21594eccc928c1bdd3b"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_Core/022_Viewport.rb": {
+    "mtime": 1788299949.8956637,
+    "seen": 1792697127.79357,
+    "ast_hash": "a6c0f931076e691280b6ef0d71b74063",
+    "semantic_hash": "a6c0f931076e691280b6ef0d71b74063"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/003_ErrorMessages.rb": {
+    "mtime": 1788983920.0872984,
+    "seen": 1792697127.7935705,
+    "ast_hash": "f37272501c4621d7c89f85cd0481543e",
+    "semantic_hash": "f37272501c4621d7c89f85cd0481543e"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/004_Logger.rb": {
+    "mtime": 1788299949.8956637,
+    "seen": 1792697127.7935712,
+    "ast_hash": "1d6e516e25dbd6a6b0b1d6f80d22e4e0",
+    "semantic_hash": "1d6e516e25dbd6a6b0b1d6f80d22e4e0"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/004_Sprites/002_Base.rb": {
+    "mtime": 1788299949.8957193,
+    "seen": 1792697127.793572,
+    "ast_hash": "908e5262071b55fa1af02ce7e42af5f1",
+    "semantic_hash": "908e5262071b55fa1af02ce7e42af5f1"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/004_Sprites/003_Bitmap.rb": {
+    "mtime": 1788299949.8957617,
+    "seen": 1792697127.7935727,
+    "ast_hash": "b655d6b73aa07b6cc03ca371a15e7815",
+    "semantic_hash": "b655d6b73aa07b6cc03ca371a15e7815"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/004_Sprites/004_Scrolling.rb": {
+    "mtime": 1788299949.895786,
+    "seen": 1792697127.7935731,
+    "ast_hash": "b982a1632abde2a2c35d0bc64c18f714",
+    "semantic_hash": "b982a1632abde2a2c35d0bc64c18f714"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/004_Sprites/005_Rainbow.rb": {
+    "mtime": 1788299949.8957999,
+    "seen": 1792697127.7935739,
+    "ast_hash": "011b48324366d84b2693d00ecc7542d0",
+    "semantic_hash": "011b48324366d84b2693d00ecc7542d0"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/004_Sprites/006_Sheet.rb": {
+    "mtime": 1788299949.8958104,
+    "seen": 1792697127.7935746,
+    "ast_hash": "e943f1ecec62d0da8cd2787210c8fbeb",
+    "semantic_hash": "e943f1ecec62d0da8cd2787210c8fbeb"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/004_Sprites/007_Trailing.rb": {
+    "mtime": 1788299949.8958256,
+    "seen": 1792697127.7935753,
+    "ast_hash": "42b3fe69d3f938e23ee85a213144e7b7",
+    "semantic_hash": "42b3fe69d3f938e23ee85a213144e7b7"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/005_Math.rb": {
+    "mtime": 1788299949.8958256,
+    "seen": 1792697127.7935758,
+    "ast_hash": "7bb54b595b716ce9c11aed654f8e7363",
+    "semantic_hash": "7bb54b595b716ce9c11aed654f8e7363"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/005_UI/002_Cursor.rb": {
+    "mtime": 1788983924.0861492,
+    "seen": 1792697127.7935765,
+    "ast_hash": "f05354a9d2f5fa529f09098f75162ece",
+    "semantic_hash": "f05354a9d2f5fa529f09098f75162ece"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/005_UI/003_Window.rb": {
+    "mtime": 1788299949.8958673,
+    "seen": 1792697127.7935772,
+    "ast_hash": "3897efd4544c931cd22a0b2d71ca9b81",
+    "semantic_hash": "3897efd4544c931cd22a0b2d71ca9b81"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/006_PluginManager/002_Aliaser.rb": {
+    "mtime": 1788299949.8958673,
+    "seen": 1792697127.7935777,
+    "ast_hash": "1100ba79a3a87fc76a419acd017b31a8",
+    "semantic_hash": "1100ba79a3a87fc76a419acd017b31a8"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/006_SpriteHash.rb": {
+    "mtime": 1788299949.8958673,
+    "seen": 1792697127.7935784,
+    "ast_hash": "fe4912cd87cad2217c1e2f06c504b4a0",
+    "semantic_hash": "fe4912cd87cad2217c1e2f06c504b4a0"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/007_Bitmaps/002_Polygon.rb": {
+    "mtime": 1788299949.8958673,
+    "seen": 1792697127.793579,
+    "ast_hash": "1787ddd8054901fa05e6960302d0a33a",
+    "semantic_hash": "1787ddd8054901fa05e6960302d0a33a"
+  },
+  "Data/Scripts/058_Utilities/003_Luka's Scripting Utilities/007_MouseInput.rb": {
+    "mtime": 1788299949.895956,
+    "seen": 1792697127.7935796,
+    "ast_hash": "d1c99d4d9beccbb53e6c9f0c1bbe9d35",
+    "semantic_hash": "d1c99d4d9beccbb53e6c9f0c1bbe9d35"
+  },
+  "Data/Scripts/058_Utilities/003_Utilities_Pokemon.rb": {
+    "mtime": 1788518748.2079828,
+    "seen": 1792697127.79358,
+    "ast_hash": "b944b1b4ff9039ef9b03307c06f17903",
+    "semantic_hash": "b944b1b4ff9039ef9b03307c06f17903"
+  },
+  "Data/Scripts/058_Utilities/004_Utilities_BattleAudio.rb": {
+    "mtime": 1788299949.895956,
+    "seen": 1792697127.7935808,
+    "ast_hash": "293404769dc13409060f1c65b710d2c3",
+    "semantic_hash": "293404769dc13409060f1c65b710d2c3"
+  },
+  "Data/Scripts/058_Utilities/005_Misc.rb": {
+    "mtime": 1788299949.896006,
+    "seen": 1792697127.7935812,
+    "ast_hash": "f7c5f0795633e106b896e0c84d9b6ae1",
+    "semantic_hash": "f7c5f0795633e106b896e0c84d9b6ae1"
+  },
+  "Data/Scripts/058_Utilities/006_Networking.rb": {
+    "mtime": 1788518748.2080574,
+    "seen": 1792697127.793582,
+    "ast_hash": "6893863b9c35220e82e2b5d2adacf180",
+    "semantic_hash": "6893863b9c35220e82e2b5d2adacf180"
+  },
+  "Data/Scripts/058_Utilities/007_Search_Sort.rb": {
+    "mtime": 1788518748.2081041,
+    "seen": 1792697127.793583,
+    "ast_hash": "64f7c3d5018b535d6c2b5127ad0f29ff",
+    "semantic_hash": "64f7c3d5018b535d6c2b5127ad0f29ff"
+  },
+  "Data/Scripts/058_Utilities/008_VersionChecker.rb": {
+    "mtime": 1788299949.8960416,
+    "seen": 1792697127.7935834,
+    "ast_hash": "9596e34e1dd3ef729579e217d4616b9f",
+    "semantic_hash": "9596e34e1dd3ef729579e217d4616b9f"
+  },
+  "Data/Scripts/058_Utilities/009_PokeAPI.rb": {
+    "mtime": 1792535246.9681356,
+    "seen": 1792697127.7935839,
+    "ast_hash": "bd1cf3bff094097202447d7fa30f69c3",
+    "semantic_hash": "bd1cf3bff094097202447d7fa30f69c3"
+  },
+  "Data/Scripts/058_Utilities/010_Turbo.rb": {
+    "mtime": 1788518748.208216,
+    "seen": 1792697127.7935846,
+    "ast_hash": "48c598e2fd8a8e9bb6fa07015a4aebac",
+    "semantic_hash": "48c598e2fd8a8e9bb6fa07015a4aebac"
+  },
+  "Data/Scripts/058_Utilities/011_BaseSearcher.rb": {
+    "mtime": 1788518748.2082756,
+    "seen": 1792697127.793585,
+    "ast_hash": "ebf8aa2fca4646130a5aa70b15734925",
+    "semantic_hash": "ebf8aa2fca4646130a5aa70b15734925"
+  },
+  "Data/Scripts/058_Utilities/012_Marin's Scripting Utilities.rb": {
+    "mtime": 1788299949.8961465,
+    "seen": 1792697127.793586,
+    "ast_hash": "0f211506df9669ad4db4848b53d97143",
+    "semantic_hash": "0f211506df9669ad4db4848b53d97143"
+  },
+  "Data/Scripts/058_Utilities/012_Pokedex_Searcher.rb": {
+    "mtime": 1788299949.8961875,
+    "seen": 1792697127.7935867,
+    "ast_hash": "84292d4fb86fa44c7d3b0d5641a8753c",
+    "semantic_hash": "84292d4fb86fa44c7d3b0d5641a8753c"
+  },
+  "Data/Scripts/058_Utilities/013_Easy Mouse.rb": {
+    "mtime": 1788299949.8962007,
+    "seen": 1792697127.7935872,
+    "ast_hash": "02d98be23210faa73dc58da3d56c26bd",
+    "semantic_hash": "02d98be23210faa73dc58da3d56c26bd"
+  },
+  "Data/Scripts/058_Utilities/013_Species_Searcher.rb": {
+    "mtime": 1788299949.8962085,
+    "seen": 1792697127.793588,
+    "ast_hash": "6823e7c7da4854999e2d1ef7966d83af",
+    "semantic_hash": "6823e7c7da4854999e2d1ef7966d83af"
+  },
+  "Data/Scripts/058_Utilities/014_Bag_Searcher.rb": {
+    "mtime": 1788299949.896219,
+    "seen": 1792697127.7935884,
+    "ast_hash": "d343b114d5c6a1c43f855b5064b03750",
+    "semantic_hash": "d343b114d5c6a1c43f855b5064b03750"
+  },
+  "Data/Scripts/058_Utilities/014_Storage System Utilities.rb": {
+    "mtime": 1791242865.550494,
+    "seen": 1792697127.7935889,
+    "ast_hash": "9e03238bf36bed335c23b0ccf7114e4f",
+    "semantic_hash": "9e03238bf36bed335c23b0ccf7114e4f"
+  },
+  "Data/Scripts/058_Utilities/015_KeybindingReader.rb": {
+    "mtime": 1788299949.8963559,
+    "seen": 1792697127.7935898,
+    "ast_hash": "dd921b5671575d191ff4d503f6770c02",
+    "semantic_hash": "dd921b5671575d191ff4d503f6770c02"
+  },
+  "Data/Scripts/058_Utilities/016_Zik_Utilities.rb": {
+    "mtime": 1788518748.208383,
+    "seen": 1792697127.7935905,
+    "ast_hash": "d08db964d8e9a7631c36c2dfa986c07c",
+    "semantic_hash": "d08db964d8e9a7631c36c2dfa986c07c"
+  },
+  "Data/Scripts/060_Debug/002_Editor_Utilities.rb": {
+    "mtime": 1788518748.2084816,
+    "seen": 1792697127.7935913,
+    "ast_hash": "af66cc429746ee80958adfcc921ae6a1",
+    "semantic_hash": "af66cc429746ee80958adfcc921ae6a1"
+  },
+  "Data/Scripts/060_Debug/002_Event Reporting/001_DebugMenu.rb": {
+    "mtime": 1788299949.8964257,
+    "seen": 1792697127.7935917,
+    "ast_hash": "e54be2a08ded65981fea4f0a20ca36c2",
+    "semantic_hash": "e54be2a08ded65981fea4f0a20ca36c2"
+  },
+  "Data/Scripts/060_Debug/002_Event Reporting/002_SwitchAndVariable.rb": {
+    "mtime": 1788299949.8964534,
+    "seen": 1792697127.7935922,
+    "ast_hash": "1074e4cdb03490b3efb4d0d0eae3a358",
+    "semantic_hash": "1074e4cdb03490b3efb4d0d0eae3a358"
+  },
+  "Data/Scripts/060_Debug/002_Event Reporting/003_Audio.rb": {
+    "mtime": 1788299949.896477,
+    "seen": 1792697127.7935932,
+    "ast_hash": "c55aab03f939998bcc12ca601c1a47fe",
+    "semantic_hash": "c55aab03f939998bcc12ca601c1a47fe"
+  },
+  "Data/Scripts/060_Debug/002_Event Reporting/004_EventStrings.rb": {
+    "mtime": 1788299949.8964982,
+    "seen": 1792697127.7935936,
+    "ast_hash": "f24d8dc9aa83d211c97ef35ce6ce673d",
+    "semantic_hash": "f24d8dc9aa83d211c97ef35ce6ce673d"
+  },
+  "Data/Scripts/060_Debug/003_Editor_DataTypes.rb": {
+    "mtime": 1788299949.8964982,
+    "seen": 1792697127.7935944,
+    "ast_hash": "3fc17d8ef3e13c039be2e67b5f4c5e32",
+    "semantic_hash": "3fc17d8ef3e13c039be2e67b5f4c5e32"
+  },
+  "Data/Scripts/060_Debug/003_Tileset Rearranger/002_TilesetRearranger_draw.rb": {
+    "mtime": 1788299949.8964982,
+    "seen": 1792697127.7935948,
+    "ast_hash": "8d210e8f2ea666b20a54c31cbb93a711",
+    "semantic_hash": "8d210e8f2ea666b20a54c31cbb93a711"
+  },
+  "Data/Scripts/060_Debug/003_Tileset Rearranger/003_TilesetRearranger_help.rb": {
+    "mtime": 1788299949.896588,
+    "seen": 1792697127.7935953,
+    "ast_hash": "519164a4cfe27370b3aaa3a01b3f498e",
+    "semantic_hash": "519164a4cfe27370b3aaa3a01b3f498e"
+  },
+  "Data/Scripts/060_Debug/003_Tileset Rearranger/004_TilesetRearranger_input.rb": {
+    "mtime": 1788299949.896588,
+    "seen": 1792697127.7935963,
+    "ast_hash": "625acc71706eb96f965f7336da26192a",
+    "semantic_hash": "625acc71706eb96f965f7336da26192a"
+  },
+  "Data/Scripts/060_Debug/003_Tileset Rearranger/005_TilesetRearranger_load_and_save.rb": {
+    "mtime": 1788299949.896626,
+    "seen": 1792697127.7935967,
+    "ast_hash": "aee8b44563ca1c66ed4486f15df2c76c",
+    "semantic_hash": "aee8b44563ca1c66ed4486f15df2c76c"
+  },
+  "Data/Scripts/060_Debug/003_Tileset Rearranger/006_TilesetRearranger_main.rb": {
+    "mtime": 1788962903.8332787,
+    "seen": 1792697127.7935975,
+    "ast_hash": "ad14c9dc78e0b8444bd927519ea1abe0",
+    "semantic_hash": "ad14c9dc78e0b8444bd927519ea1abe0"
+  },
+  "Data/Scripts/060_Debug/003_Tileset Rearranger/007_TilesetRearranger_menus.rb": {
+    "mtime": 1788299949.8966625,
+    "seen": 1792697127.7935982,
+    "ast_hash": "b1f964782759d3e70c53d8a07b10c171",
+    "semantic_hash": "b1f964782759d3e70c53d8a07b10c171"
+  },
+  "Data/Scripts/060_Debug/003_Tileset Rearranger/008_TilesetRearranger_utilities.rb": {
+    "mtime": 1788299949.896678,
+    "seen": 1792697127.793599,
+    "ast_hash": "00a8d4712665794d4261cc1e6b657d14",
+    "semantic_hash": "00a8d4712665794d4261cc1e6b657d14"
+  },
+  "Data/Scripts/060_Debug/004_Editor_Listers.rb": {
+    "mtime": 1788299949.896678,
+    "seen": 1792697127.7935996,
+    "ast_hash": "075f90ec6babd2bcfc995b1ac558e2e1",
+    "semantic_hash": "075f90ec6babd2bcfc995b1ac558e2e1"
+  },
+  "Data/Scripts/060_Debug/005_Debug Passability.rb": {
+    "mtime": 1788299949.8967202,
+    "seen": 1792697127.7936,
+    "ast_hash": "5bed7e2a3ed0788f45f490f549865101",
+    "semantic_hash": "5bed7e2a3ed0788f45f490f549865101"
+  },
+  "Data/Scripts/060_Debug/006_Map Exporter.rb": {
+    "mtime": 1788299949.8967202,
+    "seen": 1792697127.7936008,
+    "ast_hash": "c70b5f727da423ec8d97055e05639659",
+    "semantic_hash": "c70b5f727da423ec8d97055e05639659"
+  },
+  "Data/Scripts/060_Debug/007_Debug List Search.rb": {
+    "mtime": 1788518748.2085233,
+    "seen": 1792697127.7936013,
+    "ast_hash": "85504b309d1e6e4f7928fb286148c624",
+    "semantic_hash": "85504b309d1e6e4f7928fb286148c624"
+  },
+  "Data/Scripts/060_Debug/008_Debug Terminal.rb": {
+    "mtime": 1788518748.2085664,
+    "seen": 1792697127.793602,
+    "ast_hash": "bdbf48085c7fef207bde3ea53624a845",
+    "semantic_hash": "bdbf48085c7fef207bde3ea53624a845"
+  },
+  "Data/Scripts/060_Debug/009_ItemBallPrinter.rb": {
+    "mtime": 1788518748.2086058,
+    "seen": 1792697127.7936025,
+    "ast_hash": "5da28452f672de6b742c37b39ad6ce52",
+    "semantic_hash": "5da28452f672de6b742c37b39ad6ce52"
+  },
+  "Data/Scripts/060_Debug/010_Event Text Exporter.rb": {
+    "mtime": 1791642922.498074,
+    "seen": 1792697127.7936032,
+    "ast_hash": "ab2da17b7b05a4a4266ca800f928b004",
+    "semantic_hash": "ab2da17b7b05a4a4266ca800f928b004"
+  },
+  "Data/Scripts/061_Editor screens/002_EditorScreens.rb": {
+    "mtime": 1788518748.2086947,
+    "seen": 1792697127.793604,
+    "ast_hash": "9a968baaf9a03eb35ddc8961af1c97aa",
+    "semantic_hash": "9a968baaf9a03eb35ddc8961af1c97aa"
+  },
+  "Data/Scripts/061_Editor screens/003_EditorScreens_TerrainTags.rb": {
+    "mtime": 1788962903.8333375,
+    "seen": 1792697127.7936046,
+    "ast_hash": "753532d85bab980320518a83b8507978",
+    "semantic_hash": "753532d85bab980320518a83b8507978"
+  },
+  "Data/Scripts/061_Editor screens/004_EditorScreens_MapConnections.rb": {
+    "mtime": 1788962903.8333905,
+    "seen": 1792697127.793605,
+    "ast_hash": "fe21d58b3167563985b6361d00bd6646",
+    "semantic_hash": "fe21d58b3167563985b6361d00bd6646"
+  },
+  "Data/Scripts/061_Editor screens/005_EditorScreens_SpritePositioning.rb": {
+    "mtime": 1788518748.208726,
+    "seen": 1792697127.7936056,
+    "ast_hash": "c992a53f69ed8b9a2bbb71cf119e6bb1",
+    "semantic_hash": "c992a53f69ed8b9a2bbb71cf119e6bb1"
+  },
+  "Data/Scripts/062_Animation editor/002_AnimEditor_SceneElements.rb": {
+    "mtime": 1788299949.896942,
+    "seen": 1792697127.793606,
+    "ast_hash": "a21afb4c506d81b4b0d6c48acdf8b8b2",
+    "semantic_hash": "a21afb4c506d81b4b0d6c48acdf8b8b2"
+  },
+  "Data/Scripts/062_Animation editor/003_AnimEditor_ControlsButtons.rb": {
+    "mtime": 1788299949.8970134,
+    "seen": 1792697127.793607,
+    "ast_hash": "a7c58471ed152ca1a6a5a896366d7980",
+    "semantic_hash": "a7c58471ed152ca1a6a5a896366d7980"
+  },
+  "Data/Scripts/062_Animation editor/004_AnimEditor_Interpolation.rb": {
+    "mtime": 1788299949.8970377,
+    "seen": 1792697127.7936077,
+    "ast_hash": "e8d9bc36e1b8640b92386c128da29b9d",
+    "semantic_hash": "e8d9bc36e1b8640b92386c128da29b9d"
+  },
+  "Data/Scripts/062_Animation editor/005_AnimEditor_ExportImport.rb": {
+    "mtime": 1788518748.2087884,
+    "seen": 1792697127.7936082,
+    "ast_hash": "ccac3b048edd856a45aebdaba49b5905",
+    "semantic_hash": "ccac3b048edd856a45aebdaba49b5905"
+  },
+  "Data/Scripts/062_Animation editor/006_AnimEditor_Functions.rb": {
+    "mtime": 1788962903.8337276,
+    "seen": 1792697127.793609,
+    "ast_hash": "545fcd93ddb6152a4cf0d408f8903682",
+    "semantic_hash": "545fcd93ddb6152a4cf0d408f8903682"
+  },
+  "Data/Scripts/063_Debug menus/002_Debug_Menus.rb": {
+    "mtime": 1788299949.897077,
+    "seen": 1792697127.7936094,
+    "ast_hash": "3fe75b3b243fc1e1149dd06ece62fd14",
+    "semantic_hash": "3fe75b3b243fc1e1149dd06ece62fd14"
+  },
+  "Data/Scripts/063_Debug menus/003_Debug_MenuCommands.rb": {
+    "mtime": 1788518748.2089438,
+    "seen": 1792697127.79361,
+    "ast_hash": "5f2e9fcd4a4eaec852de92f8f6d9ff14",
+    "semantic_hash": "5f2e9fcd4a4eaec852de92f8f6d9ff14"
+  },
+  "Data/Scripts/063_Debug menus/004_Debug_MenuExtraCode.rb": {
+    "mtime": 1791641235.7370875,
+    "seen": 1792697127.7936108,
+    "ast_hash": "3202c12a7d40a8f848d31b46d2d7e4ac",
+    "semantic_hash": "3202c12a7d40a8f848d31b46d2d7e4ac"
+  },
+  "Data/Scripts/063_Debug menus/005_Debug_BattleCommands.rb": {
+    "mtime": 1788299949.8972404,
+    "seen": 1792697127.7936113,
+    "ast_hash": "71c52bb9bb6ec81ee163d83b7b34ad0a",
+    "semantic_hash": "71c52bb9bb6ec81ee163d83b7b34ad0a"
+  },
+  "Data/Scripts/063_Debug menus/006_Debug_BattlePkmnCommands.rb": {
+    "mtime": 1788299949.897262,
+    "seen": 1792697127.7936118,
+    "ast_hash": "bd4b74047c0ef303e681102f1954b7e9",
+    "semantic_hash": "bd4b74047c0ef303e681102f1954b7e9"
+  },
+  "Data/Scripts/063_Debug menus/007_Debug_BattleExtraCode.rb": {
+    "mtime": 1787913940.0,
+    "seen": 1792697127.7936125,
+    "ast_hash": "c5eb242966628fcccdcd9622fc1bf661",
+    "semantic_hash": "c5eb242966628fcccdcd9622fc1bf661"
+  },
+  "Data/Scripts/063_Debug menus/008_Debug_PokemonCommands.rb": {
+    "mtime": 1788299949.8973382,
+    "seen": 1792697127.793613,
+    "ast_hash": "46f30add2f426b4aed8cd5a7b4ecc2e6",
+    "semantic_hash": "46f30add2f426b4aed8cd5a7b4ecc2e6"
+  },
+  "Data/Scripts/063_Debug menus/009_Debug_FilenameUpdater.rb": {
+    "mtime": 1788299949.8973846,
+    "seen": 1792697127.793614,
+    "ast_hash": "cb3842cbef9a00bc046d92ed157a6f65",
+    "semantic_hash": "cb3842cbef9a00bc046d92ed157a6f65"
+  },
+  "Data/Scripts/065_Compiler/002_Compiler.rb": {
+    "mtime": 1788518748.2090738,
+    "seen": 1792697127.7936144,
+    "ast_hash": "96de343e0117bf63044f4cfce7cf425d",
+    "semantic_hash": "96de343e0117bf63044f4cfce7cf425d"
+  },
+  "Data/Scripts/065_Compiler/003_Compiler_CompilePBS.rb": {
+    "mtime": 1788983928.0480425,
+    "seen": 1792697127.793615,
+    "ast_hash": "084338da0b2d9594688725f9dedf6cca",
+    "semantic_hash": "084338da0b2d9594688725f9dedf6cca"
+  },
+  "Data/Scripts/065_Compiler/004_Compiler_WritePBS.rb": {
+    "mtime": 1788299949.8974988,
+    "seen": 1792697127.7936156,
+    "ast_hash": "408f939472e2c2f14b4648b4408059bc",
+    "semantic_hash": "408f939472e2c2f14b4648b4408059bc"
+  },
+  "Data/Scripts/065_Compiler/005_Compiler_MapsAndEvents.rb": {
+    "mtime": 1791646759.3072038,
+    "seen": 1792697127.7936163,
+    "ast_hash": "f7804f0dcf7fbde661e130770689c48a",
+    "semantic_hash": "f7804f0dcf7fbde661e130770689c48a"
+  },
+  "Data/Scripts/069_MUI/002_MUI Modular UI Scenes/002_UI Module.rb": {
+    "mtime": 1788299949.8976088,
+    "seen": 1792697127.7936172,
+    "ast_hash": "ce45fe3ac8ab8c6d29d74c70e71aa4f4",
+    "semantic_hash": "ce45fe3ac8ab8c6d29d74c70e71aa4f4"
+  },
+  "Data/Scripts/069_MUI/002_MUI Modular UI Scenes/003_UI Party Commands.rb": {
+    "mtime": 1788299949.8976364,
+    "seen": 1792697127.7936177,
+    "ast_hash": "90f39442f1f137d802c9a08f4bfdf654",
+    "semantic_hash": "90f39442f1f137d802c9a08f4bfdf654"
+  },
+  "Data/Scripts/069_MUI/002_MUI Modular UI Scenes/004_Summary Settings.rb": {
+    "mtime": 1788299949.8976588,
+    "seen": 1792697127.7936184,
+    "ast_hash": "4011f7dedf278a581633c9a5296c8f0e",
+    "semantic_hash": "4011f7dedf278a581633c9a5296c8f0e"
+  },
+  "Data/Scripts/069_MUI/002_MUI Modular UI Scenes/005_Summary Handlers.rb": {
+    "mtime": 1788299949.8976588,
+    "seen": 1792697127.793619,
+    "ast_hash": "e294a2987cbd46682af1419984ab0cf3",
+    "semantic_hash": "e294a2987cbd46682af1419984ab0cf3"
+  },
+  "Data/Scripts/069_MUI/002_MUI Modular UI Scenes/006_Summary Utilities.rb": {
+    "mtime": 1788299949.8976896,
+    "seen": 1792697127.7936196,
+    "ast_hash": "8de799265c97efa451945dbc2642cc45",
+    "semantic_hash": "8de799265c97efa451945dbc2642cc45"
+  },
+  "Data/Scripts/069_MUI/002_MUI Modular UI Scenes/007_Summary Rewrites.rb": {
+    "mtime": 1788962903.8338122,
+    "seen": 1792697127.79362,
+    "ast_hash": "f5b06a56783bb3cf065137cbd054e4da",
+    "semantic_hash": "f5b06a56783bb3cf065137cbd054e4da"
+  },
+  "Data/Scripts/069_MUI/002_MUI Modular UI Scenes/008_Pokedex Settings.rb": {
+    "mtime": 1788299949.8977354,
+    "seen": 1792697127.7936208,
+    "ast_hash": "3ab004be51c95469eaca4ca96e31485f",
+    "semantic_hash": "3ab004be51c95469eaca4ca96e31485f"
+  },
+  "Data/Scripts/069_MUI/002_MUI Modular UI Scenes/009_Pokedex Handlers.rb": {
+    "mtime": 1788299949.8977435,
+    "seen": 1792697127.7936218,
+    "ast_hash": "013116323a3a8a5f043c646c038bff55",
+    "semantic_hash": "013116323a3a8a5f043c646c038bff55"
+  },
+  "Data/Scripts/069_MUI/002_MUI Modular UI Scenes/010_Pokedex Rewrites.rb": {
+    "mtime": 1788962903.8338943,
+    "seen": 1792697127.7936223,
+    "ast_hash": "7c3428988281a36ea97366c10af12767",
+    "semantic_hash": "7c3428988281a36ea97366c10af12767"
+  },
+  "Data/Scripts/069_MUI/003_MUI Enhanced Pokemon UI/003_Utilities.rb": {
+    "mtime": 1788299949.8977518,
+    "seen": 1792697127.7936227,
+    "ast_hash": "3ff21e7c7977d92db3504c060b76ad98",
+    "semantic_hash": "3ff21e7c7977d92db3504c060b76ad98"
+  },
+  "Data/Scripts/069_MUI/003_MUI Enhanced Pokemon UI/004_Legacy Data.rb": {
+    "mtime": 1788299949.897797,
+    "seen": 1792697127.7936234,
+    "ast_hash": "d5566760a2ce62cd69b167aec703f2c3",
+    "semantic_hash": "d5566760a2ce62cd69b167aec703f2c3"
+  },
+  "Data/Scripts/069_MUI/003_MUI Enhanced Pokemon UI/005_Party UI.rb": {
+    "mtime": 1788299949.897828,
+    "seen": 1792697127.7936242,
+    "ast_hash": "aa4e26ffde045548d1a4ba1c6347542e",
+    "semantic_hash": "aa4e26ffde045548d1a4ba1c6347542e"
+  },
+  "Data/Scripts/069_MUI/003_MUI Enhanced Pokemon UI/006_Storage UI.rb": {
+    "mtime": 1788299949.897828,
+    "seen": 1792697127.7936249,
+    "ast_hash": "5345228844286a28032f416527ac03e3",
+    "semantic_hash": "5345228844286a28032f416527ac03e3"
+  },
+  "Data/Scripts/069_MUI/003_MUI Enhanced Pokemon UI/007_Summary UI.rb": {
+    "mtime": 1788299949.8978684,
+    "seen": 1792697127.7936254,
+    "ast_hash": "0e4792179249fca363241565b79ce4f0",
+    "semantic_hash": "0e4792179249fca363241565b79ce4f0"
+  },
+  "Data/Scripts/069_MUI/004_MUI Pokedex Data Page/002_GameData.rb": {
+    "mtime": 1788518748.2092488,
+    "seen": 1792697127.793626,
+    "ast_hash": "ad2ff2df8792a2741d2905b2bd96e4e2",
+    "semantic_hash": "ad2ff2df8792a2741d2905b2bd96e4e2"
+  },
+  "Data/Scripts/069_MUI/004_MUI Pokedex Data Page/003_Page Setup.rb": {
+    "mtime": 1788299949.8979237,
+    "seen": 1792697127.7936265,
+    "ast_hash": "18f0ab750dc882190f84570122a4c41a",
+    "semantic_hash": "18f0ab750dc882190f84570122a4c41a"
+  },
+  "Data/Scripts/069_MUI/004_MUI Pokedex Data Page/004_Main Page.rb": {
+    "mtime": 1788518748.209277,
+    "seen": 1792697127.7936275,
+    "ast_hash": "66eabbc9bf745f6eddf841e7fb7de479",
+    "semantic_hash": "66eabbc9bf745f6eddf841e7fb7de479"
+  },
+  "Data/Scripts/069_MUI/004_MUI Pokedex Data Page/005_Sub Menu.rb": {
+    "mtime": 1788518748.2093315,
+    "seen": 1792697127.793628,
+    "ast_hash": "07183298d54830b7a3d59352a654d203",
+    "semantic_hash": "07183298d54830b7a3d59352a654d203"
+  },
+  "Data/Scripts/069_MUI/004_MUI Pokedex Data Page/006_Moves Menu.rb": {
+    "mtime": 1788962903.8339977,
+    "seen": 1792697127.7936287,
+    "ast_hash": "3ca78b06d448f04bc34bcaddde65eedf",
+    "semantic_hash": "3ca78b06d448f04bc34bcaddde65eedf"
+  },
+  "Data/Scripts/069_MUI/004_MUI Pokedex Data Page/007_Data Messages.rb": {
+    "mtime": 1788518748.2094135,
+    "seen": 1792697127.7936292,
+    "ast_hash": "9fda49350e5e9b26aed7f50375fb4a82",
+    "semantic_hash": "9fda49350e5e9b26aed7f50375fb4a82"
+  },
+  "Data/Scripts/069_MUI/005_IV EV Summary Screen/002_Summary Handlers.rb": {
+    "mtime": 1788299949.8981886,
+    "seen": 1792697127.7936296,
+    "ast_hash": "9944852d148d6c0d4326595257494bdf",
+    "semantic_hash": "9944852d148d6c0d4326595257494bdf"
+  },
+  "Data/Scripts/069_MUI/005_IV EV Summary Screen/003_Stats Summary Page.rb": {
+    "mtime": 1788299949.8982346,
+    "seen": 1792697127.7936304,
+    "ast_hash": "5a795ca4743f2bb2e57542bc5ccb251e",
+    "semantic_hash": "5a795ca4743f2bb2e57542bc5ccb251e"
+  },
+  "Data/Scripts/999_Main/999_Main.rb": {
+    "mtime": 1788518748.2094135,
+    "seen": 1792697127.793631,
+    "ast_hash": "a18e87acc80a5d1c78e48f83134e4870",
+    "semantic_hash": "a18e87acc80a5d1c78e48f83134e4870"
+  },
+  "Plugins/MakerStudio/000_Settings.rb": {
+    "mtime": 1792343831.0799906,
+    "seen": 1792697127.7936316,
+    "ast_hash": "d0e2664ffff1ce51f930be88f4bb60b5",
+    "semantic_hash": "d0e2664ffff1ce51f930be88f4bb60b5"
+  },
+  "Plugins/MakerStudio/001_Core/001_DataStore.rb": {
+    "mtime": 1792343831.0800447,
+    "seen": 1792697127.793632,
+    "ast_hash": "7c4d6539184e84958a39233c339ed7f8",
+    "semantic_hash": "7c4d6539184e84958a39233c339ed7f8"
+  },
+  "Plugins/MakerStudio/001_Core/003_TileEffects.rb": {
+    "mtime": 1792343831.0801017,
+    "seen": 1792697127.7936327,
+    "ast_hash": "1e2897a4c2b87429ab78bba074de160f",
+    "semantic_hash": "1e2897a4c2b87429ab78bba074de160f"
+  },
+  "Plugins/MakerStudio/002_Integration/001_Hooks.rb": {
+    "mtime": 1792343831.0808415,
+    "seen": 1792697127.7936332,
+    "ast_hash": "2f05b661d1c876c32f41ee79e4f4c68a",
+    "semantic_hash": "2f05b661d1c876c32f41ee79e4f4c68a"
+  },
+  "Plugins/MakerStudio/002_Integration/002_RendererOverride.rb": {
+    "mtime": 1792343831.0819685,
+    "seen": 1792697127.7936337,
+    "ast_hash": "4110fcc9ae10f749493a678f013ff79b",
+    "semantic_hash": "4110fcc9ae10f749493a678f013ff79b"
+  },
+  "Plugins/MakerStudio/002_Integration/003_GameMapOverride.rb": {
+    "mtime": 1792343831.0821483,
+    "seen": 1792697127.7936347,
+    "ast_hash": "a8a06fdf07a935ee41f61cdff8fd78e5",
+    "semantic_hash": "a8a06fdf07a935ee41f61cdff8fd78e5"
+  },
+  "Plugins/MakerStudio/002_Integration/004_FogOverride.rb": {
+    "mtime": 1792343831.0821972,
+    "seen": 1792697127.7936351,
+    "ast_hash": "4120e32a3d00e90eb6274a3be9f450e7",
+    "semantic_hash": "4120e32a3d00e90eb6274a3be9f450e7"
+  },
+  "Plugins/MakerStudio/002_Integration/005_CompilerFix.rb": {
+    "mtime": 1792343831.0822363,
+    "seen": 1792697127.7936358,
+    "ast_hash": "b382beadcebacbebfa7304059605cd87",
+    "semantic_hash": "b382beadcebacbebfa7304059605cd87"
+  },
+  "Plugins/MakerStudio/002_Integration/006_MapVersioning.rb": {
+    "mtime": 1792343831.0822532,
+    "seen": 1792697127.7936363,
+    "ast_hash": "2c2f36425ede8666c413cfc49e2e8484",
+    "semantic_hash": "2c2f36425ede8666c413cfc49e2e8484"
+  },
+  "Plugins/MakerStudio/002_Integration/007_CustomSheetGrid.rb": {
+    "mtime": 1792343831.0823014,
+    "seen": 1792697127.7936368,
+    "ast_hash": "514de8d199ff10c5fda343d00fa0e4bb",
+    "semantic_hash": "514de8d199ff10c5fda343d00fa0e4bb"
+  },
+  "Plugins/MakerStudio/002_Integration/008_FogCommands.rb": {
+    "mtime": 1792343831.0823166,
+    "seen": 1792697127.7936375,
+    "ast_hash": "291e5142f804cfbd2b3f785372cf88c3",
+    "semantic_hash": "291e5142f804cfbd2b3f785372cf88c3"
+  },
+  "Plugins/MakerStudio/002_Integration/009_FrameCommands.rb": {
+    "mtime": 1792343831.082362,
+    "seen": 1792697127.7936382,
+    "ast_hash": "6cd7079bfd37d9fdb77a3bc77ad79ceb",
+    "semantic_hash": "6cd7079bfd37d9fdb77a3bc77ad79ceb"
+  },
+  "Plugins/MakerStudio/002_Integration/010_MinimapOverride.rb": {
+    "mtime": 1792343831.0823834,
+    "seen": 1792697127.793639,
+    "ast_hash": "65a59cd0ddfb7ddb02cd5a52c2b027a8",
+    "semantic_hash": "65a59cd0ddfb7ddb02cd5a52c2b027a8"
+  },
+  "Plugins/MakerStudio/002_Integration/011_LiveReload.rb": {
+    "mtime": 1792343831.0824394,
+    "seen": 1792697127.7936394,
+    "ast_hash": "645ac107d91f16ee995619317f96dbd5",
+    "semantic_hash": "645ac107d91f16ee995619317f96dbd5"
+  },
+  "Plugins/MakerStudio/002_Integration/012_WaitForMove.rb": {
+    "mtime": 1792343831.0824568,
+    "seen": 1792697127.7936401,
+    "ast_hash": "ae7ae400c4afe29c88f16ccb27311748",
+    "semantic_hash": "ae7ae400c4afe29c88f16ccb27311748"
+  },
+  "Plugins/MakerStudio/002_Integration/013_EventExtensions.rb": {
+    "mtime": 1792343831.0824733,
+    "seen": 1792697127.7936406,
+    "ast_hash": "7a6f2c3c2c7abd059f433d14f5915762",
+    "semantic_hash": "7a6f2c3c2c7abd059f433d14f5915762"
+  },
+  "Plugins/MakerStudio/002_Integration/014_GraphicRegion.rb": {
+    "mtime": 1792343831.0824933,
+    "seen": 1792697127.7936416,
+    "ast_hash": "0d7c3896cc36c1d59a879ec734ce43b2",
+    "semantic_hash": "0d7c3896cc36c1d59a879ec734ce43b2"
+  },
+  "Plugins/MakerStudio/002_Integration/015_BattleBackBases.rb": {
+    "mtime": 1792343831.0825262,
+    "seen": 1792697127.793642,
+    "ast_hash": "e0cd6a4a93071e53568a937c2e3353dc",
+    "semantic_hash": "e0cd6a4a93071e53568a937c2e3353dc"
+  },
+  "Plugins/MakerStudio/003_Editor/.project-stats.json": {
+    "mtime": 1792537568.5648966,
+    "seen": 1792697127.7936425,
+    "ast_hash": "092c5a0cffad43d62b28ab934016fb9d",
+    "semantic_hash": "092c5a0cffad43d62b28ab934016fb9d"
+  },
+  "Plugins/A\u00f1ade aqu\u00ed tus plugins.txt.txt": {
+    "mtime": 1788299950.2190907,
+    "seen": 1792697127.7936442,
+    "ast_hash": "1e94a6fd4b3c81199b2a0a2c3a60239c",
+    "semantic_hash": "1e94a6fd4b3c81199b2a0a2c3a60239c"
+  },
+  "Plugins/MakerStudio/003_Editor/README.txt": {
+    "mtime": 1792343831.0801017,
+    "seen": 1792697127.7936451,
+    "ast_hash": "79fea6face42da260d6bd5bcac72d36d",
+    "semantic_hash": "79fea6face42da260d6bd5bcac72d36d"
+  },
+  "Plugins/MakerStudio/README.md": {
+    "mtime": 1792343831.0800447,
+    "seen": 1792697127.7936456,
+    "ast_hash": "042fb8a7c91bc3e4eaeaed0c4168922d",
+    "semantic_hash": "042fb8a7c91bc3e4eaeaed0c4168922d"
+  },
+  "Plugins/MakerStudio/meta.txt": {
+    "mtime": 1792343831.0800245,
+    "seen": 1792697127.7936463,
+    "ast_hash": "959d5e6bf70712d7c09cc814e73fe4fb",
+    "semantic_hash": "959d5e6bf70712d7c09cc814e73fe4fb"
+  }
+}

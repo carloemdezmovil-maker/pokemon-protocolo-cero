@@ -1,0 +1,70 @@
+.idea
+.cursor
+.ruby-lsp
+*/.ruby-lsp
+
+# Sitio generado por wiki/generate.rb
+wiki/site/
+LA BASE DE SKY/Data/Enemies.rxdata
+LA BASE DE SKY/Data/Actors.rxdata
+LA BASE DE SKY/Data/Armors.rxdata
+LA BASE DE SKY/Data/Skills.rxdata
+LA BASE DE SKY/Data/States.rxdata
+LA BASE DE SKY/Data/Weapons.rxdata
+LA BASE DE SKY/rgss-compiler.json
+LA BASE DE SKY/Data/Animations.rxdata
+Scripts.code-workspace
+**/*.dat
+LA BASE DE SKY\Data\*.dat
+LA BASE DE SKY/Data/PluginScripts.rxdata
+LA BASE DE SKY/Data/Weapons.rxdata
+LA BASE DE SKY/Data/Tilesets.rxdata
+LA BASE DE SKY/Data/System.rxdata
+LA BASE DE SKY/Data/States.rxdata
+LA BASE DE SKY/Data/Skills.rxdata
+LA BASE DE SKY/Data/Weapons.rxdata
+LA BASE DE SKY/Data/Tilesets.rxdata
+LA BASE DE SKY/Data/System.rxdata
+LA BASE DE SKY/Data/States.rxdata
+LA BASE DE SKY/Data/Skills.rxdata
+LA BASE DE SKY/Plugins/MakerStudio
+LA BASE DE SKY/Data/map-backups
+LA BASE DE SKY/Text_Events
+Gemfile
+Gemfile.lock
+rakefile
+# Pre-commit configuration (personal use only)
+.pre-commit-config.yaml
+check-ruby-syntax-local.ps1
+ruby-style-suggestions.ps1
+PRE-COMMIT-SETUP-GUIDE.md
+.ruby-version
+LA BASE DE SKY/luts_log.txt
+.agents
+.claude
+AGENTS.md
+CLAUDE.md
+node_modules
+JUEGO/node_modules
+.opencode
+opencode.json
+docs
+/mkxp-z-3ds
+skills-lock.json
+LA BASE DE SKY/skills-lock.json
+.atl
+
+# Private key for debug licenses
+tools/keys/
+
+# Debug license and log generated beside the executable
+LA BASE DE SKY/debug.lic
+LA BASE DE SKY/debug_unlock.log
+
+# Local Android release settings and generated packages
+# (mkxpz-android.apk ships with the base, like Z-universal.app.zip)
+tools/android.json
+LA BASE DE SKY/_RELEASES/
+
+LA BASE DE SKY/Debugger/enabled
+.commandcode/taste/taste.md

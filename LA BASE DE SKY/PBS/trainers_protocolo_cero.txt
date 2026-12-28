@@ -1,0 +1,374 @@
+# Protocolo Cero - Entrenadores del Acto 1, Acto 2 y Endgame (Essentials v21.1)
+# Orden de IV/EV en Essentials v21.1: PS, Ataque, Defensa, Velocidad, At. Esp., Def. Esp.
+#-------------------------------
+[RIVAL_ORACULO,Kael]
+Items = POTION
+LoseText = El algoritmo de ORÁCULO no proyectaba un desvío tan alto... Anotaré tu patrón para la próxima lectura.
+Pokemon = PORYGON,8
+    Moves = TACKLE,CONVERSION,THUNDERSHOCK,AGILITY
+    Ability = ANALYTIC
+    Nature = TIMID
+    IV = 15,15,15,15,15,15
+Pokemon = MAGNEMITE,9
+    Moves = THUNDERSHOCK,TACKLE,SUPERSONIC,THUNDERWAVE
+    Ability = STURDY
+    Item = ORANBERRY
+    Nature = MODEST
+    IV = 15,15,15,15,15,15
+#-------------------------------
+[CORREDOR_ANALOGICO,Dante]
+LoseText = Buen combate. En el Relé no valen las excusas ni los visores prestados.
+Pokemon = SCRAGGY,10
+    Moves = LOWKICK,LEER,FEINTATTACK,PAYBACK
+    Ability = MOXIE
+    Nature = ADAMANT
+    IV = 12,12,12,12,12,12
+Pokemon = BLITZLE,11
+    Moves = QUICKATTACK,SHOCKWAVE,TAILWHIP,FLAMECHARGE
+    Ability = MOTORDRIVE
+    Nature = JOLLY
+    IV = 12,12,12,12,12,12
+#-------------------------------
+[HACKER_SUBSUELO,Vera]
+LoseText = Has reventado mi firewall antes de que pudiera cerrar el puerto. No está mal para alguien sin implante.
+Pokemon = JOLTIK,11
+    Moves = STRUGGLEBUG,ELECTROWEB,THUNDERWAVE,BUGBITE
+    Ability = COMPOUNDEYES
+    Nature = TIMID
+    IV = 14,14,14,14,14,14
+Pokemon = ZORUA,12
+    Moves = SCRATCH,LEER,FEINTATTACK,JUGADACIEGA
+    Ability = ILLUSION
+    Item = ORANBERRY
+    Nature = NAIVE
+    IV = 14,14,14,14,14,14
+#-------------------------------
+[CORREDOR_ANALOGICO,Kira]
+LoseText = Imposible predecir ese cambio de ritmo... Empiezo a entender por qué Sora confía en ti.
+Pokemon = MURKROW,12
+    Moves = PECK,ASSURANCE,QUICKATTACK,TAUNT
+    Ability = IMPREDECIBLE
+    Nature = JOLLY
+    IV = 14,14,14,14,14,14
+Pokemon = SHINX,13
+    Moves = BITE,SPARK,CHARGE,BABYDOLLEYES
+    Ability = INTIMIDATE
+    Item = ORANBERRY
+    Nature = ADAMANT
+    IV = 14,14,14,14,14,14
+#-------------------------------
+[VETERANO_LIGA,Sora]
+Items = SUPERPOTION
+LoseText = Eso es. No dejes que nadie convierta un combate en una hoja de cálculo. Estás listo para el circuito superior.
+Pokemon = RIOLU,15
+    Moves = FORCEPALM,QUICKATTACK,FEINT,BULLETPUNCH
+    Ability = JUSTIFIED
+    Nature = JOLLY
+    IV = 18,18,18,18,18,18
+    EV = 0,80,0,80,0,0
+Pokemon = ROTOM,15
+    Moves = THUNDERSHOCK,CONFUSERAY,INTERFERENCIA,UPROAR
+    Ability = LEVITATE
+    Item = INHIBIDORSENAL
+    Nature = TIMID
+    IV = 18,18,18,18,18,18
+    EV = 0,0,0,80,80,0
+Pokemon = ABSOL,16
+    Moves = QUICKATTACK,JUGADACIEGA,TAUNT,BITE
+    Ability = IMPREDECIBLE
+    Item = SITRUSBERRY
+    Nature = ADAMANT
+    IV = 20,20,20,20,20,20
+    EV = 0,100,0,80,0,0
+#-------------------------------
+[CORREDOR_DATOS,Iker]
+LoseText = Telemetría perdida. Tendré que enviar un informe de anomalía al nodo central.
+Pokemon = WATTREL,16
+    Moves = SPARK,PLUCK,QUICKATTACK,ROOST
+    Ability = VOLTABSORB
+    Nature = TIMID
+    IV = 16,16,16,16,16,16
+Pokemon = VOLTORB,17
+    Moves = CHARGEBEAM,SONICBOOM,THUNDERWAVE,SWIFT
+    Ability = STATIC
+    Nature = HASTY
+    IV = 16,16,16,16,16,16
+#-------------------------------
+[ANALISTA_SYNAPSE,Lia]
+Items = SUPERPOTION
+LoseText = Margen de error del 14%. Inaceptable. Reiniciando modelo de combate.
+Pokemon = BRONZOR,17
+    Moves = CONFUSION,METALSOUND,HYPNOSIS,GYROBALL
+    Ability = LEVITATE
+    Nature = RELAXED
+    IV = 18,18,18,18,18,18
+Pokemon = PORYGON,18
+    Moves = PSYBEAM,CHARGEBEAM,TRIATTACK,RECOVER
+    Ability = DOWNLOAD
+    Item = EVIOLITE
+    Nature = MODEST
+    IV = 18,18,18,18,18,18
+#-------------------------------
+[RIVAL_ORACULO,Kael,1]
+Items = SUPERPOTION
+LoseText = ¿Cómo has roto la sincronización de ORÁCULO v4? No importa... en el siguiente circuito no habrá margen para el azar.
+Pokemon = PORYGON2,18
+    Moves = PSYBEAM,DISCHARGE,TRIATTACK,RECOVER
+    Ability = ANALYTIC
+    Item = EVIOLITE
+    Nature = MODEST
+    IV = 22,22,22,22,22,22
+    EV = 120,0,0,0,120,0
+Pokemon = LUXIO,19
+    Moves = SPARK,BITE,THUNDERWAVE,SWAGGER
+    Ability = INTIMIDATE
+    Nature = ADAMANT
+    IV = 22,22,22,22,22,22
+    EV = 0,120,0,120,0,0
+Pokemon = MAGNETON,20
+    Moves = CORTACIRCUITO,SHOCKWAVE,MIRRORSHOT,SUPERSONIC
+    Ability = STURDY
+    Item = CHIPRUIDO
+    Nature = TIMID
+    IV = 24,24,24,24,24,24
+    EV = 0,0,0,120,120,0
+#-------------------------------
+[OPERADOR_ORACULO,Marco]
+LoseText = Acceso al núcleo de Nadia concedido. La simulación recomienda cautela extrema.
+Pokemon = HELIOPTILE,19
+    Moves = THUNDERSHOCK,MUDSLAP,QUICKATTACK,PARABOLICCHARGE
+    Ability = DRYSKIN
+    Nature = TIMID
+    IV = 18,18,18,18,18,18
+Pokemon = KLINK,20
+    Moves = GEARGRIND,CHARGEBEAM,METALSOUND,AUTOTOMIZE
+    Ability = CLEARBODY
+    Nature = ADAMANT
+    IV = 18,18,18,18,18,18
+#-------------------------------
+[LIDER_ORACULO,Nadia]
+Items = HYPERPOTION,SUPERPOTION
+LoseText = Impresionante... Has provocado un desfase real en un modelo calibrado al 99.4%. Aquí tienes tu credencial del Primer Circuito.
+Pokemon = VOLTORB,20
+    Moves = LIGHTSCREEN,VOLTSWITCH,INTERFERENCIA,ELECTROBALL
+    Ability = STATIC
+    Item = LIGHTCLAY
+    Nature = TIMID
+    IV = 25,25,25,25,25,25
+    EV = 4,0,0,252,100,0
+Pokemon = FERROSEED,21
+    Moves = STEALTHROCK,GYROBALL,SEEDBOMB,THUNDERWAVE
+    Ability = IRONBARBS
+    Item = ROCKYHELMET
+    Nature = RELAXED
+    IV = 25,25,25,25,25,25
+    EV = 252,0,120,0,0,0
+Pokemon = MAGNETON,22
+    Moves = CORTACIRCUITO,THUNDERBOLT,FLASHCANNON,VOLTSWITCH
+    Ability = ANALYTIC
+    Item = SITRUSBERRY
+    Nature = MODEST
+    IV = 28,28,28,28,28,28
+    EV = 4,0,0,128,252,0
+#-------------------------------
+[HACKER_SUBSUELO,Nox]
+LoseText = Buenas manos, sin visor y sin red. Si bajas más, ten cuidado con los Auditores de SYNAPSE.
+Pokemon = MORPEKO,25
+    Moves = AURAWHEEL,JUGADACIEGA,SPARK,FAKEOUT
+    Ability = HUNGERSWITCH
+    Nature = JOLLY
+    IV = 22,22,22,22,22,22
+    EV = 0,160,0,160,0,0
+Pokemon = ROTOM,26
+    Moves = DISCHARGE,HEX,INTERFERENCIA,WILLOWISP
+    Ability = LEVITATE
+    Item = INHIBIDORSENAL
+    Nature = TIMID
+    IV = 22,22,22,22,22,22
+    EV = 0,0,0,160,160,0
+#-------------------------------
+[AUDITOR_CIRCUITO,Soren]
+Items = HYPERPOTION
+LoseText = Incumplimiento de protocolo registrado. Pero la derrota en pista también es un dato válido.
+Pokemon = PAWNIARD,27
+    Moves = IRONHEAD,NIGHTSLASH,SWORDSDANCE,BRICKBREAK
+    Ability = DEFIANT
+    Item = EVIOLITE
+    Nature = ADAMANT
+    IV = 24,24,24,24,24,24
+    EV = 0,180,0,180,0,0
+Pokemon = PORYGON2,28
+    Moves = TRIATTACK,PSYBEAM,CHARGEBEAM,RECOVER
+    Ability = ANTITELEMETRIA
+    Item = LEFTOVERS
+    Nature = BOLD
+    IV = 24,24,24,24,24,24
+    EV = 200,0,160,0,0,0
+#-------------------------------
+[ANALISTA_SYNAPSE,Vega]
+Items = HYPERPOTION
+LoseText = Mi conjunto de entrenamiento no incluía variantes analógicas de este calibre.
+Pokemon = METANG,29
+    Moves = METEORMASH,ZENHEADBUTT,BULLETPUNCH,ROCKSLIDE
+    Ability = CLEARBODY
+    Item = EVIOLITE
+    Nature = ADAMANT
+    IV = 25,25,25,25,25,25
+    EV = 120,200,0,0,0,0
+Pokemon = HELIOLISK,30
+    Moves = THUNDERBOLT,HYPERVOICE,VOLTSWITCH,SURF
+    Ability = DRYSKIN
+    Item = EXPERTBELT
+    Nature = TIMID
+    IV = 25,25,25,25,25,25
+    EV = 0,0,0,200,200,0
+#-------------------------------
+[OPERADOR_ORACULO,Tessa]
+LoseText = La curva térmica superó los límites del estadio, y aun así resististe el envite.
+Pokemon = CAMERUPT,31
+    Moves = LAVAPLUME,EARTHPOWER,ROCKSLIDE,YAWN
+    Ability = SOLIDROCK
+    Nature = QUIET
+    IV = 25,25,25,25,25,25
+    EV = 200,0,0,0,200,0
+Pokemon = KROKOROK,32
+    Moves = CRUNCH,BULLDOZE,ROCKTOMB,TAUNT
+    Ability = INTIMIDATE
+    Item = SITRUSBERRY
+    Nature = JOLLY
+    IV = 25,25,25,25,25,25
+    EV = 0,200,0,200,0,0
+#-------------------------------
+[RIVAL_ORACULO,Kael,2]
+Items = HYPERPOTION,FULLHEAL
+LoseText = Otra vez... Incluso con telemetría completa, tu estilo rompe mis predicciones. Quizá Elena nos oculte algo sobre ORÁCULO.
+Pokemon = PORYGON2,31
+    Moves = TRIATTACK,DISCHARGE,ICEBEAM,RECOVER
+    Ability = ANALYTIC
+    Item = EVIOLITE
+    Nature = CALM
+    IV = 28,28,28,28,28,28
+    EV = 252,0,0,0,80,176
+Pokemon = KILOWATTREL,32
+    Moves = THUNDERBOLT,AIRSLASH,VOLTSWITCH,INTERFERENCIA
+    Ability = COMPETITIVE
+    Nature = TIMID
+    IV = 28,28,28,28,28,28
+    EV = 4,0,0,252,252,0
+Pokemon = LUXRAY,32
+    Moves = WILDCHARGE,CRUNCH,ICEFANG,VOLTSWITCH
+    Ability = INTIMIDATE
+    Item = SITRUSBERRY
+    Nature = JOLLY
+    IV = 28,28,28,28,28,28
+    EV = 4,252,0,252,0,0
+Pokemon = MAGNEZONE,33
+    Moves = CORTACIRCUITO,THUNDERBOLT,FLASHCANNON,THUNDERWAVE
+    Ability = STURDY
+    Item = CHIPRUIDO
+    Nature = MODEST
+    IV = 28,28,28,28,28,28
+    EV = 128,0,0,128,252,0
+#-------------------------------
+[LIDER_ORACULO,Mateo]
+Items = HYPERPOTION,FULLHEAL
+LoseText = ¡Brutal! Has aguantado la presión máxima del modelo térmico sin retroceder. Toma la credencial del Segundo Circuito.
+Pokemon = TORKOAL,33
+    Moves = LAVAPLUME,STEALTHROCK,EARTHPOWER,YAWN
+    Ability = DROUGHT
+    Item = HEATROCK
+    Nature = BOLD
+    IV = 30,30,30,30,30,30
+    EV = 252,0,252,0,4,0
+Pokemon = KROOKODILE,34
+    Moves = EARTHQUAKE,CRUNCH,ROCKSLIDE,TAUNT
+    Ability = MOXIE
+    Item = EXPERTBELT
+    Nature = JOLLY
+    IV = 30,30,30,30,30,30
+    EV = 4,252,0,252,0,0
+Pokemon = EXCADRILL,34
+    Moves = EARTHQUAKE,IRONHEAD,ROCKSLIDE,SWORDSDANCE
+    Ability = MOLDBREAKER
+    Item = FOCUSSASH
+    Nature = JOLLY
+    IV = 30,30,30,30,30,30
+    EV = 4,252,0,252,0,0
+Pokemon = ARCANINE,35
+    Moves = FLAREBLITZ,EXTREMESPEED,CLOSECOMBAT,WILDCHARGE
+    Ability = INTIMIDATE
+    Item = LIFEORB
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 4,252,0,252,0,0
+#-------------------------------
+[AUDITOR_CIRCUITO,Valen]
+Items = FULLRESTORE
+LoseText = El sistema de contención ha caído. La Directora Moreau te espera en la sala de servidores.
+Pokemon = PORYGONZ,56
+    Moves = TRIATTACK,SHADOWBALL,ICEBEAM,NASTYPLOT
+    Ability = ANTITELEMETRIA
+    Item = LIFEORB
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 4,0,0,252,252,0
+Pokemon = MAGNEZONE,57
+    Moves = CORTACIRCUITO,THUNDERBOLT,FLASHCANNON,VOLTSWITCH
+    Ability = ANALYTIC
+    Item = AIRBALLOON
+    Nature = MODEST
+    IV = 31,31,31,31,31,31
+    EV = 172,0,0,84,252,0
+Pokemon = KINGAMBIT,58
+    Moves = KOWTOWCLEAVE,IRONHEAD,SUCKERPUNCH,SWORDSDANCE
+    Ability = DEFIANT
+    Item = LEFTOVERS
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 252,252,0,4,0,0
+#-------------------------------
+[DIRECTOR_SYNAPSE,Elena]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Fascinante... Has demostrado que la entropía humana no es un error de cálculo, sino la variable que ORÁCULO jamás pudo modelar.
+Pokemon = GRIMMSNARL,60
+    Moves = REFLECT,LIGHTSCREEN,THUNDERWAVE,SPIRITBREAK
+    Ability = PRANKSTER
+    Item = LIGHTCLAY
+    Nature = CAREFUL
+    IV = 31,31,31,31,31,31
+    EV = 252,0,120,0,0,136
+Pokemon = MAGNEZONE,61
+    Moves = CORTACIRCUITO,THUNDERBOLT,FLASHCANNON,VOLTSWITCH
+    Ability = ANALYTIC
+    Item = CHIPRUIDO
+    Nature = MODEST
+    IV = 31,31,31,31,31,31
+    EV = 168,0,0,88,252,0
+Pokemon = PORYGONZ,61
+    Moves = TRIATTACK,SHADOWBALL,ICEBEAM,NASTYPLOT
+    Ability = ADAPTABILITY
+    Item = LIFEORB
+    Nature = TIMID
+    IV = 31,31,31,31,31,31
+    EV = 4,0,0,252,252,0
+Pokemon = EXCADRILL,62
+    Moves = EARTHQUAKE,IRONHEAD,ROCKSLIDE,RAPIDSPIN
+    Ability = MOLDBREAKER
+    Item = AIRBALLOON
+    Nature = JOLLY
+    IV = 31,31,31,31,31,31
+    EV = 4,252,0,252,0,0
+Pokemon = METAGROSS,63
+    Moves = METEORMASH,ZENHEADBUTT,BULLETPUNCH,EARTHQUAKE
+    Ability = CLEARBODY
+    Item = ASSAULTVEST
+    Nature = ADAMANT
+    IV = 31,31,31,31,31,31
+    EV = 252,252,0,4,0,0
+Pokemon = IRONVALIANT,64
+    Moves = MOONBLAST,CLOSECOMBAT,THUNDERBOLT,SWORDSDANCE
+    Ability = QUARKDRIVE
+    Item = FOCUSSASH
+    Nature = NAIVE
+    IV = 31,31,31,31,31,31
+    EV = 4,128,0,252,124,0

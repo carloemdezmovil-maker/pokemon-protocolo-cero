@@ -1,0 +1,53 @@
+# Protocolo Cero - Objetos personalizados (Essentials v21.1)
+#-------------------------------
+[INHIBIDORSENAL]
+Name = Inhibidor de Señal
+NamePlural = Inhibidores de Señal
+Pocket = 1
+Price = 4500
+Flags = Fling_30
+Description = Emisor portátil de baja frecuencia. Si lo lleva un Pokémon, distorsiona la telemetría enemiga y frena la confianza de ORÁCULO.
+#-------------------------------
+[CHIPRUIDO]
+Name = Chip de Ruido
+NamePlural = Chips de Ruido
+Pocket = 1
+Price = 4000
+Flags = Fling_20
+Description = Módulo de interferencia acoplable. Potencia los movimientos disruptivos y acelera la acumulación de Entropía del portador.
+#-------------------------------
+[VISORANALOGICO]
+Name = Visor Analógico
+NamePlural = Visores Analógicos
+Pocket = 8
+Price = 0
+Flags = KeyItem,Unlosable
+Consumable = false
+Description = Visor táctico desconectado de la red SYNAPSE. Registra la Entropía generada y señala ventanas de DESFASE en la IA rival.
+#-------------------------------
+[BATERIAESTATICA]
+Name = Batería Estática
+NamePlural = Baterías Estáticas
+Pocket = 7
+Price = 1600
+BattleUse = Direct
+Flags = Fling_30
+Description = Célula de descarga electromagnética de un solo uso. Al activarla en combate, inyecta ruido estático y eleva la Entropía.
+#-------------------------------
+[PASEANALOGICO]
+Name = Pase Analógico
+NamePlural = Pases Analógicos
+Pocket = 8
+Price = 0
+Flags = KeyItem,Unlosable
+Consumable = false
+Description = Credencial de papel sellada por Sora. Abre el acceso a la Línea 0, la red de túneles sin cobertura de SYNAPSE.
+#-------------------------------
+[LICENCIAPROVISIONAL]
+Name = Licencia Provisional
+NamePlural = Licencias Provisionales
+Pocket = 8
+Price = 0
+Flags = KeyItem,Unlosable
+Consumable = false
+Description = Licencia de entrenador expedida por la Comisionada Orduña. Autoriza combates oficiales mientras dure la evaluación.

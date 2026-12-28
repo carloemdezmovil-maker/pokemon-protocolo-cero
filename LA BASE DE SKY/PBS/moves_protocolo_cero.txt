@@ -1,0 +1,37 @@
+﻿# Protocolo Cero - Movimientos personalizados (Essentials v21.1)
+#-------------------------------
+[INTERFERENCIA]
+Name = Interferencia
+Type = ELECTRIC
+Category = Status
+Power = 0
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = OracleInterference
+Flags = CanProtect,CanMirrorMove
+Description = Emite una señal parásita que reduce la Precisión y el At. Esp. del objetivo mientras sabotea la lectura de ORÁCULO.
+#-------------------------------
+[JUGADACIEGA]
+Name = Jugada Ciega
+Type = DARK
+Category = Physical
+Power = 70
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = BlindPlayPowerUp
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Golpe ejecutado fuera de todo patrón estadístico. Gana potencia frente a rivales asistidos por ORÁCULO y genera Entropía.
+#-------------------------------
+[CORTACIRCUITO]
+Name = Cortacircuito
+Type = STEEL
+Category = Special
+Power = 75
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = ShortCircuitOracle
+Flags = CanProtect,CanMirrorMove
+Description = Descarga un pulso electromagnético concentrado capaz de sobrecargar implantes ORÁCULO y acercar al rival al DESFASE.

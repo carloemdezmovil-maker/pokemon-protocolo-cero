@@ -1,0 +1,73 @@
+{
+	"folders": [
+		{
+			"path": "LA BASE DE SKY/Data/Scripts"
+		},
+		{
+			"path": "LA BASE DE SKY/Plugins"
+		}
+	],
+	"settings": {},
+	"extensions": {
+		"recommendations": [
+			"KoichiSasada.vscode-rdbg"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "LBDS: iniciar juego con depurador",
+				"type": "shell",
+				"command": "./Game_Linux debug",
+				"windows": {
+					"command": ".\\Game.exe debug"
+				},
+				"options": {
+					"cwd": "${workspaceFolder:Scripts}/../..",
+					"env": {
+						"LBDS_DEBUG": "1"
+					}
+				},
+				"isBackground": true,
+				"problemMatcher": [],
+				"presentation": {
+					"reveal": "silent",
+					"panel": "dedicated"
+				}
+			},
+			{
+				"label": "LBDS: iniciar juego con depurador (esperar conexión)",
+				"type": "shell",
+				"command": "./Game_Linux debug",
+				"windows": {
+					"command": ".\\Game.exe debug"
+				},
+				"options": {
+					"cwd": "${workspaceFolder:Scripts}/../..",
+					"env": {
+						"LBDS_DEBUG": "wait"
+					}
+				},
+				"isBackground": true,
+				"problemMatcher": [],
+				"presentation": {
+					"reveal": "silent",
+					"panel": "dedicated"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"type": "rdbg",
+				"name": "LBDS: conectar al depurador",
+				"request": "attach",
+				"debugPort": "127.0.0.1:12345",
+				"localfs": true
+			}
+		]
+	}
+}

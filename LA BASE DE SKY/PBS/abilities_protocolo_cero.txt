@@ -1,0 +1,9 @@
+﻿# Protocolo Cero - Habilidades personalizadas (Essentials v21.1)
+#-------------------------------
+[IMPREDECIBLE]
+Name = Impredecible
+Description = Desconcertar al rival altera los cálculos de ORÁCULO y acelera la acumulación de Entropía en combate.
+#-------------------------------
+[ANTITELEMETRIA]
+Name = Antitelemetría
+Description = Bloquea la telemetría de ORÁCULO, frena su confianza predictiva y protege frente a reducciones de análisis.

@@ -1,0 +1,101 @@
+﻿# Protocolo Cero - Tipos de entrenador (Essentials v21.1)
+#-------------------------------
+[ANALISTA_SYNAPSE]
+Name = Analista SYNAPSE
+Gender = Unknown
+BaseMoney = 64
+SkillLevel = 82
+PokeBall = ULTRABALL
+Flags = OracleTrainer
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory trainer
+#-------------------------------
+[OPERADOR_ORACULO]
+Name = Operador ORÁCULO
+Gender = Unknown
+BaseMoney = 72
+SkillLevel = 85
+PokeBall = TIMERBALL
+Flags = OracleTrainer
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory trainer
+#-------------------------------
+[AUDITOR_CIRCUITO]
+Name = Auditor de Circuito
+Gender = Unknown
+BaseMoney = 80
+SkillLevel = 88
+PokeBall = REPEATBALL
+Flags = OracleTrainer
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory trainer
+#-------------------------------
+[CORREDOR_DATOS]
+Name = Corredor de Datos
+Gender = Unknown
+BaseMoney = 60
+SkillLevel = 80
+PokeBall = QUICKBALL
+Flags = OracleTrainer
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory trainer
+#-------------------------------
+[LIDER_ORACULO]
+Name = Líder de Circuito
+Gender = Unknown
+BaseMoney = 120
+SkillLevel = 100
+PokeBall = ULTRABALL
+Flags = OracleTrainer
+BattleBGM = Battle Gym Leader
+VictoryBGM = Battle victory leader
+#-------------------------------
+[DIRECTOR_SYNAPSE]
+Name = Directora de Operaciones
+Gender = Female
+BaseMoney = 160
+SkillLevel = 100
+PokeBall = LUXURYBALL
+Flags = OracleTrainer
+BattleBGM = Battle Champion
+VictoryBGM = Battle victory leader
+#-------------------------------
+[RIVAL_ORACULO]
+Name = Aspirante ORÁCULO
+Gender = Male
+BaseMoney = 80
+SkillLevel = 90
+PokeBall = ULTRABALL
+Flags = OracleTrainer
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory trainer
+#-------------------------------
+[CORREDOR_ANALOGICO]
+Name = Corredor Analógico
+Gender = Unknown
+BaseMoney = 48
+SkillLevel = 65
+PokeBall = GREATBALL
+Flags = AnalogTrainer
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory trainer
+#-------------------------------
+[HACKER_SUBSUELO]
+Name = Hacker del Subsuelo
+Gender = Unknown
+BaseMoney = 56
+SkillLevel = 72
+PokeBall = DUSKBALL
+Flags = AnalogTrainer
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory trainer
+#-------------------------------
+[VETERANO_LIGA]
+Name = Veterana de Liga
+Gender = Female
+BaseMoney = 100
+SkillLevel = 95
+PokeBall = POKEBALL
+Flags = AnalogTrainer
+BattleBGM = Battle Elite
+VictoryBGM = Battle victory leader
