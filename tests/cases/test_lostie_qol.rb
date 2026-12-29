@@ -251,6 +251,84 @@ class TestLostieQOL < EngineTest
     end
   end
 
+  def test_infinite_pokevial_auto_granted_and_never_depletes
+    assert_equal true, INFINITE_POKEVIAL
+    assert_equal true, Settings::USE_HM_WITHOUT_LEARNING_THEM
+    assert_equal true, Settings::CAN_FLY_FROM_TOWN_MAP
+
+    injured = mon(:HOUNDOUR, level: 8, moves: [:EMBER], hp: 3)
+    $player.party = [injured]
+
+    assert ProtocoloCero::FastQOL.ensure_pokevial!
+    assert player_has_pokevial?
+    assert_operator vial_charges, :>=, 1
+
+    original_pb_message = Object.instance_method(:pbMessage)
+    original_pb_me_play = Object.instance_method(:pbMEPlay)
+    Object.send(:define_method, :pbMessage) { |*_args| 0 }
+    Object.send(:define_method, :pbMEPlay)  { |*_args| nil }
+    begin
+      charges_before = vial_charges
+      heal_party_with_pokevial
+      assert_equal injured.totalhp, injured.hp
+      assert_equal charges_before, vial_charges
+      assert $bag.has?(:VIAL)
+      refute $bag.has?(:EMPTYVIAL)
+    ensure
+      Object.send(:define_method, :pbMessage, original_pb_message)
+      Object.send(:define_method, :pbMEPlay, original_pb_me_play)
+    end
+  end
+
+  def test_always_fly_works_with_zero_badges_and_without_fly_pokemon
+    $player.badges = Array.new(8, false)
+    $player.party = [mon(:HOUNDOUR, level: 5, moves: [:EMBER])]
+    $game_switches[ProtocoloCero::FastQOL::LOCK_FLY_SWITCH] = false
+
+    # Sin medallas ni Pokémon con :FLY debe permitir volar siempre
+    assert pbCanFly?(nil, false)
+
+    # Respetando SW 239 (SW_BLOQUEAR_VUELO) para escenas cerradas
+    $game_switches[ProtocoloCero::FastQOL::LOCK_FLY_SWITCH] = true
+    refute pbCanFly?(nil, false)
+    $game_switches[ProtocoloCero::FastQOL::LOCK_FLY_SWITCH] = false
+    assert pbCanFly?(nil, false)
+  end
+
+  def test_always_fly_executes_fast_travel_without_fly_pokemon
+    $player.badges = Array.new(8, false)
+    $player.party = [mon(:ZORUA, level: 6, moves: [:SCRATCH])]
+    $game_temp.fly_destination = [80, 12, 10]
+    messages = []
+
+    original_pb_message = Object.instance_method(:pbMessage)
+    original_pb_se_play = Object.instance_method(:pbSEPlay)
+    original_pb_wait    = Object.instance_method(:pbWait)
+    original_fade       = Object.instance_method(:pbFadeOutIn)
+    Object.send(:define_method, :pbMessage)  { |msg, *_rest| messages << msg; 0 }
+    Object.send(:define_method, :pbSEPlay)   { |*_args| nil }
+    Object.send(:define_method, :pbWait)     { |*_args| nil }
+    Object.send(:define_method, :pbFadeOutIn) { |&blk| blk.call if blk }
+    begin
+      assert pbFlyToNewLocation
+      assert_equal 80, $game_temp.player_new_map_id
+      assert_equal 12, $game_temp.player_new_x
+      assert_equal 10, $game_temp.player_new_y
+      assert_nil $game_temp.fly_destination
+      assert messages.any? { |m| m.include?("Despliegue rápido") }
+    ensure
+      Object.send(:define_method, :pbMessage, original_pb_message)
+      Object.send(:define_method, :pbSEPlay, original_pb_se_play)
+      Object.send(:define_method, :pbWait, original_pb_wait)
+      Object.send(:define_method, :pbFadeOutIn, original_fade)
+    end
+  end
+
+  def test_pause_menu_registers_pokevial_and_fast_travel_shortcuts
+    refute_nil MenuHandlers.get(:pause_menu, :protocolo_cero_pokevial)
+    refute_nil MenuHandlers.get(:pause_menu, :protocolo_cero_fast_travel)
+  end
+
   private
 
   def run_oracle_battle(player:, foe:, trainer_type: :ANALISTA_SYNAPSE, moves: {}, rounds: 1, seed: nil)
