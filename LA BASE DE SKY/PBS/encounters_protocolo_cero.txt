@@ -1,0 +1,91 @@
+#===============================================================================
+# Pokémon: Protocolo Cero — Tablas de Encuentros Salvajes del Acto I (Neo-Vértex)
+# Base: Pokémon Essentials v21.1 / La Base de Sky v1.3.2
+#
+# Verificado contra Compiler.compile_encounters y TestPBSIntegrity:
+# - Todas las especies existen en PBS/pokemon.txt.
+# - El compilador no exige entradas previas en Data/MapInfos.rxdata.
+# - IDs alineados con docs/world/MAP_BLUEPRINTS_ACT1.md y ENCOUNTERS_ACT1_SPEC.md.
+#===============================================================================
+#-------------------------------
+[080] # Distrito Bajo — Callejones de Remache
+Land,21
+    25,RATTATA,5,8
+    20,ZIGZAGOON,5,8
+    15,POOCHYENA,5,8
+    15,TRUBBISH,6,9
+    10,MEOWTH,6,8
+    10,SHINX,6,9
+    5,JOLTIK,7,9
+LandNight,21
+    25,POOCHYENA,5,8
+    20,MEOWTH,6,8
+    20,TRUBBISH,6,9
+    15,RATTATA,5,8
+    10,MURKROW,7,9
+    5,ZIGZAGOON,6,8
+    5,GRIMER,7,9
+#-------------------------------
+[082] # Callejón del Silicio — Conductos Térmicos
+Cave,6
+    20,MAGNEMITE,7,10
+    20,VOLTORB,7,10
+    15,JOLTIK,7,10
+    15,KOFFING,8,10
+    10,BLITZLE,8,11
+    10,SHINX,8,10
+    5,MURKROW,9,11
+    5,ROTOM,9,11
+#-------------------------------
+[084] # Plaza SYNAPSE & Techos de Nodo-7
+Land,18
+    25,STARLY,12,15
+    20,PIDGEY,12,15
+    20,SHINX,13,15
+    15,ELECTRIKE,13,15
+    15,WATTREL,13,16
+    5,HELIOPTILE,14,16
+LandNight,18
+    25,SHINX,13,15
+    20,ELECTRIKE,13,15
+    20,MURKROW,13,16
+    15,WATTREL,14,16
+    15,MAGNEMITE,14,16
+    5,PORYGON,14,16
+#-------------------------------
+[086] # Línea 0 — Metro Abandonado
+Cave,8
+    25,ZUBAT,7,10
+    20,RATTATA,7,10
+    20,GRIMER,8,10
+    15,VOLTORB,8,11
+    15,MAGNEMITE,8,11
+    5,DRILBUR,9,11
+CaveNight,8
+    25,ZUBAT,7,10
+    20,GRIMER,8,11
+    20,KOFFING,8,10
+    15,MAGNEMITE,8,11
+    15,VOLTORB,8,11
+    5,ROTOM,10,11
+#-------------------------------
+[087] # Canales de Refrigeración (Bajo Nodo-7)
+Cave,6
+    25,SLOWPOKE,14,17
+    25,SWINUB,14,17
+    20,MAGNEMITE,15,17
+    15,BRONZOR,15,18
+    10,KLINK,15,18
+    5,PAWNIARD,16,18
+Water,4
+    35,SLOWPOKE,14,17
+    30,SHELLDER,14,17
+    25,KRABBY,14,17
+    10,CHINCHOU,15,18
+OldRod
+    60,KRABBY,12,15
+    40,MAGIKARP,10,14
+GoodRod
+    45,SHELLDER,14,17
+    35,CHINCHOU,15,18
+    20,CORPHISH,15,18

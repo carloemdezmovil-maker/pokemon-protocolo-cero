@@ -603,7 +603,285 @@ class TestProtocoloCero < BattleTestCase
                  "VAR 204 solo se consume en combates ORÁCULO"
   end
 
+  #-----------------------------------------------------------------------------
+  # 9. HUD gráfico cyberpunk de telemetría ORÁCULO y verificación de assets PNG
+  #-----------------------------------------------------------------------------
+
+  # Stub mínimo de escena visual para probar SceneTelemetryHooks con Viewport real.
+  class VisualHudSceneHarness
+    attr_reader :sprites, :viewport
+
+    def initialize(battle)
+      @battle   = battle
+      @viewport = Viewport.new(0, 0, 512, 384)
+      @sprites  = {}
+    end
+
+    def pbInitSprites; end
+    def pbRefresh; end
+    def pbRefreshEverything; end
+    def pbDisposeSprites; end
+    def pbEndBattle(_result); end
+    def pbDisplayMessage(_msg, _brief = false); end
+    alias pbDisplay pbDisplayMessage
+
+    prepend ProtocoloCero::SceneTelemetryHooks
+  end
+
+  # Bitmap espía para verificar llamadas reales de dibujo (fill_rect y draw_text).
+  class RecordingBitmap < Bitmap
+    attr_reader :rects, :texts
+
+    def initialize(width, height)
+      super(width, height)
+      @rects = []
+      @texts = []
+    end
+
+    def clear
+      @rects.clear
+      @texts.clear
+    end
+
+    def fill_rect(x, y, width, height = nil, color = nil)
+      if x.is_a?(Rect)
+        @rects << [x.x, x.y, x.width, x.height, y]
+      else
+        @rects << [x, y, width, height, color]
+      end
+    end
+
+    def mkxp_draw_text(x, y = nil, width = nil, height = nil, text = "", _align = 0)
+      if x.is_a?(Rect)
+        @texts << y.to_s
+      else
+        @texts << text.to_s
+      end
+    end
+  end
+
+  def test_telemetry_hud_state_modes_colors_ratios_and_desync
+    # 1) Combate normal sin ORÁCULO -> HUD oculto
+    normal_battle = run_battle(
+      player: [mon(:PIKACHU, moves: [:GROWL])],
+      foe:    [mon(:SQUIRTLE, moves: [:SPLASH])],
+      moves:  { 0 => [:GROWL] }, rounds: 1, seed: 42
+    )
+    hud_inactive = ProtocoloCero::Telemetry.hud_state(normal_battle.oracle_tracker)
+    refute hud_inactive[:visible], "el HUD no debe mostrarse fuera de combates ORÁCULO"
+    assert_equal :hidden, hud_inactive[:mode]
+    refute hud_inactive[:show_bars]
+
+    # 2) Combate ORÁCULO SIN :VISORANALOGICO y TELEMETRY_SWITCH OFF -> indicador minimalista
+    oracle_battle = run_oracle_battle(
+      player: [mon(:PIKACHU, level: 30, moves: [:TACKLE])],
+      foe:    [mon(:SNORLAX, level: 60, moves: [:SPLASH])],
+      trainer_type: :ANALISTA_SYNAPSE,
+      moves:  { 0 => [:TACKLE] }, rounds: 1, seed: 42
+    )
+    tracker = oracle_battle.oracle_tracker
+
+    hud_minimal = ProtocoloCero::Telemetry.hud_state(tracker)
+    assert hud_minimal[:visible], "el indicador minimalista debe mostrarse en combates ORÁCULO"
+    assert_equal :minimal, hud_minimal[:mode]
+    refute hud_minimal[:detailed]
+    refute hud_minimal[:show_bars]
+    assert_equal "[ORÁCULO ACTIVO]", hud_minimal[:status_text]
+    assert_equal "#0B1018", hud_minimal[:bg_hex]
+    assert_equal [11, 16, 24, 215], hud_minimal[:bg_rgba]
+    assert_equal "#00E5FF", hud_minimal[:border_hex]
+    assert_nil hud_minimal[:conf_value], "sin Visor Analógico no debe revelar Confianza numérica"
+    assert_nil hud_minimal[:ent_value],  "sin Visor Analógico no debe revelar Entropía numérica"
+    assert_nil hud_minimal[:conf_text]
+    assert_nil hud_minimal[:ent_text]
+
+    # 3) Con :VISORANALOGICO en Mochila -> modo completo con barras, umbrales y colores por estado
+    $bag.add(:VISORANALOGICO)
+    tracker.modify_state(entropy_delta: 20, show_message: false) # CONF=75%, ENT=20% (Alta Confianza)
+    hud_high = ProtocoloCero::Telemetry.hud_state(tracker)
+    assert hud_high[:visible]
+    assert_equal :full, hud_high[:mode]
+    assert hud_high[:detailed]
+    assert hud_high[:show_bars]
+    assert_equal "ORÁCULO", hud_high[:status_text]
+    assert_equal "#0B1018", hud_high[:bg_hex]
+    assert_equal [11, 16, 24, 215], hud_high[:bg_rgba]
+    assert_equal "#00E5FF", hud_high[:border_hex]
+    assert_equal [0, 229, 255, 255], hud_high[:border_rgba]
+    assert_equal "#00E5FF", hud_high[:conf_bar_hex]
+    assert_equal "#FF2A85", hud_high[:ent_bar_hex]
+    assert_in_delta 0.75, hud_high[:conf_ratio], 0.0001
+    assert_in_delta 0.20, hud_high[:ent_ratio], 0.0001
+    assert_equal "75%", hud_high[:conf_text]
+    assert_equal "20%", hud_high[:ent_text]
+    assert_equal [0.25, 0.60], hud_high[:conf_ticks]
+    refute hud_high[:glitch]
+
+    # 4) Estado INESTABLE (Confianza < 60% sin llegar a DESFASE <= 25%) -> borde ámbar #F59E0B
+    tracker.modify_state(entropy_delta: 45, confidence_delta: -30, show_message: false) # CONF=45%, ENT=65%
+    hud_unstable = ProtocoloCero::Telemetry.hud_state(tracker)
+    assert_equal "INESTABLE", hud_unstable[:status_text]
+    assert_equal "#F59E0B", hud_unstable[:border_hex]
+    assert_equal [245, 158, 11, 255], hud_unstable[:border_rgba]
+    assert_in_delta 0.45, hud_unstable[:conf_ratio], 0.0001
+    assert_in_delta 0.65, hud_unstable[:ent_ratio], 0.0001
+    assert_equal "45%", hud_unstable[:conf_text]
+    assert_equal "65%", hud_unstable[:ent_text]
+    refute hud_unstable[:glitch]
+
+    # 5) Estado DESFASE -> borde magenta/glitch #FF2A85 y etiqueta compacta ¡DESFASE 2T! -> 1T
+    tracker.trigger_desync!(show_message: false)
+    hud_desync = ProtocoloCero::Telemetry.hud_state(tracker)
+    assert_equal "¡DESFASE 2T!", hud_desync[:status_text]
+    assert_equal "#FF2A85", hud_desync[:border_hex]
+    assert_equal [255, 42, 133, 255], hud_desync[:border_rgba]
+    assert hud_desync[:glitch]
+    assert_equal 2, hud_desync[:desync_turns]
+    assert_in_delta 0.0, hud_desync[:ent_ratio], 0.0001
+
+    tracker.on_end_of_round
+    assert_equal "¡DESFASE 1T!", ProtocoloCero::Telemetry.hud_state(tracker)[:status_text]
+
+    # 6) TELEMETRY_SWITCH habilita modo detallado aunque se retire :VISORANALOGICO
+    $bag.remove(:VISORANALOGICO)
+    assert_equal :minimal, ProtocoloCero::Telemetry.hud_state(tracker)[:mode]
+    $game_switches[ProtocoloCero::TELEMETRY_SWITCH] = true
+    assert_equal :full, ProtocoloCero::Telemetry.hud_state(tracker)[:mode]
+  end
+
+  def test_cyberpunk_hud_bitmap_rendering_and_scene_lifecycle_dispose
+    $bag.add(:VISORANALOGICO)
+    battle = run_oracle_battle(
+      player: [mon(:PIKACHU, level: 30, moves: [:TACKLE])],
+      foe:    [mon(:SNORLAX, level: 60, moves: [:SPLASH])],
+      trainer_type: :OPERADOR_ORACULO,
+      moves:  { 0 => [:TACKLE] }, rounds: 1, seed: 42
+    )
+    tracker = battle.oracle_tracker
+    tracker.modify_state(entropy_delta: 40, show_message: false) # CONF=80%, ENT=40%
+
+    # Verificación directa del dibujado en Bitmap (fondo, barras CONF/ENT, marcas 25%/60% y textos)
+    spy_bmp = RecordingBitmap.new(
+      ProtocoloCero::SceneTelemetryHooks::HUD_WIDTH,
+      ProtocoloCero::SceneTelemetryHooks::HUD_HEIGHT
+    )
+    full_state = ProtocoloCero::Telemetry.hud_state(tracker, detailed: true)
+    assert ProtocoloCero::Telemetry.render_hud_bitmap(spy_bmp, full_state)
+
+    assert_includes spy_bmp.texts, "ORÁCULO"
+    assert_includes spy_bmp.texts, "CONF"
+    assert_includes spy_bmp.texts, "ENT"
+    assert_includes spy_bmp.texts, "80%"
+    assert_includes spy_bmp.texts, "40%"
+
+    # Comprobar marca de umbral 25% (x = 44 + 30 = 74) y 60% (x = 44 + 72 = 116) sobre CONF
+    tick_xs = spy_bmp.rects.select { |r| r[2] == 1 && r[3] == ProtocoloCero::Telemetry::BAR_OUTER_H + 2 }.map(&:first)
+    assert_includes tick_xs, 74,  "falta la marca visual del umbral 25% en la barra CONF"
+    assert_includes tick_xs, 116, "falta la marca visual del umbral 60% en la barra CONF"
+
+    # En modo minimalista (sin Visor) solo debe dibujar [ORÁCULO ACTIVO] sin números
+    min_state = ProtocoloCero::Telemetry.hud_state(tracker, detailed: false)
+    assert ProtocoloCero::Telemetry.render_hud_bitmap(spy_bmp, min_state)
+    assert_includes spy_bmp.texts, "[ORÁCULO ACTIVO]"
+    refute spy_bmp.texts.any? { |t| t.include?("%") }, "el modo minimalista no debe dibujar porcentajes"
+
+    # Verificación del ciclo de vida completo en escena visual (512x384, z=200, sin fugas al dispose)
+    visual_scene = VisualHudSceneHarness.new(battle)
+    battle.instance_variable_set(:@scene, visual_scene)
+    visual_scene.pbInitSprites
+
+    hud_sprite = visual_scene.sprites[ProtocoloCero::SceneTelemetryHooks::HUD_SPRITE_KEY]
+    refute_nil hud_sprite, "pbInitSprites debe crear el sprite del HUD en combates ORÁCULO"
+    assert hud_sprite.visible
+    assert_equal 200, hud_sprite.z
+    assert_equal 210, hud_sprite.hud_bitmap.width
+    assert_equal 44,  hud_sprite.hud_bitmap.height
+    # Esquina superior derecha (x=296, y=4..48): no solapa databox enemigo (x<=244, y>=36) ni menú inferior (y>=288)
+    assert_operator hud_sprite.x, :>, 244
+    assert_operator hud_sprite.y + hud_sprite.hud_bitmap.height, :<, 288
+
+    initial_renders = hud_sprite.render_count
+    tracker.modify_state(confidence_delta: -30, entropy_delta: 20, show_message: false) # pasa a INESTABLE
+    assert_operator hud_sprite.render_count, :>, initial_renders
+    assert_equal "INESTABLE", hud_sprite.last_state[:status_text]
+
+    tracker.trigger_desync!(show_message: false) # entra en DESFASE
+    assert_equal "¡DESFASE 2T!", hud_sprite.last_state[:status_text]
+
+    tracker.on_end_of_round
+    tracker.on_end_of_round # sale de DESFASE (recupera a 55% -> INESTABLE)
+    assert_equal "INESTABLE", hud_sprite.last_state[:status_text]
+
+    hud_bmp_ref = hud_sprite.hud_bitmap
+    visual_scene.pbEndBattle(Battle::Outcome::WIN)
+    assert hud_sprite.disposed?, "pbEndBattle debe hacer dispose del sprite del HUD"
+    assert hud_bmp_ref.disposed?, "pbEndBattle debe hacer dispose del Bitmap del HUD sin fugas"
+    assert_nil visual_scene.sprites[ProtocoloCero::SceneTelemetryHooks::HUD_SPRITE_KEY]
+  end
+
+  def test_full_oracle_battle_in_debug_scene_no_visuals_with_hud_active
+    $bag.add(:VISORANALOGICO)
+    battle = run_oracle_battle(
+      player: [mon(:MEWTWO, level: 85, moves: [:INTERFERENCIA, :CORTACIRCUITO, :JUGADACIEGA])],
+      foe:    [
+        mon(:SNORLAX, level: 40, moves: [:SPLASH]),
+        mon(:MAGNEMITE, level: 20, moves: [:SPLASH])
+      ],
+      trainer_type: :ANALISTA_SYNAPSE,
+      moves:  { 0 => [:INTERFERENCIA, :INTERFERENCIA, :INTERFERENCIA, :JUGADACIEGA, :CORTACIRCUITO] },
+      rounds: nil, seed: 101
+    )
+
+    assert_equal Battle::Outcome::WIN, battle.decision
+    assert_operator battle.oracle_tracker.desync_count, :>=, 1
+  end
+
+  def test_protocolo_cero_assets_exist_with_valid_png_headers
+    graphics_dir = File.join(TestGame::GAME_DIR, "Graphics")
+    trainer_ids = %w[
+      ANALISTA_SYNAPSE OPERADOR_ORACULO AUDITOR_CIRCUITO CORREDOR_DATOS
+      LIDER_ORACULO DIRECTOR_SYNAPSE RIVAL_ORACULO
+      CORREDOR_ANALOGICO HACKER_SUBSUELO VETERANO_LIGA
+    ]
+    item_ids = %w[
+      VISORANALOGICO INHIBIDORSENAL CHIPRUIDO
+      BATERIAESTATICA PASEANALOGICO LICENCIAPROVISIONAL
+    ]
+
+    expected_assets = []
+    item_ids.each do |id|
+      expected_assets << [File.join(graphics_dir, "Items", "#{id}.png"), 48, 48]
+    end
+    expected_assets << [File.join(graphics_dir, "Windowskins", "speech protocolo_cero.png"), 96, 48]
+    expected_assets << [File.join(graphics_dir, "Windowskins", "choice protocolo_cero.png"), 48, 48]
+    trainer_ids.each do |id|
+      expected_assets << [File.join(graphics_dir, "Trainers", "#{id}.png"), 128, 128]
+      expected_assets << [File.join(graphics_dir, "Characters", "trainer_#{id}.png"), 128, 192]
+    end
+
+    assert_equal 28, expected_assets.length
+    expected_assets.each do |path, exp_w, exp_h|
+      rel = path.sub("#{TestGame::GAME_DIR}/", "")
+      assert File.exist?(path), "falta el asset PNG requerido: #{rel}"
+      width, height = read_png_dimensions(path)
+      assert_equal [exp_w, exp_h], [width, height],
+                   "dimensiones PNG incorrectas en #{rel}: esperado #{exp_w}x#{exp_h}, obtenido #{width}x#{height}"
+    end
+  end
+
   private
+
+  # Lee y valida la firma PNG de 8 bytes y el chunk IHDR sin depender de gems externas.
+  def read_png_dimensions(path)
+    header = File.unguarded_open(path, "rb") { |f| f.read(24) }
+    assert(!header.nil? && header.bytesize == 24, "cabecera PNG truncada en #{path}")
+    png_sig = "\x89PNG\r\n\x1a\n".b
+    assert_equal png_sig, header.byteslice(0, 8), "firma PNG inválida en #{path}"
+    ihdr_len = header.byteslice(8, 4).unpack1("N")
+    assert_equal 13, ihdr_len, "longitud IHDR inesperada en #{path}"
+    assert_equal "IHDR", header.byteslice(12, 4), "primer chunk no es IHDR en #{path}"
+    header.byteslice(16, 8).unpack("N2")
+  end
 
   def run_oracle_battle(player:, foe:, trainer_type: :ANALISTA_SYNAPSE, moves: {},
                         rounds: 1, seed: nil, before_start: nil)
