@@ -36,10 +36,11 @@ cd pokemon-protocolo-cero
 - `LA BASE DE SKY/` -> **Carpeta real del motor y del juego** (contiene `Game.exe`, `Game_Linux`, `mkxp.json`, `Game.ini`, `La Base de Sky.makerstudio`, `mkxpz-android.apk`, `PBS/`, `Plugins/ProtocoloCero/`, `Data/`, `Graphics/`, `Audio/`).
 - `docs/` -> **Biblia y planos del proyecto**:
   - `docs/design/` -> GDD, Lore de Neo-Vértex, Facciones/Personajes, Guion del Acto 1 y Balanceo.
-  - `docs/world/MAP_BLUEPRINTS_ACT1.md` -> Planos ASCII con coordenadas, switches y warps de los 6 mapas del Acto 1.
+  - `docs/world/MAP_BLUEPRINTS_ACT1.md` -> Planos ASCII con coordenadas, switches y warps de los 6 mapas base del Acto 1.
+  - `docs/world/NEO_VERTEX_REGION_ATLAS.md` -> Atlas completo de Neo-Vértex (`30×20` en `mapNeoVertex.png`), transición entre actos y planos detallados de Acto II y III (`[088]`–`[098]`).
   - `docs/agent-workflow/AGENT_WORKFLOW_SKILLS.md` -> Metodología multi-agente para seguir desarrollando con IA sin romper el motor.
-- `tests/` -> Suite de pruebas automatizadas **headless** (combates, IA ORÁCULO, integridad de PBS, aridad de métodos Ruby y empaquetador Android).
-- `tools/` -> Scripts de producción (`crear_release.rb`, `android_apk.rb`, `make_macos.rb`, `ogg2opus.rb`, `debug_keys.rb`).
+- `tests/` -> Suite de pruebas automatizadas **headless** (combates, IA ORÁCULO, integridad de PBS, mapas del Acto 1, aridad de métodos Ruby y empaquetador Android).
+- `tools/` -> Scripts de producción (`build_act1_maps.rb`, `crear_release.rb`, `android_apk.rb`, `make_macos.rb`, `ogg2opus.rb`, `debug_keys.rb`).
 - `wiki/` -> Generador visual de wiki web estática para jugadores (`ruby wiki/generate.rb`).
 
 ---
@@ -98,7 +99,49 @@ Antes de crear tu primera partida guardada definitiva o tu primera APK, personal
    ```text
    pokemon-protocolo-cero/LA BASE DE SKY/La Base de Sky.makerstudio
    ```
-3. Abre en una segunda pantalla (o en VS Code) [`docs/world/MAP_BLUEPRINTS_ACT1.md`](world/MAP_BLUEPRINTS_ACT1.md) y sigue el checklist de la Sección 5 para levantar los mapas **`[080]` a `[085]`**.
+3. Abre en una segunda pantalla (o en VS Code) [`docs/world/MAP_BLUEPRINTS_ACT1.md`](world/MAP_BLUEPRINTS_ACT1.md) y [`docs/world/NEO_VERTEX_REGION_ATLAS.md`](world/NEO_VERTEX_REGION_ATLAS.md) para consultar la geometría y el plan completo de la región.
+
+### 4.5 Mapas del Acto I ya preconstruidos (`Map080`–`Map087`) y Mapa Regional (`mapNeoVertex.png`)
+
+Al abrir `LA BASE DE SKY/La Base de Sky.makerstudio` el **3 de enero** en Madrid **no empiezas con un lienzo vacío**: los **8 mapas completos del Acto I (`Map080.rxdata`–`Map087.rxdata`)** y el mapa regional **`mapNeoVertex.png`** ya vienen generados e inscritos en `Data/MapInfos.rxdata` (conservando intactos los mapas base `1..75` de referencia).
+
+- **Qué incluyen ya de serie:** suelos transitables, muros con colisión sólida, zonas de hierba/cueva para encuentros salvajes, **warps bidireccionales** entre todos los distritos, NPCs clave (Sora Kuroda, Tía Rosario, Zeta, Don Rufino, Orduña, Berta, Don Cosme, El Chispas, Nico, Tomás), entrenadores de historia/Copa/Nodo-7, las **3 cápsulas de iniciales** (`Houndour`, `Timburr`, `Zorua`), las **5 misiones secundarias** (`ProtocoloCero::QuestLog`) y los selectores de dificultad en la terminal del taller.
+- **Tu trabajo en Maker Studio:** abrir cada mapa y **embellecerlo visualmente** en Capas 4+ con los tilesets cyberpunk de [`CYBERPUNK_ASSETS_CATALOG.md`](world/CYBERPUNK_ASSETS_CATALOG.md) (neones, charcos, tuberías, cables, hologramas y tonos de pantalla) sin tener que cablear eventos básicos desde cero.
+
+| Map ID | Mapa preconstruido | Tileset base en `La Base de Sky` | Contenido funcional ya montado |
+| :---: | :--- | :--- | :--- |
+| **`[080]`** | **Barrio Remache** | `TS 1 Outside` | Hub del Subsuelo, Tía Rosario (curación), Dron Censo (`D1`), Zeta, SQ-1, SQ-3, warps a `[081]`, `[082]` y `[084]`. |
+| **`[081]`** | **Taller de Sora Kuroda** | `TS 11 Factory` | Sora (`VETERANO_LIGA,Sora` 0 y 1), cápsulas de iniciales, `:VISORANALOGICO`, terminal de dificultad/diario. |
+| **`[082]`** | **Callejón del Silicio** | `TS 21 Underground Path` | 1er choque con Kael (`RIVAL_ORACULO,Kael,0`), Don Cosme (SQ-2), Brais, `:CHIPRUIDO`, warps a `[080]`, `[083]` y `[086]`. |
+| **`[083]`** | **Arena Clandestina «El Relé»** | `TS 14 Gyms` | Copa Cortocircuito (Don Rufino, Tuerca, Lena, Bruno con `SW 232` y `D2`), Nico (SQ-4), Inspector Orduña (`:LICENCIAPROVISIONAL`). |
+| **`[084]`** | **Distrito Medio (Plaza SYNAPSE)** | `TS 1 Outside` | Entrenadores SYNAPSE (`Iker`, `Clara`, `Kael,1`, `Marco`), Tomás (SQ-5), enlace `[080]` ↔ `[085]`. |
+| **`[085]`** | **Estadio Nodo-7** | `TS 20 Trainer Tower` | **Nadia Voss** (`LIDER_ORACULO,Nadia`), 1ª Insignia, Decisión `D3` y cierre holográfico de Elena Moreau. |
+| **`[086]`** | **Línea 0 (Metro Abandonado)** | `TS 21 Underground Path` | Encuentros `Cave` (`TRUBBISH_2`, `NOIBAT_1`), Hacker `Vera`, vagón sellado SQ-3 (`:CABLEENLACE` + `:BATERIAESTATICA`). |
+| **`[087]`** | **Canales de Refrigeración** | `TS 21 Underground Path` / `Caves` | Encuentros `Cave` (`BRONZOR_1`), Corredora `Kira`, punto Descarte (`SW 234`), `:INHIBIDORSENAL`. |
+
+- **Mapa regional (`Town Map` — Región `[2]`):** el archivo `LA BASE DE SKY/Graphics/UI/Town Map/mapNeoVertex.png` (`480 × 320 px`, rejilla `30 × 20`) ya está en su carpeta y conectado mediante `PBS/town_map_protocolo_cero.txt` y `PBS/map_metadata_protocolo_cero.txt` (`MapPosition = 2,x,y`), incluyendo puntos de Vuelo (`Fly`) y la proyección completa de Actos II–III (`[088]`–`[098]`, ver [`NEO_VERTEX_REGION_ATLAS.md`](world/NEO_VERTEX_REGION_ATLAS.md)).
+
+#### Cómo teletransportarte directo a Barrio Remache (`[080]`) en tus pruebas
+1. **Desde el menú Debug en partida (`F9`) *(sin tocar archivos)*:**
+   - Arranca el juego en modo debug (`./Game_Linux debug` o `.\Game.exe debug`).
+   - En cualquier partida cargada o nueva, pulsa **`F9`** → **`Opciones de campo...`** → **`Saltar a mapa`** y selecciona **`080: Barrio Remache`** (o **`081: Taller de Sora`**) para aparecer directamente en el Acto I.
+2. **Arrancando siempre en Barrio Remache al pulsar *Nueva Partida* (`PBS/metadata.txt`):**
+   - Abre `LA BASE DE SKY/PBS/metadata.txt` (sección `[0]`) y cambia temporalmente la línea `Home`:
+     ```ini
+     # Antes (mapa base de inicio de La Base de Sky):
+     # Home = 3,7,5,8
+     # Para aparecer directamente en Barrio Remache [080] (ajusta X,Y a una casilla libre):
+     Home = 80,18,16,2
+     ```
+   - Pulsa **`F6`** dentro del juego en debug (o arranca manteniendo **`Ctrl`**) para recompilar `PBS/metadata.txt`. *(Recuerda restaurar el `Home` definitivo cuando conectes la escena del Prólogo `P-01`/`P-02`.)*
+
+#### Cómo regenerar `Map080`–`Map087` desde cero (opcional)
+Si necesitas reconstruir la estructura limpia de los 8 mapas o resetear alguno a su plantilla base, ejecuta desde la raíz del repositorio:
+```bash
+ruby tools/build_act1_maps.rb
+ruby tests/run.rb -n TestAct1Maps -v
+```
+> **Precaución antes de regenerar:** `tools/build_act1_maps.rb` sobrescribe `Data/Map080.rxdata`–`Data/Map087.rxdata` y actualiza sus entradas en `Data/MapInfos.rxdata` (respetando los mapas `1..75`). Si ya has pintado decoración manual en Capas 4+ dentro de Maker Studio, **haz `git commit` o copia de seguridad** de `LA BASE DE SKY/Data/` antes de relanzar el generador.
 
 ### Reglas de oro con Maker Studio en La Base de Sky
 - **Capas 4+ (`Plugins/MakerStudio`)**: Cuando usas capas superiores a la 3 en Maker Studio (ideales para neones cyberpunk, hologramas, cables y barandillas), Maker Studio genera datos que el plugin `LA BASE DE SKY/Plugins/MakerStudio` renderiza en partida. **`tools/crear_release.rb` ya conserva `Plugins/MakerStudio` automáticamente**; no borres esa carpeta cuando empaquetes una build.

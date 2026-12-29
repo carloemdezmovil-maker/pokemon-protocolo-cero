@@ -1,0 +1,76 @@
+#===============================================================================
+# Pokémon: Protocolo Cero — Metadatos de Mapas del Acto I (Región [2] Neo-Vértex)
+# Base: Pokémon Essentials v21.1 / La Base de Sky v1.3.2
+# Alineado 100% con docs/world/NEO_VERTEX_REGION_ATLAS.md y town_map_protocolo_cero.txt
+#===============================================================================
+#-------------------------------
+[080]   # Barrio Remache
+Name = Barrio Remache
+Outdoor = true
+ShowArea = true
+Bicycle = true
+HealingSpot = 80,18,14
+Weather = Rain,40
+MapPosition = 2,5,13
+BattleBack = city
+Environment = None
+#-------------------------------
+[081]   # Taller de Sora
+Name = Taller de Sora
+ShowArea = true
+HealingSpot = 80,18,14
+MapPosition = 2,4,13
+BattleBack = indoor1
+Environment = None
+#-------------------------------
+[082]   # Callejón del Silicio
+Name = Callejón del Silicio
+ShowArea = true
+Bicycle = true
+MapPosition = 2,6,14
+BattleBack = cave3
+Environment = Cave
+#-------------------------------
+[083]   # Arena «El Relé»
+Name = Arena «El Relé»
+ShowArea = true
+HealingSpot = 83,12,16
+MapPosition = 2,5,16
+BattleBack = indoor1
+Environment = None
+Flags = DisableBoxLink
+#-------------------------------
+[084]   # Distrito Medio
+Name = Distrito Medio
+Outdoor = true
+ShowArea = true
+Bicycle = true
+HealingSpot = 84,17,17
+MapPosition = 2,12,10
+BattleBack = city
+Environment = None
+#-------------------------------
+[085]   # Estadio Nodo-7
+Name = Estadio Nodo-7
+ShowArea = true
+MapPosition = 2,13,10
+BattleBack = elite1
+Environment = None
+Flags = DisableBoxLink,Magnetic
+#-------------------------------
+[086]   # Línea 0
+Name = Línea 0
+ShowArea = true
+Bicycle = true
+MapPosition = 2,8,15
+BattleBack = cave3
+Environment = Cave
+#-------------------------------
+[087]   # Canales de Refrigeración
+Name = Canales de Refrigeración
+ShowArea = true
+Bicycle = true
+MapPosition = 2,10,15
+BattleBack = cave1
+Environment = Cave
+Flags = Magnetic

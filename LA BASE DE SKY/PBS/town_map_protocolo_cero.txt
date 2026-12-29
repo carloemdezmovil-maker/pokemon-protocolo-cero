@@ -1,0 +1,29 @@
+#===============================================================================
+# Pokémon: Protocolo Cero — Mapa Regional de Neo-Vértex (Región [2])
+# Rejilla: 30×20 (x: 0..29, y: 0..19 sobre mapNeoVertex.png 480×320)
+# Alineado 100% con docs/world/NEO_VERTEX_REGION_ATLAS.md
+#===============================================================================
+#-------------------------------
+[2]
+Name = Neo-Vértex
+Filename = mapNeoVertex.png
+# --- Acto I (Mapas jugables [080]–[087] con puntos de Vuelo verificados) ---
+Point = 5,13,Barrio Remache,Puesto de Rosario,80,18,14
+Point = 4,13,Taller de Sora,Analógica Cero,81,10,11
+Point = 6,14,Callejón del Silicio,Mercado Negro de Hardware,82,16,11
+Point = 5,16,Arena «El Relé»,Copa Cortocircuito,83,12,16
+Point = 8,15,Línea 0,Metro Abandonado,86,17,11
+Point = 10,15,Canales de Refrigeración,Drenajes bajo Nodo-7,87,14,11
+Point = 12,10,Distrito Medio,Plaza Financiera SYNAPSE,84,17,17
+Point = 13,10,Estadio Nodo-7,1er Circuito — Nadia Voss,85,12,20
+# --- Acto II y Acto III (Puntos de interés regionales de Neo-Vértex) ---
+Point = 4,10,Fundición Cinder,2º Circuito — Mateo Cinder
+Point = 9,6,Servidores Glaciares,3er Circuito — Ilse Havel
+Point = 14,8,Tribunal del Circuito,4º Circuito — Dante Okoro
+Point = 16,11,Teatro Holográfico,5º Circuito — Yui Amano
+Point = 18,13,Mercado Gris,6º Circuito — Viktor Strand
+Point = 19,4,Invernadero Génesis,7º Circuito — Camila Reyes-Ortega
+Point = 21,2,Torre Cénit,8º Circuito — Idris Kane
+Point = 24,2,Laboratorios Synapse,Torre Zafiro · Sala del Espejo
+Point = 25,7,Estadio Cero,Coliseo Principal · Semifinal
+Point = 26,7,El Núcleo,Elena Moreau · Final de Circuito
