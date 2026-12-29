@@ -8,7 +8,7 @@
 # - IDs alineados con docs/world/MAP_BLUEPRINTS_ACT1.md y ENCOUNTERS_ACT1_SPEC.md.
 #===============================================================================
 #-------------------------------
-[080] # Distrito Bajo — Callejones de Remache
+[100] # Distrito Bajo — Callejones de Remache
 Land,21
     25,RATTATA,5,8
     20,ZIGZAGOON,5,8
@@ -28,7 +28,7 @@ LandNight,21
     5,ZIGZAGOON,6,8
     5,GRIMER,7,9
 #-------------------------------
-[082] # Callejón del Silicio — Conductos Térmicos
+[104] # Callejón del Silicio — Conductos Térmicos
 Cave,6
     20,MAGNEMITE,7,10
     20,VOLTORB,7,10
@@ -56,7 +56,7 @@ LandNight,18
     15,MAGNEMITE,14,16
     5,PORYGON,14,16
 #-------------------------------
-[086] # Línea 0 — Metro Abandonado
+[110] # Línea 0 — Metro Abandonado
 Cave,8
     25,ZUBAT,7,10
     20,RATTATA,7,10
@@ -73,7 +73,7 @@ CaveNight,8
     5,NOIBAT_1,9,11
     5,ROTOM,10,11
 #-------------------------------
-[087] # Canales de Refrigeración (Bajo Nodo-7)
+[126] # Canales de Refrigeración (Bajo Nodo-7)
 Cave,6
     25,SLOWPOKE,14,17
     25,SWINUB,14,17

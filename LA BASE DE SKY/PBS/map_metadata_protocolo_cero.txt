@@ -1,76 +1,254 @@
-#===============================================================================
-# Pokémon: Protocolo Cero — Metadatos de Mapas del Acto I (Región [2] Neo-Vértex)
-# Base: Pokémon Essentials v21.1 / La Base de Sky v1.3.2
-# Alineado 100% con docs/world/NEO_VERTEX_REGION_ATLAS.md y town_map_protocolo_cero.txt
-#===============================================================================
-#-------------------------------
-[080]   # Barrio Remache
-Name = Barrio Remache
+#==========================================================================
+# Pokémon: Protocolo Cero — Paldea 2089 Map Metadata (Map100..Map128)
+#==========================================================================
+[100]
+# Cabo Remache
+Name = Cabo Remache
 Outdoor = true
 ShowArea = true
 Bicycle = true
-HealingSpot = 80,18,14
-Weather = Rain,40
-MapPosition = 2,5,13
-BattleBack = city
-Environment = None
-#-------------------------------
-[081]   # Taller de Sora
-Name = Taller de Sora
-ShowArea = true
-HealingSpot = 80,18,14
-MapPosition = 2,4,13
-BattleBack = indoor1
-Environment = None
-#-------------------------------
-[082]   # Callejón del Silicio
-Name = Callejón del Silicio
-ShowArea = true
-Bicycle = true
-MapPosition = 2,6,14
-BattleBack = cave3
-Environment = Cave
-#-------------------------------
-[083]   # Arena «El Relé»
-Name = Arena «El Relé»
-ShowArea = true
-HealingSpot = 83,12,16
-MapPosition = 2,5,16
-BattleBack = indoor1
-Environment = None
-Flags = DisableBoxLink
-#-------------------------------
-[084]   # Distrito Medio
-Name = Distrito Medio
+MapPosition = 1,11,13
+HealingSpot = 100,23,21
+SnapEdges = true
+
+[101]
+# Casa de Ari
+Name = Casa de Ari
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,11,13
+
+[102]
+# Taller Analógico de Sora
+Name = Taller Analógico de Sora
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,11,13
+
+[103]
+# Terminal Portuaria
+Name = Terminal Portuaria
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,11,13
+
+[104]
+# Ruta 1 — Autovía Solar
+Name = Ruta 1 — Autovía Solar
 Outdoor = true
 ShowArea = true
 Bicycle = true
-HealingSpot = 84,17,17
-MapPosition = 2,12,10
-BattleBack = city
-Environment = None
-#-------------------------------
-[085]   # Estadio Nodo-7
-Name = Estadio Nodo-7
-ShowArea = true
-MapPosition = 2,13,10
-BattleBack = elite1
-Environment = None
-Flags = DisableBoxLink,Magnetic
-#-------------------------------
-[086]   # Línea 0
-Name = Línea 0
+MapPosition = 1,12,11
+SnapEdges = true
+
+[105]
+# Neo-Mesagosa
+Name = Neo-Mesagosa
+Outdoor = true
 ShowArea = true
 Bicycle = true
-MapPosition = 2,8,15
-BattleBack = cave3
-Environment = Cave
-#-------------------------------
-[087]   # Canales de Refrigeración
-Name = Canales de Refrigeración
+MapPosition = 1,12,9
+HealingSpot = 105,31,34
+SnapEdges = true
+
+[106]
+# Clínica SYNAPSE
+Name = Clínica SYNAPSE
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,12,9
+
+[107]
+# Torre SYNAPSE — Vestíbulo
+Name = Torre SYNAPSE — Vestíbulo
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,12,9
+
+[108]
+# Estadio Oficial Neo-Mesagosa
+Name = Estadio Oficial Neo-Mesagosa
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,12,9
+
+[109]
+# Mercado Negro Subterráneo
+Name = Mercado Negro Subterráneo
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,12,9
+
+[110]
+# Ruta 2 — Cañón de Cobre
+Name = Ruta 2 — Cañón de Cobre
+Outdoor = true
 ShowArea = true
 Bicycle = true
-MapPosition = 2,10,15
-BattleBack = cave1
-Environment = Cave
-Flags = Magnetic
+MapPosition = 1,8,9
+SnapEdges = true
+
+[111]
+# Fundición Cinder
+Name = Fundición Cinder
+Outdoor = true
+ShowArea = true
+Bicycle = true
+MapPosition = 1,5,8
+HealingSpot = 111,25,22
+SnapEdges = true
+
+[112]
+# Estadio de la Forja
+Name = Estadio de la Forja
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,5,8
+
+[113]
+# Clínica Industrial Cinder
+Name = Clínica Industrial Cinder
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,5,8
+
+[114]
+# Ruta 3 — Viaducto del Levante
+Name = Ruta 3 — Viaducto del Levante
+Outdoor = true
+ShowArea = true
+Bicycle = true
+MapPosition = 1,16,9
+SnapEdges = true
+
+[115]
+# Leudal Neón
+Name = Leudal Neón
+Outdoor = true
+ShowArea = true
+Bicycle = true
+MapPosition = 1,19,8
+HealingSpot = 115,27,22
+SnapEdges = true
+
+[116]
+# Estudio Holográfico Leudal
+Name = Estudio Holográfico Leudal
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,19,8
+
+[117]
+# Cyber-Café & Salón Recreativo
+Name = Cyber-Café & Salón Recreativo
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,19,8
+
+[118]
+# Clínica Costera Leudal
+Name = Clínica Costera Leudal
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,19,8
+
+[119]
+# Ruta 4 — Sierra del Silicio
+Name = Ruta 4 — Sierra del Silicio
+Outdoor = true
+ShowArea = true
+Bicycle = true
+MapPosition = 1,15,5
+SnapEdges = true
+
+[120]
+# Pico Crio (Servidores Glaciares)
+Name = Pico Crio (Servidores Glaciares)
+Outdoor = true
+ShowArea = true
+Bicycle = true
+MapPosition = 1,16,3
+HealingSpot = 120,24,22
+SnapEdges = true
+
+[121]
+# Cámara Criogénica
+Name = Cámara Criogénica
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,16,3
+
+[122]
+# Refugio Analógico del Norte
+Name = Refugio Analógico del Norte
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,16,3
+
+[123]
+# Ruta 5 — Senda Desconectada
+Name = Ruta 5 — Senda Desconectada
+Outdoor = true
+ShowArea = true
+Bicycle = true
+MapPosition = 1,8,11
+SnapEdges = true
+
+[124]
+# Enclave Raíz
+Name = Enclave Raíz
+Outdoor = true
+ShowArea = true
+Bicycle = true
+MapPosition = 1,5,12
+HealingSpot = 124,23,20
+SnapEdges = true
+
+[125]
+# Invernadero Consejo Analógico
+Name = Invernadero Consejo Analógico
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,5,12
+
+[126]
+# Acceso al Cráter Cero
+Name = Acceso al Cráter Cero
+Outdoor = true
+ShowArea = true
+Bicycle = false
+MapPosition = 1,12,7
+SnapEdges = true
+
+[127]
+# Cráter Cero — Núcleo ORÁCULO
+Name = Cráter Cero — Núcleo ORÁCULO
+Outdoor = true
+ShowArea = true
+Bicycle = false
+MapPosition = 1,12,6
+HealingSpot = 127,26,34
+SnapEdges = true
+
+[128]
+# Estadio Cero (Arena Final)
+Name = Estadio Cero (Arena Final)
+Outdoor = false
+ShowArea = false
+Bicycle = false
+MapPosition = 1,12,6

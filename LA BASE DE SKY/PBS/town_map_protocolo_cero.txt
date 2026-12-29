@@ -1,29 +1,19 @@
-#===============================================================================
-# Pokémon: Protocolo Cero — Mapa Regional de Neo-Vértex (Región [2])
-# Rejilla: 30×20 (x: 0..29, y: 0..19 sobre mapNeoVertex.png 480×320)
-# Alineado 100% con docs/world/NEO_VERTEX_REGION_ATLAS.md
-#===============================================================================
-#-------------------------------
-[2]
-Name = Neo-Vértex
-Filename = mapNeoVertex.png
-# --- Acto I (Mapas jugables [080]–[087] con puntos de Vuelo verificados) ---
-Point = 5,13,Barrio Remache,Puesto de Rosario,80,18,14
-Point = 4,13,Taller de Sora,Analógica Cero,81,10,11
-Point = 6,14,Callejón del Silicio,Mercado Negro de Hardware,82,16,11
-Point = 5,16,Arena «El Relé»,Copa Cortocircuito,83,12,16
-Point = 8,15,Línea 0,Metro Abandonado,86,17,11
-Point = 10,15,Canales de Refrigeración,Drenajes bajo Nodo-7,87,14,11
-Point = 12,10,Distrito Medio,Plaza Financiera SYNAPSE,84,17,17
-Point = 13,10,Estadio Nodo-7,1er Circuito — Nadia Voss,85,12,20
-# --- Acto II y Acto III (Puntos de interés regionales de Neo-Vértex) ---
-Point = 4,10,Fundición Cinder,2º Circuito — Mateo Cinder
-Point = 9,6,Servidores Glaciares,3er Circuito — Ilse Havel
-Point = 14,8,Tribunal del Circuito,4º Circuito — Dante Okoro
-Point = 16,11,Teatro Holográfico,5º Circuito — Yui Amano
-Point = 18,13,Mercado Gris,6º Circuito — Viktor Strand
-Point = 19,4,Invernadero Génesis,7º Circuito — Camila Reyes-Ortega
-Point = 21,2,Torre Cénit,8º Circuito — Idris Kane
-Point = 24,2,Laboratorios Synapse,Torre Zafiro · Sala del Espejo
-Point = 25,7,Estadio Cero,Coliseo Principal · Semifinal
-Point = 26,7,El Núcleo,Elena Moreau · Final de Circuito
+#==========================================================================
+# Pokémon: Protocolo Cero — Mapa Regional de Paldea 2089
+#==========================================================================
+[1]
+Name = Paldea 2089
+Filename = mapPaldea2089.png
+Point = 11,13,Cabo Remache,Puerto Clandestino y Taller de Sora,100,23,21,
+Point = 12,11,Ruta 1 — Autovía Solar,Autopista solar caída hacia la capital,,,
+Point = 12,9,Neo-Mesagosa,Capital Corporativa SYNAPSE y Academia ORÁCULO,105,31,34,
+Point = 8,9,Ruta 2 — Cañón de Cobre,Desfiladero minero y tuberías geotérmicas,,,
+Point = 5,8,Fundición Cinder,Megafactoría Geotérmica y Estadio de la Forja,111,25,22,
+Point = 16,9,Ruta 3 — Viaducto del Levante,Puentes neón sobre canales costeros,,,
+Point = 19,8,Leudal Neón,Metrópoli Costera de Canales y Streamers IA,115,27,22,
+Point = 15,5,Ruta 4 — Sierra del Silicio,Ascenso alpino de torres de enlace,,,
+Point = 16,3,Pico Crio,Servidores Glaciares y Cámara Criogénica,120,24,22,
+Point = 8,11,Ruta 5 — Senda Desconectada,Bosque bioluminiscente fuera de la red,,,
+Point = 5,12,Enclave Raíz,Bio-Domo Analógico Sin Red,124,23,20,
+Point = 12,7,Acceso al Cráter Cero,Borde del Abismo Cuántico,,,
+Point = 12,6,Cráter Cero — Núcleo ORÁCULO,Abismo Cuántico y Estadio Cero,127,26,34,
