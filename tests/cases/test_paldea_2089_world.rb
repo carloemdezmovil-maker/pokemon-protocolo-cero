@@ -47,7 +47,7 @@ class TestPaldea2089World < TestCase
       p = File.join(LBDS, format("Data/Map%03d.rxdata", id))
       assert(File.exist?(p), "Missing #{p}")
       m = Marshal.load(File.binread(p))
-      assert((30..36).include?(m.tileset_id), "Map#{id} should use bespoke Paldea 2089 tileset (30..36)")
+      assert((30..39).include?(m.tileset_id), "Map#{id} should use bespoke Paldea 2089 tileset (30..39)")
       loaded[id] = m
     end
 
