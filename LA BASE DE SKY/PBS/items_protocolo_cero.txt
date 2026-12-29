@@ -50,4 +50,14 @@ Pocket = 8
 Price = 0
 Flags = KeyItem,Unlosable
 Consumable = false
-Description = Licencia de entrenador expedida por la Comisionada Orduña. Autoriza combates oficiales mientras dure la evaluación.
+Description = Licencia de entrenador expedida por el Inspector Ismael Orduña. Autoriza combates oficiales mientras dure la evaluación.
+#-------------------------------
+[CABLEENLACE]
+Name = Cable Enlace
+NamePlural = Cables Enlace
+Pocket = 1
+Price = 3000
+FieldUse = OnPokemon
+Flags = EvolutionStone,Fling_30
+Description = Cable de transferencia analógica reforzado. Permite completar evoluciones por enlace sin conectarse a los servidores de SYNAPSE.
+

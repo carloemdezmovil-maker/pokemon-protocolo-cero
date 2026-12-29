@@ -9,17 +9,72 @@ Pokemon = PORYGON,8
     Ability = ANALYTIC
     Nature = TIMID
     IV = 15,15,15,15,15,15
-Pokemon = MAGNEMITE,9
-    Moves = THUNDERSHOCK,TACKLE,SUPERSONIC,THUNDERWAVE
-    Ability = STURDY
+Pokemon = RIOLU,9
+    Moves = QUICKATTACK,ENDURE,FEINT,METALCLAW
+    Ability = INNERFOCUS
     Item = ORANBERRY
-    Nature = MODEST
+    Nature = JOLLY
     IV = 15,15,15,15,15,15
 #-------------------------------
-[CORREDOR_ANALOGICO,Dante]
+[VETERANO_LIGA,Sora]
+LoseText = Buen inicio. Cuando la Entropía rompe el guion, hasta un combate sencillo cambia de cara.
+Pokemon = SENTRET,6
+    Name = Chispa
+    Moves = SCRATCH,GROWL,QUICKATTACK
+    Ability = RUNAWAY
+    Nature = JOLLY
+    IV = 10,10,10,10,10,10
+#-------------------------------
+[CORREDOR_ANALOGICO,Tuerca]
+LoseText = Ya me lo temía. Aun así, ¡vaya combate sin visor! Habla bien de mí por Remache.
+Pokemon = RATTATA,10
+    Moves = TACKLE,QUICKATTACK,BITE,TAILWHIP
+    Ability = GUTS
+    Nature = JOLLY
+    IV = 12,12,12,12,12,12
+Pokemon = ZUBAT,11
+    Moves = ABSORB,SUPERSONIC,ASTONISH,MEANLOOK
+    Ability = INNERFOCUS
+    Nature = HASTY
+    IV = 12,12,12,12,12,12
+#-------------------------------
+[CORREDOR_ANALOGICO,Lena]
+LoseText = Me gusta perder así. Sin porcentajes en la sien, solo dos entrenadores leyendo el aire.
+Pokemon = VOLTORB,11
+    Moves = CHARGE,THUNDERSHOCK,SPARK,ROLLOUT
+    Ability = STATIC
+    Nature = TIMID
+    IV = 13,13,13,13,13,13
+Pokemon = GRIMER,12
+    Moves = POUND,POISONGAS,HARDEN,DISABLE
+    Ability = STICKYHOLD
+    Item = ORANBERRY
+    Nature = CAREFUL
+    IV = 13,13,13,13,13,13
+#-------------------------------
+[CORREDOR_ANALOGICO,Bruno]
+LoseText = El feedback del chip me ha quemado la sien... Mi hija come gracias a estos premios, no a tus lecciones.
+Pokemon = POOCHYENA,12
+    Moves = TACKLE,HOWL,SANDATTACK,BITE
+    Ability = QUICKFEET
+    Nature = ADAMANT
+    IV = 14,14,14,14,14,14
+Pokemon = KOFFING,13
+    Moves = POISONGAS,SMOG,SMOKESCREEN,CLEARSMOG
+    Ability = LEVITATE
+    Nature = BOLD
+    IV = 14,14,14,14,14,14
+Pokemon = MIGHTYENA,14
+    Moves = BITE,HOWL,SWAGGER,SNARL
+    Ability = INTIMIDATE
+    Item = ORANBERRY
+    Nature = ADAMANT
+    IV = 16,16,16,16,16,16
+#-------------------------------
+[CORREDOR_ANALOGICO,Brais]
 LoseText = Buen combate. En el Relé no valen las excusas ni los visores prestados.
 Pokemon = SCRAGGY,10
-    Moves = LOWKICK,LEER,FEINTATTACK,PAYBACK
+    Moves = LOWKICK,LEER,PAYBACK,HEADBUTT
     Ability = MOXIE
     Nature = ADAMANT
     IV = 12,12,12,12,12,12
@@ -57,13 +112,13 @@ Pokemon = SHINX,13
     Nature = ADAMANT
     IV = 14,14,14,14,14,14
 #-------------------------------
-[VETERANO_LIGA,Sora]
+[VETERANO_LIGA,Sora,1]
 Items = SUPERPOTION
 LoseText = Eso es. No dejes que nadie convierta un combate en una hoja de cálculo. Estás listo para el circuito superior.
-Pokemon = RIOLU,15
-    Moves = FORCEPALM,QUICKATTACK,FEINT,BULLETPUNCH
-    Ability = JUSTIFIED
-    Nature = JOLLY
+Pokemon = SCRAGGY,15
+    Moves = LOWKICK,PAYBACK,HEADBUTT,SANDATTACK
+    Ability = INTIMIDATE
+    Nature = ADAMANT
     IV = 18,18,18,18,18,18
     EV = 0,80,0,80,0,0
 Pokemon = ROTOM,15
@@ -94,7 +149,7 @@ Pokemon = VOLTORB,17
     Nature = HASTY
     IV = 16,16,16,16,16,16
 #-------------------------------
-[ANALISTA_SYNAPSE,Lia]
+[ANALISTA_SYNAPSE,Clara]
 Items = SUPERPOTION
 LoseText = Margen de error del 14%. Inaceptable. Reiniciando modelo de combate.
 Pokemon = BRONZOR,17
@@ -119,19 +174,20 @@ Pokemon = PORYGON2,18
     Nature = MODEST
     IV = 22,22,22,22,22,22
     EV = 120,0,0,0,120,0
-Pokemon = LUXIO,19
-    Moves = SPARK,BITE,THUNDERWAVE,SWAGGER
-    Ability = INTIMIDATE
-    Nature = ADAMANT
-    IV = 22,22,22,22,22,22
-    EV = 0,120,0,120,0,0
-Pokemon = MAGNETON,20
+Pokemon = MAGNETON,19
     Moves = CORTACIRCUITO,SHOCKWAVE,MIRRORSHOT,SUPERSONIC
     Ability = STURDY
     Item = CHIPRUIDO
     Nature = TIMID
-    IV = 24,24,24,24,24,24
+    IV = 22,22,22,22,22,22
     EV = 0,0,0,120,120,0
+Pokemon = RIOLU,20
+    Moves = FORCEPALM,QUICKATTACK,METALCLAW,COUNTER
+    Ability = INNERFOCUS
+    Item = SITRUSBERRY
+    Nature = JOLLY
+    IV = 24,24,24,24,24,24
+    EV = 0,120,0,120,0,0
 #-------------------------------
 [OPERADOR_ORACULO,Marco]
 LoseText = Acceso al núcleo de Nadia concedido. La simulación recomienda cautela extrema.
@@ -255,20 +311,20 @@ Pokemon = KILOWATTREL,32
     Nature = TIMID
     IV = 28,28,28,28,28,28
     EV = 4,0,0,252,252,0
-Pokemon = LUXRAY,32
-    Moves = WILDCHARGE,CRUNCH,ICEFANG,VOLTSWITCH
-    Ability = INTIMIDATE
-    Item = SITRUSBERRY
-    Nature = JOLLY
-    IV = 28,28,28,28,28,28
-    EV = 4,252,0,252,0,0
-Pokemon = MAGNEZONE,33
+Pokemon = MAGNEZONE,32
     Moves = CORTACIRCUITO,THUNDERBOLT,FLASHCANNON,THUNDERWAVE
     Ability = STURDY
     Item = CHIPRUIDO
     Nature = MODEST
     IV = 28,28,28,28,28,28
     EV = 128,0,0,128,252,0
+Pokemon = LUCARIO,33
+    Moves = AURASPHERE,FORCEPALM,METALSOUND,EXTREMESPEED
+    Ability = INNERFOCUS
+    Item = SITRUSBERRY
+    Nature = HASTY
+    IV = 28,28,28,28,28,28
+    EV = 4,128,0,252,124,0
 #-------------------------------
 [LIDER_ORACULO,Mateo]
 Items = HYPERPOTION,FULLHEAL

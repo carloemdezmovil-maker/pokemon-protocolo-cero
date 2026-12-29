@@ -1,7 +1,7 @@
 # ACTO 1 — "ANALÓGICO" · Guion jugable
 
-> Documentos hermanos: [GDD.md](GDD.md) · [WORLD_LORE.md](WORLD_LORE.md) · [CHARACTERS_AND_FACTIONS.md](CHARACTERS_AND_FACTIONS.md)
-> Duración objetivo: 6–8 h. Nivel del jugador al terminar: 14–16.
+> Documentos hermanos: [GDD.md](GDD.md) · [WORLD_LORE.md](WORLD_LORE.md) · [CHARACTERS_AND_FACTIONS.md](CHARACTERS_AND_FACTIONS.md) · [ACT1_SIDEQUESTS.md](ACT1_SIDEQUESTS.md) · [MAP_BLUEPRINTS_ACT1.md](../world/MAP_BLUEPRINTS_ACT1.md)
+> Duración objetivo: 6–8 h. Nivel del jugador al terminar (curva canónica): 20–22 (Nadia Voss).
 
 **Convenciones de escritura**
 - `\PN` = nombre del jugador (código de texto de Essentials). `\c[n]` colores de Essentials (sugeridos: `\c[1]` azul = ORÁCULO, `\c[2]` rojo = alerta, `\c[6]` ámbar = Subsuelo).
@@ -51,9 +51,15 @@ Rango reservado de la campaña: **Interruptores 201–299 · Variables 201–299
 | 229 | `SW_ROSARIO_CLINICA` | Clínica de Rosario disponible (curar Pokémon gratis) |
 | 230 | `SW_BATALLA_ORACULO` | **Sistema:** el próximo combate usa Confianza/Entropía. Se apaga al terminar el combate |
 | 231 | `SW_BATALLA_TUTORIAL` | **Sistema:** el combate muestra textos de tutorial |
-| 232 | `SW_BATALLA_CHIP_PIRATA` | **Sistema:** el rival usa el modo "chip pirata" (ver §6.3) |
+| 232 | `SW_BATALLA_CHIP_PIRATA` | **Sistema (`008_BossCinematics.rb`):** el rival usa el modo "chip pirata" (se fríe al primer DESFASE) |
 | 233 | `SW_DESFASE_LOGRADO_1` | Provocó su primer DESFASE (logro/diálogo) |
-| 234–239 | *(libres Acto I)* | |
+| 234 | `SW_FORZAR_DESCARTE` | **Sistema (`009_LinkCableAndDescarte.rb`):** fuerza que el próximo encuentro salvaje sea «Descartado» (HO + ≥ 2 IVs 31) |
+| 235 | `SW_NODO7_NODO_ALFA` | Puzle `[085]` Nodo-7: consola Alfa puenteada (desactiva barrera `L1`) |
+| 236 | `SW_NODO7_NODO_BETA` | Puzle `[085]` Nodo-7: consola Beta puenteada (desactiva barrera `L2`) |
+| 237 | `SW_NODO7_NODO_GAMMA` | Puzle `[085]` Nodo-7: consola Gamma sobrecargada (desactiva barrera `L3`) |
+| 238 | `SW_MERCADO_INHIBIDOR_OK` | `[082]` Callejón del Silicio: hardware inicial obtenido con Zeta (abre acceso a `[083]`) |
+| 239 | `SW_KAEL2_SYNAPSE_OK` | `[084]` Plaza SYNAPSE: 2º combate contra Kael (`RIVAL_ORACULO,Kael,1`) superado |
+| 240–259 | `SW_SQ1..SQ5_*` | **Reservado — Misiones Secundarias del Acto I** (4 switches por misión; ver [ACT1_SIDEQUESTS.md](ACT1_SIDEQUESTS.md) §0) |
 
 ### 0.2 Variables
 
@@ -83,8 +89,9 @@ Rango reservado de la campaña: **Interruptores 201–299 · Variables 201–299
 ### 0.3 `VAR_ESCENA` (checkpoints)
 `0` Inicio · `10` P-02 · `20` P-04 · `30` Taller · `40` Inicial elegido · `50` Tutorial OK · `60` Kael1 · `70` Línea 0 · `80` Copa · `90` Licencia · `100` Nodo-7 · `110` Nadia · `120` Fin Acto I.
 
-### 0.4 Objetos clave del Acto I
-`:VISORANALOGICO` (Sora) · `:PASEANALOGICO` (Sora) · `:LICENCIAPROVISIONAL` (Orduña) · `:CHIPRUIDO` ×1 (Sora) · MT con `:CORTACIRCUITO` (Nadia) · `Inhibidor de Señal` ×1 (Zeta, tras la Copa). Los IDs finales los define el agente de PBS.
+### 0.4 Objetos clave y tácticos del Acto I
+`:VISORANALOGICO` (Sora) · `:PASEANALOGICO` (Sora) · `:LICENCIAPROVISIONAL` (Orduña) · `:CHIPRUIDO` (equipado, Sora / SQ-4) · `:INHIBIDORSENAL` (equipado, Zeta / Mercado / SQ-1) · `:BATERIAESTATICA` (usable en combate, Zeta antes de Bruno / SQ-3) · `:CABLEENLACE` (*Cable Enlace Analógico*, SQ-3, evoluciona `Gurdurr`, `Haunter`, etc. en solitario) · MT con `:CORTACIRCUITO` (Nadia).
+> **Misiones secundarias del Acto I:** ver [ACT1_SIDEQUESTS.md](ACT1_SIDEQUESTS.md) (5 encargos estilo Eric Lostie registrados en `ProtocoloCero::QuestLog`, switches `240–259`).
 
 ---
 
@@ -114,16 +121,23 @@ Rango reservado de la campaña: **Interruptores 201–299 · Variables 201–299
 1. [Texto] *Lluvia contra el aluminio. La pantalla del cubículo sigue repitiendo el final.*
 2. **Selección de aspecto:** mostrar opciones "Opción A / Opción B" (sprites de entrenador/a) → Script: `pbChangePlayer(n)`.
 3. **Nombre:** Script: `pbTrainerName` (por defecto **Ari**). Fija `SW_NOMBRE_ELEGIDO`.
-4. Un mensaje en el móvil viejo del jugador:
+4. **Selector de Dificultad (estilo *Pokémon Añil*, `007_LostieQOL.rb`):**
+   - Script: `ProtocoloCero::Difficulty.choose_difficulty_prompt`
+   - Opciones mostradas al jugador:
+     - **Modo Historia (`:STORY`)**: narrativa cyberpunk sin farmeo (Confianza ORÁCULO −15 %, Entropía ×1.25, sin Level Cap).
+     - **Modo Estándar (`:STANDARD`, por defecto)**: experiencia equilibrada base + Level Cap suave opcional.
+     - **Modo Experto (`:EXPERT`)**: Reto Analógico (Confianza +10 % tope 98, Entropía ×0.85, Level Cap estricto por Insignias y sin curación de Mochila en combates de entrenador).
+   - *Nota al jugador:* «Puedes cambiar el modo de dificultad en cualquier momento desde el Menú de Pausa → Opciones → Dificultad o en la terminal del Taller de Sora.»
+5. Un mensaje en el móvil viejo del jugador:
 
 > **Rosario (mensaje de voz):** "Hijo/a mío/a, ya son las siete y las ollas no se vigilan solas. Baja, que hoy hay trabajo… y noticias."
 
-5. **Objetos del cubículo (eventos de interacción, opcionales):**
+6. **Objetos del cubículo (eventos de interacción, opcionales):**
    - *Fotografía del padre:* "Mi padre, en el Estadio Municipal. Antes de que lo cerraran."
    - *Visor roto:* "Un visor ORÁCULO v1 sin lente. Me lo dejó mi padre. No funciona. Nunca funcionó."
    - *Cartel de deudas:* "Deuda de licencia: 48.200 Cr. Seguiría creciendo aunque no hiciera nada."
 
-6. Salida: puerta del cubículo → `Remache_Puesto` (activa `VAR_ESCENA` = 15).
+7. Salida: puerta del cubículo → `Remache_Puesto` (activa `VAR_ESCENA` = 15).
 
 ---
 
@@ -618,24 +632,30 @@ Todos usan **ORÁCULO Lite**: `SW_BATALLA_ORACULO` = ON, `VAR_CONFIANZA_BASE` = 
 
 # APÉNDICES TÉCNICOS
 
-## A. Entradas de entrenadores requeridas (PBS `trainers.txt`)
-| Entrenador (tipo/nombre) | Equipo | ORÁCULO | Confianza base |
-|---|---|---|---|
-| Tutorial — Sora | Sentret L5 | Sí (simulado) | 60 |
-| Rival — Kael (1) | Riolu L6 | Sí (v4) | 55 |
-| Copa — Tuerca | Rattata L6, Zubat L6 | No | — |
-| Copa — Lena | Voltorb L7, Grimer L8 | No | — |
-| Copa — Bruno | Poochyena L9, Koffing L9, Mightyena L10 | Chip pirata | 45 |
-| Nodo-7 — Aron / Iris / Corvo | ver N-04 | Lite | 40–50 |
-| Líder — Nadia Voss | Voltorb L12, Shinx L13, Magnemite L14 (`:BATERIAESTATICA`) | v3 | 70 |
+## A. Entradas de entrenadores sincronizadas (`PBS/trainers_protocolo_cero.txt`)
 
-## B. Ganchos de batalla que necesita el agente de Ruby
-1. `on_battle_start(trainer)`: leer `$game_variables[204]` y `$game_switches[230..232]`.
-2. `on_entropy_gain(amount, source)` → feedback visual.
-3. `on_confianza_threshold(40/70)` → diálogos de rival.
-4. `on_desfase_start` / `on_desfase_end` → diálogos (ver arriba).
-5. `on_battle_end`: escribir `VAR_ENTROPIA_FINAL` (203), `VAR_DESFASES_COMBATE` (205), apagar `SW_BATALLA_*` (230–232).
-6. Textos de tutorial: array de mensajes condicionales (ver S-05).
+> **Canon unificado (sin colisiones):** `Brais` sustituye al genérico `Dante` (reservado al Líder 4 Dante Okoro) y `Clara` sustituye a `Lia` (reservado a Lía Moreau, hija de Elena). `Kael` conserva su línea firma `RIOLU → LUCARIO` y `Sora` usa versión `0` (tutorial) y versión `1` (mentoría con `ABSOL`, sin `RIOLU`).
+
+| Rol / Escena | Llamada exacta Maker Studio (`PBS/trainers_protocolo_cero.txt`) | Equipo canónico (curva Acto I) | ORÁCULO | Confianza base |
+|---|---|---|---|---|
+| Tutorial — Sora (v0) | `TrainerBattle.start(:VETERANO_LIGA, "Sora", 0)` | Sentret Nv. 5–8 | Simulado (`SW 230` / `SW 120`) | 60 |
+| Rival — Kael (v0, Callejón) | `TrainerBattle.start(:RIVAL_ORACULO, "Kael", 0)` | Riolu + Porygon/Magnemite (Nv. 8–9) | Sí (v4) | 55–84 |
+| Subsuelo / Conductos — Brais | `TrainerBattle.start(:CORREDOR_ANALOGICO, "Brais")` | Scraggy Nv. 10, Blitzle Nv. 11 | No | — |
+| Copa R1 — Tuerca | `TrainerBattle.start(:CORREDOR_ANALOGICO, "Tuerca")` | Rattata/Zubat (Nv. 10–11) | No | — |
+| Copa R2 — Lena | `TrainerBattle.start(:CORREDOR_ANALOGICO, "Lena")` | Voltorb/Grimer (Nv. 11–12) | No | — |
+| Clasificatorio — Vera / Kira | `TrainerBattle.start(:HACKER_SUBSUELO, "Vera")` / `(:CORREDOR_ANALOGICO, "Kira")` | Joltik/Zorua (Nv. 11–12) · Murkrow/Shinx (Nv. 12–13) | No | — |
+| Copa Final — Bruno «Mandíbula» | `TrainerBattle.start(:CORREDOR_ANALOGICO, "Bruno")` | Poochyena, Koffing, Mightyena (Nv. 12–14) | Chip pirata (`SW 230` + `SW 232`) | 45 |
+| Mentoría — Sora (v1, Taller) | `TrainerBattle.start(:VETERANO_LIGA, "Sora", 1)` | Rotom + apoyo analógico + Absol (Nv. 15–16) | Simulado (`SW 120`) | 65 |
+| Plaza SYNAPSE — Iker / Clara | `TrainerBattle.start(:CORREDOR_DATOS, "Iker")` / `(:ANALISTA_SYNAPSE, "Clara")` | Wattrel/Voltorb (Nv. 16–17) · Bronzor/Porygon (Nv. 17–18) | Lite | 75–78 |
+| Rival — Kael (v1, Plaza) | `TrainerBattle.start(:RIVAL_ORACULO, "Kael", 1)` | Porygon2 + Riolu/Lucario + Magneton (Nv. 18–20) | Sí (v4) | 84 |
+| Nodo-7 — Marco | `TrainerBattle.start(:OPERADOR_ORACULO, "Marco")` | Helioptile Nv. 19, Klink Nv. 20 | v3 | 80 |
+| Líder 1 — Nadia Voss | `TrainerBattle.start(:LIDER_ORACULO, "Nadia")` | Voltorb Nv. 20, Ferroseed Nv. 21, Magneton Nv. 22 | v3 | 88 (o `VAR 204`) |
+
+## B. Ganchos de batalla y sistemas implementados (`Plugins/ProtocoloCero/`)
+1. **Motor ORÁCULO (`001_Config.rb`–`005_BattleUI_Telemetry.rb`):** lee `VAR 204` (`VAR_CONFIANZA_BASE`) y `SW 230` (`SW_BATALLA_ORACULO`) / `SW 120` (`FORCE_ORACLE_SWITCH`); escribe `VAR 203` (`VAR_ENTROPIA_FINAL`) y `VAR 205` (`VAR_DESFASES_COMBATE`) y apaga `SW 230` al terminar.
+2. **Dificultad y Diario (`007_LostieQOL.rb`):** `ProtocoloCero::Difficulty.choose_difficulty_prompt` (usado en `P-02`) y `ProtocoloCero::QuestLog` (`start`/`advance`/`complete`, usado en [ACT1_SIDEQUESTS.md](ACT1_SIDEQUESTS.md)).
+3. **Cinemáticas de Jefes (`008_BossCinematics.rb` — ya programado):** ganchos mid-battle reactivos (`:battle_start`, `:low_confidence` < 40 %, `:desync_start`, `:last_pokemon`) ya activos para **Kael**, **Bruno** (sobrecarga de chip pirata con `SW 232` que fija Confianza a 0 y evita recuperación), **Nadia** (apagón del Campo Eléctrico en DESFASE), **Mateo** (aspersores apagando `:Sun`) y **Elena**, además del wrapper `ProtocoloCero::BossCinematics.with_partner` para combates dobles con aliado.
+4. **Cable Enlace y Descartes (`009_LinkCableAndDescarte.rb` — ya programado):** evolución en solitario con `:CABLEENLACE` y salvajes «Descartados» controlados por `SW 234` (`SW_FORZAR_DESCARTE`) y mapas `[80, 82, 86, 87]`.
 
 ## C. Mapas necesarios (lista para el agente de mapas)
 `Remache_Cubiculo`, `Remache_Puesto`, `Remache_Calle`, `Remache_Callejon`, `Taller_Sora`, `Linea0_01–03`, `ElPozo_Entrada`, `ElPozo_Arena`, `ElPozo_Vestuario`, `Ascensor_Azul`, `DistritoMedio_Acceso`, `Nodo7_Exterior`, `Nodo7_Hall`, `Nodo7_Salas`, `Nodo7_Nucleo`, `Nodo7_Mirador`.
